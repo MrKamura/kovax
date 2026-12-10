@@ -20,4 +20,6 @@ module.exports = {
     }],
   },
   moduleFileExtensions: ['ts', 'tsx', 'js', 'jsx', 'json'],
+  // Force exit after tests complete to prevent worker hangs from lingering timers
+  forceExit: true,
 };

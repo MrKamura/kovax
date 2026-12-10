@@ -223,6 +223,10 @@ function ToastItem({
   useEffect(() => {
     if (timerMs == null) return undefined;
     const timer = window.setTimeout(() => onDismiss(record.id), timerMs);
+    // Ensure timer doesn't keep Jest workers alive
+    if (typeof timer === "object" && "unref" in timer) {
+      (timer as { unref: () => void }).unref();
+    }
     return () => window.clearTimeout(timer);
   }, [timerMs, record.id, onDismiss]);
 

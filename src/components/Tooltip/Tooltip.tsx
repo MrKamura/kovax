@@ -100,12 +100,20 @@ export function Tooltip({
     clearCloseTimer();
     clearOpenTimer();
     openTimer.current = setTimeout(() => setVisible(true), openDelay);
+    // Ensure timer doesn't keep Jest workers alive
+    if (openTimer.current && typeof openTimer.current === "object" && "unref" in openTimer.current) {
+      (openTimer.current as { unref: () => void }).unref();
+    }
   };
 
   const scheduleHide = () => {
     clearOpenTimer();
     clearCloseTimer();
     closeTimer.current = setTimeout(() => setVisible(false), closeDelay);
+    // Ensure timer doesn't keep Jest workers alive
+    if (closeTimer.current && typeof closeTimer.current === "object" && "unref" in closeTimer.current) {
+      (closeTimer.current as { unref: () => void }).unref();
+    }
   };
 
   useEffect(() => () => {
