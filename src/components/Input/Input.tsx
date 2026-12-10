@@ -4,6 +4,11 @@ import { InputProps } from "./Input.types";
 import { getSpacingStyles } from "../../utils/styleUtils";
 import { InputGroupContext } from "./InputGroupContext";
 import { useFormControlContext } from "../Form/FormControlContext";
+import { useInputMask } from "./useInputMask";
+import { InputClearButton } from "./InputClearButton";
+import { InputFloatingLabel } from "./InputFloatingLabel";
+import { InputCharacterCount } from "./InputCharacterCount";
+import { InputErrorMessage } from "./InputErrorMessage";
 
 /**
  * Coerce a controlled/uncontrolled input value to a display string.
@@ -107,56 +112,8 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(function Inp
   const counterId = React.useId();
   const autoInputId = React.useId();
 
-  /**
-   * Improved mask implementation
-   */
-  const applyMask = useCallback((inputValue: string): string => {
-    if (!mask || typeof mask !== 'string') return inputValue;
-
-    let result = '';
-    let valueIndex = 0;
-
-    for (let i = 0; i < mask.length; i++) {
-      const maskPattern = mask[i];
-      
-      if (valueIndex >= inputValue.length) {
-        break; // No more input characters
-      }
-
-      const valueChar = inputValue[valueIndex];
-
-      if (maskPattern === '9') {
-        // Only digits
-        if (/[0-9]/.test(valueChar)) {
-          result += valueChar;
-          valueIndex++;
-        } else {
-          valueIndex++; // Skip invalid character
-        }
-      } else if (maskPattern === 'a' || maskPattern === 'A') {
-        // Only letters
-        if (/[a-zA-Z]/.test(valueChar)) {
-          result += maskPattern === 'a' ? valueChar.toLowerCase() : valueChar.toUpperCase();
-          valueIndex++;
-        } else {
-          valueIndex++;
-        }
-      } else if (maskPattern === '*') {
-        // Any character
-        result += valueChar;
-        valueIndex++;
-      } else {
-        // Static mask character
-        result += maskPattern;
-        // Only advance if input matches mask character
-        if (valueChar === maskPattern) {
-          valueIndex++;
-        }
-      }
-    }
-
-    return result;
-  }, [mask]);
+  // Input masking
+  const { applyMask } = useInputMask(mask);
 
   /**
    * Handle input change
@@ -443,76 +400,33 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(function Inp
         onBlur={handleBlur}
       />
 
-      {useFloatingUi && floatingCaptionStyle ?
-        <label
-          htmlFor={floatingDomId}
+      {useFloatingUi && floatingCaptionStyle && (
+        <InputFloatingLabel
+          id={floatingDomId}
+          text={placeholder}
+          floated={labelFloated}
           style={floatingCaptionStyle}
-          data-testid="kv-input-floating-label"
-          data-floated={labelFloated ? "true" : "false"}
-        >
-          {placeholder}
-        </label>
-      : null}
-
-      {showClear ?
-        <button
-          type="button"
-          data-testid="kv-input-clear"
-          aria-label={clearAriaLabel}
-          onMouseDown={(e) => e.preventDefault()}
-          onClick={handleClearClick}
-          style={{
-            position: "absolute",
-            top: "50%",
-            right: themeToken("spacing.xs"),
-            transform: "translateY(-50%)",
-            zIndex: 6,
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            width: "1.75rem",
-            height: "1.75rem",
-            padding: 0,
-            border: "none",
-            borderRadius: themeToken("borderRadius.sm"),
-            background: "transparent",
-            color: themeToken("secondary.600"),
-            cursor: "pointer",
-            lineHeight: 1,
-          }}
-        >
-          <span aria-hidden style={{ fontSize: "1.125rem", fontWeight: 600 }}>
-            ×
-          </span>
-        </button>
-      : null}
-
-      {isInvalid && errorMessage && (
-        <div 
-          id={errorId}
-          style={{ 
-            color: themeToken("error.500"),
-            fontSize: themeToken("text.sm"),
-            marginTop: themeToken("spacing.xs"),
-          }}
-        >
-          {errorMessage}
-        </div>
+        />
       )}
 
-      {showCounter ?
-        <div
+      {showClear && (
+        <InputClearButton
+          ariaLabel={clearAriaLabel}
+          onClick={handleClearClick}
+        />
+      )}
+
+      {isInvalid && errorMessage && (
+        <InputErrorMessage id={errorId} message={errorMessage} />
+      )}
+
+      {showCounter && (
+        <InputCharacterCount
           id={counterId}
-          style={{
-            marginTop: themeToken("spacing.xs"),
-            fontSize: themeToken("text.sm"),
-            color: themeToken("secondary.600"),
-            textAlign: "right",
-          }}
-        >
-          {`${displayValue.length} / ${maxLenNum}`}
-        </div>
-      : null}
+          current={displayValue.length}
+          max={maxLenNum}
+        />
+      )}
     </div>
   );
 });
