@@ -27,5 +27,3 @@ export const VStack: React.FC<VStackProps> = ({
 };
 
 VStack.displayName = 'VStack';
-
-export default VStack;

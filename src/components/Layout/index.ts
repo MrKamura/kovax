@@ -1,4 +1,4 @@
-export { Box, default } from './Box';
+export { Box } from './Box';
 export { HStack } from './HStack';
 export { VStack } from './VStack';
 export { Stack } from './Stack';

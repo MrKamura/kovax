@@ -1,9 +1,21 @@
 import React, { useCallback, useContext, useEffect, useRef, useState } from "react";
-import { colors, themeToken } from "../theme/tokens";
+import { themeToken } from "../theme/tokens";
 import { InputProps } from "./Input.types";
 import { getSpacingStyles } from "../../utils/styleUtils";
 import { InputGroupContext } from "./InputGroupContext";
 import { useFormControlContext } from "../Form/FormControlContext";
+
+/**
+ * Coerce a controlled/uncontrolled input value to a display string.
+ * Handles arrays (join), numbers (toString), and falls back to String().
+ */
+function toDisplayString(value: unknown): string {
+  if (value == null) return "";
+  if (Array.isArray(value)) return value.join("");
+  if (typeof value === "number") return value.toString();
+  if (typeof value === "string") return value;
+  return String(value);
+}
 
 /**
  * Kovax Input — mask, variants, floating caption (`floatingLabel`), accessibility;
@@ -228,18 +240,7 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(function Inp
   useEffect(() => {
     if (value !== undefined && value !== null) {
       uncontrolledSeeded.current = true;
-      let stringValue: string;
-
-      if (Array.isArray(value)) {
-        stringValue = value.join("");
-      } else if (typeof value === "number") {
-        stringValue = value.toString();
-      } else if (typeof value === "string") {
-        stringValue = value;
-      } else {
-        stringValue = String(value);
-      }
-
+      const stringValue = toDisplayString(value);
       const maskedValue = mask ? applyMask(stringValue) : stringValue;
       setDisplayValue(maskedValue);
       return;
@@ -248,16 +249,7 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(function Inp
     if (!uncontrolledSeeded.current) {
       uncontrolledSeeded.current = true;
       if (defaultValue !== undefined && defaultValue !== null) {
-        let stringValue: string;
-        if (Array.isArray(defaultValue)) {
-          stringValue = defaultValue.join("");
-        } else if (typeof defaultValue === "number") {
-          stringValue = defaultValue.toString();
-        } else if (typeof defaultValue === "string") {
-          stringValue = defaultValue;
-        } else {
-          stringValue = String(defaultValue);
-        }
+        const stringValue = toDisplayString(defaultValue);
         setDisplayValue(mask ? applyMask(stringValue) : stringValue);
       } else {
         setDisplayValue("");

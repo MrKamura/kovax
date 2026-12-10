@@ -25,7 +25,8 @@ export const useInteractiveState = (): [
 
   const handlers = {
     handleMouseEnter: () => setState(prev => ({ ...prev, isHover: true })),
-    handleMouseLeave: () => setState({ isHover: false, isActive: false, isFocused: false }),
+    // mouseleave must not clear isFocused — the element may still have keyboard focus
+    handleMouseLeave: () => setState(prev => ({ ...prev, isHover: false, isActive: false })),
     handleMouseDown: () => setState(prev => ({ ...prev, isActive: true })),
     handleMouseUp: () => setState(prev => ({ ...prev, isActive: false })),
     handleFocus: () => setState(prev => ({ ...prev, isFocused: true })),

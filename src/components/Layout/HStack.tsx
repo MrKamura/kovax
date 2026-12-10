@@ -27,5 +27,3 @@ export const HStack: React.FC<HStackProps> = ({
 };
 
 HStack.displayName = 'HStack';
-
-export default HStack;

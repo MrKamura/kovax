@@ -1,6 +1,13 @@
-import { ButtonStyleProps } from "../components/Button/Button.types";
+import type { ButtonProps } from "../components/Button/Button.types";
+import type { ButtonStyleProps } from "../components/Button/Button.types";
 
-export const extractStyleProps = (props: any): ButtonStyleProps & { disabled?: boolean } => {
+/**
+ * Extract style-related props from a ButtonProps object.
+ * Handles the `fullWidth` shorthand (converts to `w: "100%"`).
+ */
+export const extractStyleProps = (
+  props: Partial<ButtonProps>,
+): ButtonStyleProps & { disabled?: boolean } => {
   const {
     variant,
     color,

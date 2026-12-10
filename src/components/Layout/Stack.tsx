@@ -26,5 +26,3 @@ export const Stack: React.FC<StackProps> = ({
 );
 
 Stack.displayName = 'Stack';
-
-export default Stack;

@@ -35,6 +35,4 @@ function BoxInner(props: BoxProps, ref: React.Ref<Element>) {
 export const Box = React.forwardRef(BoxInner);
 Box.displayName = 'Box';
 
-export default Box;
-
 export type { BoxProps, BaseBoxProps, BoxAsProp } from './Box.types';
