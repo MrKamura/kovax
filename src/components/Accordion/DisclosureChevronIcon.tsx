@@ -1,5 +1,5 @@
 import type { SVGAttributes } from "react";
-import { colors } from "../theme/tokens";
+import { themeToken } from "../theme/tokens";
 
 /** Down-pointing chevron (rotates with disclosure open state). */
 export function DisclosureChevronIcon(props: SVGAttributes<SVGSVGElement>) {
@@ -10,7 +10,7 @@ export function DisclosureChevronIcon(props: SVGAttributes<SVGSVGElement>) {
       height={16}
       viewBox="0 0 24 24"
       fill="none"
-      stroke={colors.secondary[500]}
+      stroke={themeToken("secondary.500")}
       strokeWidth={2}
       strokeLinecap="round"
       strokeLinejoin="round"

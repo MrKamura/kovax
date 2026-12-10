@@ -5,7 +5,7 @@ import React, {
   useId,
   useMemo,
 } from "react";
-import { colors, themeToken } from "../theme/tokens";
+import { themeToken } from "../theme/tokens";
 import type {
   DataTableColumn,
   DataTableSortState,
@@ -70,7 +70,7 @@ function cellChrome(variant: TableVariant): Pick<
   React.CSSProperties,
   "border" | "borderBottom"
 > {
-  const line = colors.secondary[200];
+  const line = themeToken("secondary.200");
   if (variant === "bordered") {
     return { border: `1px solid ${line}` };
   }
@@ -129,7 +129,7 @@ const TableFrame = forwardRef<HTMLTableElement, TableProps>(function TableFrame(
     borderCollapse: "collapse",
     borderSpacing: 0,
     fontSize,
-    color: colors.secondary[800],
+    color: themeToken("secondary.800"),
     ...style,
   };
 
@@ -137,7 +137,7 @@ const TableFrame = forwardRef<HTMLTableElement, TableProps>(function TableFrame(
     striped ?
       `[data-kv-table-stripes="${stripeScope}"] tbody > tr:nth-child(even) > td,
       [data-kv-table-stripes="${stripeScope}"] tbody > tr:nth-child(even) > th[scope="row"] {
-        background-color: ${colors.secondary[50]};
+        background-color: ${themeToken("secondary.50")};
       }`
     : "";
 
@@ -170,7 +170,7 @@ export function TableThead(props: TableSectionProps) {
     <thead
       {...rest}
       style={{
-        background: colors.secondary[100],
+        background: themeToken("secondary.100"),
         ...style,
       }}
     />
@@ -193,7 +193,7 @@ export function TableTfoot(props: TableSectionProps) {
     <tfoot
       {...rest}
       style={{
-        background: colors.secondary[50],
+        background: themeToken("secondary.50"),
         ...style,
       }}
     />
@@ -229,8 +229,8 @@ export function TableTh(props: TableThProps) {
         position: "sticky",
         top: 0,
         zIndex: 2,
-        background: colors.secondary[100],
-        boxShadow: `inset 0 -1px 0 ${colors.secondary[200]}`,
+        background: themeToken("secondary.100"),
+        boxShadow: `inset 0 -1px 0 ${themeToken("secondary.200")}`,
       }
     : {};
 
@@ -286,7 +286,7 @@ export function TableCaption(props: TableCaptionProps) {
         textAlign: "left",
         paddingBottom: themeToken("spacing.sm"),
         fontSize: themeToken("text.sm"),
-        color: colors.secondary[600],
+        color: themeToken("secondary.600"),
         ...style,
       }}
     />

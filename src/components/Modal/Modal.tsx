@@ -1,5 +1,5 @@
 import React from "react";
-import { colors, themeToken } from "../theme/tokens";
+import { themeToken } from "../theme/tokens";
 import {
   DialogClose,
   DialogContent,
@@ -108,7 +108,7 @@ export function ModalHeader({ style, className, ...rest }: ModalHeaderProps) {
       style={{
         flexShrink: 0,
         padding: `${themeToken("spacing.md")} ${themeToken("spacing.lg")}`,
-        borderBottom: `1px solid ${colors.secondary[200]}`,
+        borderBottom: `1px solid ${themeToken("secondary.200")}`,
         ...style,
       }}
     />
@@ -152,7 +152,7 @@ export function ModalFooter({ style, className, ...rest }: ModalFooterProps) {
         justifyContent: "flex-end",
         gap: themeToken("spacing.sm"),
         padding: `${themeToken("spacing.md")} ${themeToken("spacing.lg")}`,
-        borderTop: `1px solid ${colors.secondary[200]}`,
+        borderTop: `1px solid ${themeToken("secondary.200")}`,
         ...style,
       }}
     />

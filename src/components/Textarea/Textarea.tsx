@@ -199,16 +199,16 @@ export const Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(
     const floatingExtraTop =
       sz === "lg" ? themeToken("spacing.sm") : sz === "sm" ? themeToken("spacing.xs") : themeToken("spacing.sm");
 
-    const baseColor = colors[colorScheme][500];
+    const baseColor = themeToken(`${colorScheme}.500`);
     const idleBorder: string =
-      variant === "filled" ? colors.secondary[200] : colors.secondary[300];
+      variant === "filled" ? themeToken("secondary.200") : themeToken("secondary.300");
     let borderCol = idleBorder;
-    if (isInvalid) borderCol = colors.error[500];
+    if (isInvalid) borderCol = themeToken("error.500");
     else if (isFocused && !isDisabled) borderCol = baseColor;
 
     const background =
-      isDisabled ? colors.secondary[100]
-      : variant === "filled" ? colors.secondary[50]
+      isDisabled ? themeToken("secondary.100")
+      : variant === "filled" ? themeToken("secondary.50")
       : variant === "outline" ? "transparent"
       : themeToken("white");
 
@@ -217,7 +217,7 @@ export const Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(
 
     const boxShadow = variant !== "default" ? "none" : themeToken("shadow.sm");
 
-    const ringOuter = isInvalid ? colors.error[500] : baseColor;
+    const ringOuter = isInvalid ? themeToken("error.500") : baseColor;
     const focusVisibleRing =
       isFocusVisible && !isDisabled
         ? `0 0 0 2px ${themeToken("white")}, 0 0 0 4px ${ringOuter}`
@@ -254,11 +254,11 @@ export const Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(
       "transform 0.22s cubic-bezier(0.4, 0, 0.2, 1), color 0.2s ease, background-color 0.2s ease, box-shadow 0.22s cubic-bezier(0.4, 0, 0.2, 1)";
 
     const floatingCaptionColor =
-      isDisabled ? colors.secondary[400]
-      : isInvalid ? colors.error[500]
+      isDisabled ? themeToken("secondary.400")
+      : isInvalid ? themeToken("error.500")
       : labelFloated && isFocused ? baseColor
-      : labelFloated ? colors.secondary[600]
-      : colors.secondary[400];
+      : labelFloated ? themeToken("secondary.600")
+      : themeToken("secondary.400");
 
     const floatingCaptionStyle: React.CSSProperties | undefined = useFloatingUi ?
         {
@@ -366,7 +366,7 @@ export const Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(
           <div
             id={errorId}
             style={{
-              color: colors.error[500],
+              color: themeToken("error.500"),
               fontSize: themeToken("text.sm"),
               marginTop: themeToken("spacing.xs"),
             }}
@@ -381,7 +381,7 @@ export const Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(
             style={{
               marginTop: themeToken("spacing.xs"),
               fontSize: themeToken("text.sm"),
-              color: colors.secondary[600],
+              color: themeToken("secondary.600"),
               textAlign: "right",
             }}
           >

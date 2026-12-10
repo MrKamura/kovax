@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { colors, themeToken } from "../theme/tokens";
+import { themeToken } from "../theme/tokens";
 import { ButtonStyleProps } from "./Button.types";
 
 export const createButtonStyles = (
@@ -22,10 +22,9 @@ export const createButtonStyles = (
   const variant = variantProp === "destructive" ? "solid" : variantProp;
   const color = variantProp === "destructive" ? "error" : colorProp;
 
-  const colorSet = colors[color] ?? colors.primary;
-  const baseColor = colorSet[500];
-  const hoverColor = colorSet[600] ?? baseColor;
-  const activeColor = colorSet[700] ?? baseColor;
+  const baseColor = themeToken(`${color}.500`);
+  const hoverColor = themeToken(`${color}.600`);
+  const activeColor = themeToken(`${color}.700`);
 
   const sizeMap: Record<string, { fontSize: string; padding: string; height: string }> = {
     xs: {
@@ -89,8 +88,8 @@ export const createButtonStyles = (
     userSelect: "none",
 
     ["--hover-bg" as string]:
-      variant === "solid" ? hoverColor : variant === "outline" ? colorSet[50] : "transparent",
+      variant === "solid" ? hoverColor : variant === "outline" ? themeToken(`${color}.50`) : "transparent",
     ["--active-bg" as string]:
-      variant === "solid" ? activeColor : variant === "outline" ? colorSet[100] : "transparent",
+      variant === "solid" ? activeColor : variant === "outline" ? themeToken(`${color}.100`) : "transparent",
   };
 };

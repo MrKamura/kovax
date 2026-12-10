@@ -78,10 +78,10 @@ export const Switch = React.forwardRef<HTMLInputElement, SwitchProps>(function S
   const padY = Math.max(0, (th - thumb) / 2);
   const thumbTravel = Math.max(0, tw - thumb - padX * 2);
 
-  const accent = colors[colorScheme][500];
-  const trackIdle = isInvalid ? colors.error[200] : colors.secondary[200];
-  const trackOn = isInvalid ? colors.error[500] : accent;
-  const ringOuter = isInvalid ? colors.error[500] : accent;
+  const accent = themeToken(`${colorScheme}.500`);
+  const trackIdle = isInvalid ? themeToken("error.200") : themeToken("secondary.200");
+  const trackOn = isInvalid ? themeToken("error.500") : accent;
+  const ringOuter = isInvalid ? themeToken("error.500") : accent;
 
   const { focusVisible, onFocus: fvFocus, onBlur: fvBlur } = useFocusVisible<HTMLInputElement>(isDisabled);
 
@@ -190,7 +190,7 @@ export const Switch = React.forwardRef<HTMLInputElement, SwitchProps>(function S
         <span
           style={{
             fontSize: themeToken("text.sm"),
-            color: isInvalid ? colors.error[700] : colors.secondary[800],
+            color: isInvalid ? themeToken("error.700") : themeToken("secondary.800"),
             userSelect: "none",
           }}
         >

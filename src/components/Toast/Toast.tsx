@@ -6,7 +6,7 @@ import React, {
   useState,
 } from "react";
 import { createPortal } from "react-dom";
-import { colors, themeToken } from "../theme/tokens";
+import { themeToken } from "../theme/tokens";
 import { ToastContext } from "./toastContext";
 import type {
   ToastContextValue,
@@ -73,31 +73,31 @@ function variantSurface(variant: ToastVariant): {
   switch (variant) {
     case "success":
       return {
-        bg: colors.success[50],
-        border: colors.success[200],
-        titleColor: colors.success[900],
-        descColor: colors.success[700],
+        bg: themeToken("success.50"),
+        border: themeToken("success.200"),
+        titleColor: themeToken("success.900"),
+        descColor: themeToken("success.700"),
       };
     case "warning":
       return {
-        bg: colors.warning[50],
-        border: colors.warning[200],
-        titleColor: colors.warning[900],
-        descColor: colors.warning[800],
+        bg: themeToken("warning.50"),
+        border: themeToken("warning.200"),
+        titleColor: themeToken("warning.900"),
+        descColor: themeToken("warning.800"),
       };
     case "error":
       return {
-        bg: colors.error[50],
-        border: colors.error[200],
-        titleColor: colors.error[900],
-        descColor: colors.error[700],
+        bg: themeToken("error.50"),
+        border: themeToken("error.200"),
+        titleColor: themeToken("error.900"),
+        descColor: themeToken("error.700"),
       };
     default:
       return {
         bg: themeToken("white"),
-        border: colors.secondary[200],
-        titleColor: colors.secondary[900],
-        descColor: colors.secondary[600],
+        border: themeToken("secondary.200"),
+        titleColor: themeToken("secondary.900"),
+        descColor: themeToken("secondary.600"),
       };
   }
 }
@@ -307,7 +307,7 @@ function ToastItem({
               padding: dim.actionPadding,
               borderRadius: themeToken("borderRadius.sm"),
               border: "none",
-              background: colors.secondary[900],
+              background: themeToken("secondary.900"),
               color: themeToken("white"),
               cursor: "pointer",
               fontSize: dim.actionFont,

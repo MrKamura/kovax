@@ -1,5 +1,5 @@
 import React, { useId } from "react";
-import { colors, themeToken } from "../theme/tokens";
+import { themeToken } from "../theme/tokens";
 import { HStack } from "../Layout/HStack";
 import { VStack } from "../Layout/VStack";
 import type { AlertProps, AlertTone } from "./Alert.types";
@@ -14,43 +14,43 @@ function toneSurfaces(tone: AlertTone): {
   switch (tone) {
     case "info":
       return {
-        bg: colors.primary[50],
-        border: colors.primary[200],
-        fg: colors.primary[900],
-        fgMuted: colors.primary[800],
-        iconFg: colors.primary[600],
+        bg: themeToken("primary.50"),
+        border: themeToken("primary.200"),
+        fg: themeToken("primary.900"),
+        fgMuted: themeToken("primary.800"),
+        iconFg: themeToken("primary.600"),
       };
     case "success":
       return {
-        bg: colors.success[50],
-        border: colors.success[200],
-        fg: colors.success[900],
-        fgMuted: colors.success[800],
-        iconFg: colors.success[600],
+        bg: themeToken("success.50"),
+        border: themeToken("success.200"),
+        fg: themeToken("success.900"),
+        fgMuted: themeToken("success.800"),
+        iconFg: themeToken("success.600"),
       };
     case "warning":
       return {
-        bg: colors.warning[50],
-        border: colors.warning[200],
-        fg: colors.warning[900],
-        fgMuted: colors.warning[800],
-        iconFg: colors.warning[700],
+        bg: themeToken("warning.50"),
+        border: themeToken("warning.200"),
+        fg: themeToken("warning.900"),
+        fgMuted: themeToken("warning.800"),
+        iconFg: themeToken("warning.700"),
       };
     case "error":
       return {
-        bg: colors.error[50],
-        border: colors.error[200],
-        fg: colors.error[900],
-        fgMuted: colors.error[800],
-        iconFg: colors.error[600],
+        bg: themeToken("error.50"),
+        border: themeToken("error.200"),
+        fg: themeToken("error.900"),
+        fgMuted: themeToken("error.800"),
+        iconFg: themeToken("error.600"),
       };
     default:
       return {
-        bg: colors.secondary[50],
-        border: colors.secondary[200],
-        fg: colors.secondary[900],
-        fgMuted: colors.secondary[700],
-        iconFg: colors.secondary[600],
+        bg: themeToken("secondary.50"),
+        border: themeToken("secondary.200"),
+        fg: themeToken("secondary.900"),
+        fgMuted: themeToken("secondary.700"),
+        iconFg: themeToken("secondary.600"),
       };
   }
 }

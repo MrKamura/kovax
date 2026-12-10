@@ -83,10 +83,10 @@ export const Radio = React.forwardRef<HTMLInputElement, RadioProps>(function Rad
       : internalChecked;
 
   const dim = DIM[size] ?? DIM.md;
-  const accent = colors[colorScheme][500];
-  const idleBorder = isInvalid ? colors.error[500] : colors.secondary[300];
+  const accent = themeToken(`${colorScheme}.500`);
+  const idleBorder = isInvalid ? themeToken("error.500") : themeToken("secondary.300");
 
-  const ringOuter = isInvalid ? colors.error[500] : accent;
+  const ringOuter = isInvalid ? themeToken("error.500") : accent;
 
   const { focusVisible, onFocus: fvFocus, onBlur: fvBlur } = useFocusVisible<HTMLInputElement>(isDisabled);
 
@@ -174,7 +174,7 @@ export const Radio = React.forwardRef<HTMLInputElement, RadioProps>(function Rad
         <span
           style={{
             fontSize: themeToken("text.sm"),
-            color: isInvalid ? colors.error[700] : colors.secondary[800],
+            color: isInvalid ? themeToken("error.700") : themeToken("secondary.800"),
             userSelect: "none",
           }}
         >

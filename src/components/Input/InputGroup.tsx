@@ -76,10 +76,10 @@ export const InputGroup = React.forwardRef<HTMLDivElement, InputGroupProps>(func
     };
   }, []);
 
-  const accent = colors[colorScheme][500];
-  const borderColor = isInvalid ? colors.error[500] : focused ? accent : colors.secondary[300];
+  const accent = themeToken(`${colorScheme}.500`);
+  const borderColor = isInvalid ? themeToken("error.500") : focused ? accent : themeToken("secondary.300");
 
-  const ringOuter = isInvalid ? colors.error[500] : accent;
+  const ringOuter = isInvalid ? themeToken("error.500") : accent;
   const focusRing = focusVisible
     ? `0 0 0 2px ${themeToken("white")}, 0 0 0 4px ${ringOuter}`
     : undefined;
@@ -113,8 +113,8 @@ export const InputGroup = React.forwardRef<HTMLDivElement, InputGroupProps>(func
               justifyContent: "center",
               paddingLeft: themeToken("spacing.sm"),
               paddingRight: themeToken("spacing.xs"),
-              borderRight: `1px solid ${colors.secondary[200]}`,
-              color: colors.secondary[500],
+              borderRight: `1px solid ${themeToken("secondary.200")}`,
+              color: themeToken("secondary.500"),
               flexShrink: 0,
             }}
           >
@@ -130,8 +130,8 @@ export const InputGroup = React.forwardRef<HTMLDivElement, InputGroupProps>(func
               justifyContent: "center",
               paddingLeft: themeToken("spacing.xs"),
               paddingRight: themeToken("spacing.sm"),
-              borderLeft: `1px solid ${colors.secondary[200]}`,
-              color: colors.secondary[500],
+              borderLeft: `1px solid ${themeToken("secondary.200")}`,
+              color: themeToken("secondary.500"),
               flexShrink: 0,
             }}
           >

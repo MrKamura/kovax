@@ -8,7 +8,6 @@ import { extractTokens, getTokenByPath } from "./utils/tokenExtractor";
 import { examples, searchExamples, getExample } from "./data/examples";
 import { getAllComponents } from "./data/components";
 import { TokenCategory } from "./types";
-import { version } from "../../package.json";
 
 // Cache extracted data
 let tokensCache: TokenCategory[] | null = null;
@@ -20,11 +19,14 @@ function getTokens(): TokenCategory[] {
   return tokensCache;
 }
 
+/** Server version — keep in sync with `package.json`. */
+const SERVER_VERSION = "0.9.0";
+
 // Create MCP server
 const server = new Server(
   {
     name: "kovax-react",
-    version,
+    version: SERVER_VERSION,
   },
   {
     capabilities: {

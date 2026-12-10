@@ -1,6 +1,6 @@
 import React from "react";
 import { render, screen } from "@testing-library/react";
-import { colors } from "../../theme/tokens";
+import { themeToken } from "../../theme/tokens";
 import { Input } from "../Input";
 import { InputGroup } from "../InputGroup";
 
@@ -22,7 +22,7 @@ describe("InputGroup", () => {
       </InputGroup>,
     );
     expect(screen.getByTestId("group")).toHaveStyle({
-      border: `1px solid ${colors.error[500]}`,
+      border: `1px solid ${themeToken("error.500")}`,
     });
   });
 });

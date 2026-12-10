@@ -1,5 +1,5 @@
 import React from 'react';
-import { colors, themeToken } from '../theme/tokens';
+import { themeToken } from '../theme/tokens';
 import { SpacingProps } from '../../types/spacing';
 import { getSpacingStyles } from '../../utils/styleUtils';
 import { Box } from '../Layout/Box';
@@ -39,7 +39,7 @@ export const FormLabel: React.FC<FormLabelProps> = ({
       style={{
         fontSize: themeToken("text.sm"),
         fontWeight: 500,
-        color: resolvedInvalid ? colors.error[600] : colors.secondary[700],
+        color: resolvedInvalid ? themeToken("error.600") : themeToken("secondary.700"),
         marginBottom: themeToken("spacing.xs"),
         cursor: 'pointer',
         ...spacingStyles,
@@ -49,7 +49,7 @@ export const FormLabel: React.FC<FormLabelProps> = ({
       {resolvedRequired && (
         <span
           style={{
-            color: colors.error[500],
+            color: themeToken("error.500"),
             marginLeft: '4px',
           }}
           aria-hidden="true"

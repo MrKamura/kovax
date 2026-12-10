@@ -5,7 +5,7 @@ import React, {
   useMemo,
   useState,
 } from "react";
-import { colors, themeToken } from "../theme/tokens";
+import { themeToken } from "../theme/tokens";
 import { DisclosureChevronIcon } from "../Accordion/DisclosureChevronIcon";
 import type {
   CollapsibleContentProps,
@@ -169,9 +169,9 @@ export function CollapsibleTrigger({
         fontFamily: "inherit",
         fontWeight: 500,
         lineHeight: 1.4,
-        color: colors.secondary[800],
+        color: themeToken("secondary.800"),
         background: themeToken("white"),
-        border: `1px solid ${colors.secondary[300]}`,
+        border: `1px solid ${themeToken("secondary.300")}`,
         borderRadius: themeToken("borderRadius.md"),
         cursor: disabled ? "not-allowed" : "pointer",
         opacity: disabled ? 0.55 : 1,
@@ -236,7 +236,7 @@ export function CollapsibleContent({
           style={{
             paddingTop: collapsibleContentPaddingTop(ctx.size),
             fontSize: collapsibleFontSize(ctx.size),
-            color: colors.secondary[700],
+            color: themeToken("secondary.700"),
             lineHeight: 1.5,
             outline: "none",
           }}

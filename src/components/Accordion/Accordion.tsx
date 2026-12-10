@@ -7,7 +7,7 @@ import React, {
   useRef,
   useState,
 } from "react";
-import { colors, themeToken } from "../theme/tokens";
+import { themeToken } from "../theme/tokens";
 import type {
   AccordionContentProps,
   AccordionHeaderProps,
@@ -86,10 +86,10 @@ function accordionRootChrome(variant: AccordionVariant): React.CSSProperties {
       };
     case "soft":
       return {
-        border: `1px solid ${colors.secondary[200]}`,
+        border: `1px solid ${themeToken("secondary.200")}`,
         borderRadius: themeToken("borderRadius.md"),
         boxShadow: "none",
-        background: colors.secondary[50],
+        background: themeToken("secondary.50"),
       };
     case "elevated":
       return {
@@ -100,7 +100,7 @@ function accordionRootChrome(variant: AccordionVariant): React.CSSProperties {
       };
     default:
       return {
-        border: `1px solid ${colors.secondary[200]}`,
+        border: `1px solid ${themeToken("secondary.200")}`,
         borderRadius: themeToken("borderRadius.md"),
         boxShadow: "none",
         background: themeToken("white"),
@@ -109,7 +109,7 @@ function accordionRootChrome(variant: AccordionVariant): React.CSSProperties {
 }
 
 function accordionItemDividerColor(variant: AccordionVariant): string {
-  return variant === "elevated" ? colors.secondary[100] : colors.secondary[200];
+  return variant === "elevated" ? themeToken("secondary.100") : themeToken("secondary.200");
 }
 
 function accordionTriggerPadding(size: AccordionSize): string {
@@ -160,11 +160,11 @@ function accordionTriggerBackground(variant: AccordionVariant, open: boolean): s
   if (!open) return themeToken("white");
   switch (variant) {
     case "soft":
-      return colors.primary[50];
+      return themeToken("primary.50");
     case "elevated":
-      return colors.secondary[100];
+      return themeToken("secondary.100");
     default:
-      return colors.secondary[50];
+      return themeToken("secondary.50");
   }
 }
 
@@ -479,7 +479,7 @@ export function AccordionTrigger({
         fontFamily: "inherit",
         fontWeight: 600,
         lineHeight: 1.4,
-        color: colors.secondary[800],
+        color: themeToken("secondary.800"),
         background: accordionTriggerBackground(acc.variant, open),
         border: "none",
         cursor: disabled ? "not-allowed" : "pointer",
@@ -550,7 +550,7 @@ export function AccordionContent({
           style={{
             padding: accordionContentPadding(acc.size),
             fontSize: accordionContentFontSize(acc.size),
-            color: colors.secondary[700],
+            color: themeToken("secondary.700"),
             lineHeight: 1.55,
             background: themeToken("white"),
             outline: "none",

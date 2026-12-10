@@ -1,4 +1,4 @@
-import { colors } from "../theme/tokens";
+import { themeToken } from "../theme/tokens";
 import type { ProgressColorScheme, ProgressSize } from "./Progress.types";
 
 export function progressColors(scheme: ProgressColorScheme): {
@@ -6,8 +6,8 @@ export function progressColors(scheme: ProgressColorScheme): {
   track: string;
 } {
   return {
-    fill: colors[scheme][500],
-    track: colors.secondary[200],
+    fill: themeToken(`${scheme}.500`),
+    track: themeToken("secondary.200"),
   };
 }
 

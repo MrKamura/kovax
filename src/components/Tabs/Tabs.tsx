@@ -7,7 +7,7 @@ import React, {
   useRef,
   useState,
 } from "react";
-import { colors, themeToken } from "../theme/tokens";
+import { themeToken } from "../theme/tokens";
 import type {
   TabsContentProps,
   TabsIndicatorEdge,
@@ -393,7 +393,7 @@ export function TabsList({
           margin: 0,
           padding: 0,
           listStyle: "none",
-          borderRight: `1px solid ${colors.secondary[200]}`,
+          borderRight: `1px solid ${themeToken("secondary.200")}`,
           alignSelf: "flex-start",
           minWidth: themeToken("spacing.xl"),
           position: ctx.indicator === "line" ? "relative" : undefined,
@@ -407,7 +407,7 @@ export function TabsList({
           margin: 0,
           padding: 0,
           listStyle: "none",
-          borderBottom: `1px solid ${colors.secondary[200]}`,
+          borderBottom: `1px solid ${themeToken("secondary.200")}`,
           position: ctx.indicator === "line" ? "relative" : undefined,
           ...style,
         };
@@ -433,7 +433,7 @@ export function TabsList({
             top: indicatorGeom.top,
             width: indicatorGeom.width,
             height: indicatorGeom.height,
-            backgroundColor: colors.primary[600],
+            backgroundColor: themeToken("primary.600"),
             borderRadius: 1,
             opacity: indicatorGeom.visible ? 1 : 0,
             transition: transitionStyle,
@@ -482,7 +482,7 @@ export function TabsTrigger({
     fontFamily: "inherit",
     lineHeight: 1.4,
     fontWeight: active ? 600 : 500,
-    color: active ? colors.primary[700] : colors.secondary[600],
+    color: active ? themeToken("primary.700") : themeToken("secondary.600"),
     padding: `${themeToken("spacing.sm")} ${themeToken("spacing.md")}`,
     textAlign: orientation === "vertical" ? "left" : "center",
     outline: "none",
@@ -491,11 +491,11 @@ export function TabsTrigger({
     ...(indicator === "none"
       ? orientation === "horizontal"
         ? {
-            borderBottom: `2px solid ${active ? colors.primary[600] : "transparent"}`,
+            borderBottom: `2px solid ${active ? themeToken("primary.600") : "transparent"}`,
             marginBottom: "-1px",
           }
         : {
-            borderRight: `2px solid ${active ? colors.primary[600] : "transparent"}`,
+            borderRight: `2px solid ${active ? themeToken("primary.600") : "transparent"}`,
             marginRight: "-1px",
           }
       : orientation === "horizontal"

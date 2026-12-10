@@ -7,7 +7,7 @@ import React, {
   useState,
 } from "react";
 import { createPortal } from "react-dom";
-import { colors, themeToken } from "../theme/tokens";
+import { themeToken } from "../theme/tokens";
 import { mergeRefs } from "../../utils/mergeRefs";
 import type { TooltipPlacement, TooltipProps, TooltipTriggerProps } from "./Tooltip.types";
 
@@ -165,7 +165,7 @@ export function Tooltip({
             fontSize: themeToken("text.sm"),
             lineHeight: 1.35,
             color: themeToken("white"),
-            backgroundColor: colors.secondary[900],
+            backgroundColor: themeToken("secondary.900"),
             boxShadow: themeToken("shadow.md"),
             pointerEvents: "none",
           }}

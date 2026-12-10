@@ -1,5 +1,5 @@
 import React, { useCallback } from "react";
-import { colors, themeToken } from "../theme/tokens";
+import { themeToken } from "../theme/tokens";
 import type { DataTableProps, DataTableSortState } from "./Table.types";
 import {
   cycleSort,
@@ -35,7 +35,7 @@ export function DataTable<T extends object>(props: DataTableProps<T>) {
         <Table variant={variant} size={size} striped={false} stickyHeader={false} {...tableProps}>
           <Table.Tbody>
             <Table.Tr>
-              <Table.Td style={{ color: colors.secondary[600] }}>{emptyContent ?? "—"}</Table.Td>
+              <Table.Td style={{ color: themeToken("secondary.600") }}>{emptyContent ?? "—"}</Table.Td>
             </Table.Tr>
           </Table.Tbody>
         </Table>
@@ -84,7 +84,7 @@ export function DataTable<T extends object>(props: DataTableProps<T>) {
                     }}
                   >
                     <span>{col.header}</span>
-                    <span aria-hidden style={{ fontSize: themeToken("text.xs"), color: colors.secondary[500] }}>
+                    <span aria-hidden style={{ fontSize: themeToken("text.xs"), color: themeToken("secondary.500") }}>
                       {sort?.columnId === col.id ? (sort.direction === "asc" ? "▲" : "▼") : "⇅"}
                     </span>
                   </button>
@@ -109,7 +109,7 @@ export function DataTable<T extends object>(props: DataTableProps<T>) {
         <Table.Tbody>
           {data.length === 0 ?
             <Table.Tr>
-              <Table.Td colSpan={Math.max(colCount, 1)} style={{ color: colors.secondary[600] }}>
+              <Table.Td colSpan={Math.max(colCount, 1)} style={{ color: themeToken("secondary.600") }}>
                 {emptyContent ?? "—"}
               </Table.Td>
             </Table.Tr>

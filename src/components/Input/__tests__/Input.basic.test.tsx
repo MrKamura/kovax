@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { render, screen, fireEvent } from '@testing-library/react';
-import { colors } from '../../theme/tokens';
 import { Input } from '../Input';
 
 describe('Input', () => {
@@ -64,9 +63,9 @@ describe('Input', () => {
 
   it('applies variant filled background', () => {
     render(<Input variant="filled" aria-label="Filled" placeholder="Filled" />);
-    expect(screen.getByPlaceholderText('Filled')).toHaveStyle({
-      backgroundColor: colors.secondary[50],
-    });
+    const el = screen.getByPlaceholderText('Filled');
+    // background is set via the `background` shorthand (not backgroundColor)
+    expect(el.style.background).toContain('var(--kx-color-secondary-50');
   });
 
   it('drops shadow for outline variant', () => {

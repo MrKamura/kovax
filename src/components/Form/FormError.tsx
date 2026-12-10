@@ -1,5 +1,5 @@
 import React from 'react';
-import { colors, themeToken } from '../theme/tokens';
+import { themeToken } from '../theme/tokens';
 import { SpacingProps } from '../../types/spacing';
 import { getSpacingStyles } from '../../utils/styleUtils';
 import { HStack } from '../Layout/HStack';
@@ -27,7 +27,7 @@ export const FormError: React.FC<FormErrorProps> = ({
       role="alert"
       aria-live="polite"
       style={{
-        color: colors.error[500],
+        color: themeToken("error.500"),
         fontSize: themeToken("text.sm"),
         marginTop: themeToken("spacing.xs"),
         ...spacingStyles,

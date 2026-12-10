@@ -10,7 +10,7 @@ import React, {
   useState,
 } from "react";
 import { createPortal } from "react-dom";
-import { colors, themeToken } from "../theme/tokens";
+import { themeToken } from "../theme/tokens";
 import { useBodyScrollLock } from "../../core/hooks/useBodyScrollLock";
 import { useFocusTrap } from "../../core/hooks/useFocusTrap";
 import { mergeRefs } from "../../utils/mergeRefs";
@@ -190,7 +190,7 @@ export function DialogContent({
           padding: themeToken("spacing.lg"),
           borderRadius: themeToken("borderRadius.md"),
           background: themeToken("white"),
-          border: `1px solid ${colors.secondary[200]}`,
+          border: `1px solid ${themeToken("secondary.200")}`,
           boxShadow: themeToken("shadow.xl"),
           outline: "none",
           maxHeight: "min(90vh, 640px)",
@@ -218,7 +218,7 @@ export function DialogTitle({ style, className, ...rest }: DialogTitleProps) {
         margin: `0 0 ${themeToken("spacing.sm")}`,
         fontSize: themeToken("text.xl"),
         fontWeight: 600,
-        color: colors.secondary[900],
+        color: themeToken("secondary.900"),
         lineHeight: 1.25,
         ...style,
       }}
@@ -244,7 +244,7 @@ export function DialogDescription({ style, className, ...rest }: DialogDescripti
       style={{
         margin: `0 0 ${themeToken("spacing.md")}`,
         fontSize: themeToken("text.sm"),
-        color: colors.secondary[600],
+        color: themeToken("secondary.600"),
         lineHeight: 1.45,
         ...style,
       }}
@@ -285,7 +285,7 @@ export function DialogClose({ children }: DialogCloseProps) {
         marginTop: themeToken("spacing.md"),
         padding: `${themeToken("spacing.sm")} ${themeToken("spacing.md")}`,
         borderRadius: themeToken("borderRadius.md"),
-        border: `1px solid ${colors.secondary[300]}`,
+        border: `1px solid ${themeToken("secondary.300")}`,
         background: themeToken("white"),
         cursor: "pointer",
         fontSize: themeToken("text.sm"),

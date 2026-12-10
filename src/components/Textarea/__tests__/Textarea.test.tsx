@@ -1,6 +1,5 @@
 import React from "react";
 import { render, screen, fireEvent } from "@testing-library/react";
-import { colors } from "../../theme/tokens";
 import { Textarea } from "../Textarea";
 
 describe("Textarea", () => {
@@ -35,9 +34,9 @@ describe("Textarea", () => {
 
   it("applies variant filled background", () => {
     render(<Textarea variant="filled" aria-label="Fill" placeholder="Fill" />);
-    expect(screen.getByPlaceholderText("Fill")).toHaveStyle({
-      backgroundColor: colors.secondary[50],
-    });
+    const el = screen.getByPlaceholderText("Fill");
+    // background is set via the `background` shorthand (not backgroundColor)
+    expect(el.style.background).toContain('var(--kx-color-secondary-50');
   });
 
   it("character counter when maxLength set", () => {

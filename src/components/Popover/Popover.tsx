@@ -11,7 +11,7 @@ import React, {
   useState,
 } from "react";
 import { createPortal } from "react-dom";
-import { colors, themeToken } from "../theme/tokens";
+import { themeToken } from "../theme/tokens";
 import { mergeRefs } from "../../utils/mergeRefs";
 import type {
   PopoverContentProps,
@@ -307,7 +307,7 @@ export function PopoverContent({
     padding: themeToken("spacing.md"),
     borderRadius: themeToken("borderRadius.md"),
     background: themeToken("white"),
-    border: `1px solid ${colors.secondary[200]}`,
+    border: `1px solid ${themeToken("secondary.200")}`,
     boxShadow: themeToken("shadow.lg"),
     outline: "none",
     ...style,

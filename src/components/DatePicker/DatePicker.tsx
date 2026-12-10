@@ -6,7 +6,7 @@ import { HStack } from "../Layout/HStack";
 import { VStack } from "../Layout/VStack";
 import { Input } from "../Input/Input";
 import { Popover } from "../Popover/Popover";
-import { colors, themeToken } from "../theme/tokens";
+import { themeToken } from "../theme/tokens";
 import { dayPickerCssVariables } from "./calendarCssVars";
 import type { DatePickerProps } from "./DatePicker.types";
 import { applyTimeToDate, extractHHMM } from "./datePickerTimeUtils";
@@ -121,7 +121,7 @@ export function DatePicker(props: DatePickerProps) {
   const rootStyle = useMemo(
     () => ({
       ...dayPickerCssVariables(colorScheme),
-      color: colors.secondary[900],
+      color: themeToken("secondary.900"),
       fontSize: "0.875rem",
     }),
     [colorScheme],

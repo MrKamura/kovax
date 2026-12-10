@@ -93,9 +93,9 @@ export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(function 
   const sz = typeof size === "string" && size in sizePadding ? size : "md";
   const sp = sizePadding[sz as keyof typeof sizePadding];
 
-  const baseColor = colors[colorScheme][500];
+  const baseColor = themeToken(`${colorScheme}.500`);
   const idleBorder: string =
-    variant === "filled" ? colors.secondary[200] : colors.secondary[300];
+    variant === "filled" ? themeToken("secondary.200") : themeToken("secondary.300");
 
   const [isFocused, setIsFocused] = React.useState(false);
   const { focusVisible, onFocus: fvFocus, onBlur: fvBlur } = useFocusVisible<HTMLSelectElement>(
@@ -103,17 +103,17 @@ export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(function 
   );
 
   let borderCol = idleBorder;
-  if (isInvalid) borderCol = colors.error[500];
+  if (isInvalid) borderCol = themeToken("error.500");
   else if (isFocused && !isDisabled) borderCol = baseColor;
 
   const background =
-    isDisabled ? colors.secondary[100]
-    : variant === "filled" ? colors.secondary[50]
+    isDisabled ? themeToken("secondary.100")
+    : variant === "filled" ? themeToken("secondary.50")
     : variant === "outline" ? "transparent"
     : themeToken("white");
 
   const boxShadowDefault = variant !== "default" ? "none" : themeToken("shadow.sm");
-  const ringOuter = isInvalid ? colors.error[500] : baseColor;
+  const ringOuter = isInvalid ? themeToken("error.500") : baseColor;
   const focusVisibleRing =
     focusVisible && !isDisabled
       ? `0 0 0 2px ${themeToken("white")}, 0 0 0 4px ${ringOuter}`
@@ -175,7 +175,7 @@ export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(function 
     fontSize: sp.fontSize,
     fontFamily: "inherit",
     lineHeight: 1.25,
-    color: colors.secondary[900],
+    color: themeToken("secondary.900"),
     borderRadius: themeToken("borderRadius.md"),
     border: `1px solid ${borderCol}`,
     backgroundColor: background,
