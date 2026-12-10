@@ -251,6 +251,9 @@ export const componentMetadata: ComponentMeta[] = [
 
 /**
  * Get component metadata by name
+ * 
+ * @param name - Component name (e.g., "Button", "Input")
+ * @returns Component metadata or null if not found
  */
 export function getComponentMetadata(name: string): ComponentMeta | null {
   return componentMetadata.find((c) => c.name.toLowerCase() === name.toLowerCase()) || null;
@@ -258,6 +261,9 @@ export function getComponentMetadata(name: string): ComponentMeta | null {
 
 /**
  * Get all components, optionally filtered by category
+ * 
+ * @param category - Optional category filter (e.g., "Forms", "Overlays")
+ * @returns Array of component metadata
  */
 export function getAllComponents(category?: string): ComponentMeta[] {
   if (!category) return componentMetadata;

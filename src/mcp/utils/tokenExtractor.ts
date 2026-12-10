@@ -1,8 +1,33 @@
 import { TokenCategory, TokenMeta } from "../types";
 import { colors, sizes, shadows, fontWeights, lineHeights, letterSpacings, motion, zIndices, breakpoints } from "../../components/theme/tokens";
 
+// Token index for O(1) lookup
+const tokenIndex = new Map<string, TokenMeta>();
+let indexBuilt = false;
+
+function buildTokenIndex() {
+  if (indexBuilt) return;
+  const categories = extractTokens();
+  for (const category of categories) {
+    for (const token of category.tokens) {
+      tokenIndex.set(token.path, token);
+    }
+  }
+  indexBuilt = true;
+}
+
+/**
+ * Get a token by its path (e.g., "colors.primary.500")
+ */
+export function getTokenByPath(path: string): TokenMeta | null {
+  buildTokenIndex();
+  return tokenIndex.get(path) || null;
+}
+
 /**
  * Extract all design tokens from the library
+ * 
+ * @returns Array of token categories with their tokens
  */
 export function extractTokens(): TokenCategory[] {
   const categories: TokenCategory[] = [];

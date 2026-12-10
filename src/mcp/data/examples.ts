@@ -284,7 +284,10 @@ export function TokenExample() {
 ];
 
 /**
- * Search examples by query
+ * Search examples by query, component name, or tags
+ * 
+ * @param query - Search query (e.g., "form", "button", "modal")
+ * @returns Array of matching examples
  */
 export function searchExamples(query: string): ExampleMeta[] {
   const lowerQuery = query.toLowerCase();
@@ -299,7 +302,10 @@ export function searchExamples(query: string): ExampleMeta[] {
 }
 
 /**
- * Get example by name
+ * Get a specific code example by name
+ * 
+ * @param name - Example name (e.g., "login-form", "basic-button")
+ * @returns Example object or null if not found
  */
 export function getExample(name: string): ExampleMeta | null {
   return examples.find((e) => e.name === name) || null;

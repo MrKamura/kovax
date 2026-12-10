@@ -4,10 +4,11 @@ import {
   CallToolRequestSchema,
   ListToolsRequestSchema,
 } from "@modelcontextprotocol/sdk/types.js";
-import { extractTokens } from "./utils/tokenExtractor";
+import { extractTokens, getTokenByPath } from "./utils/tokenExtractor";
 import { examples, searchExamples, getExample } from "./data/examples";
 import { getAllComponents } from "./data/components";
-import { ComponentMeta, TokenCategory, ExampleMeta } from "./types";
+import { TokenCategory } from "./types";
+import { version } from "../../package.json";
 
 // Cache extracted data
 let tokensCache: TokenCategory[] | null = null;
@@ -23,7 +24,7 @@ function getTokens(): TokenCategory[] {
 const server = new Server(
   {
     name: "kovax-react",
-    version: "0.9.0",
+    version,
   },
   {
     capabilities: {
@@ -129,12 +130,8 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
   try {
     switch (name) {
       case "list_components": {
-        const components = getAllComponents();
         const category = args?.category as string | undefined;
-        
-        const filtered = category
-          ? components.filter((c) => c.category.toLowerCase() === category.toLowerCase())
-          : components;
+        const filtered = getAllComponents(category);
 
         return {
           content: [
@@ -156,7 +153,19 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
       }
 
       case "get_component": {
-        const componentName = args?.name as string;
+        const componentName = args?.name;
+        if (typeof componentName !== "string") {
+          return {
+            content: [
+              {
+                type: "text",
+                text: "Missing required argument: name",
+              },
+            ],
+            isError: true,
+          };
+        }
+
         const component = getAllComponents().find(
           (c) => c.name.toLowerCase() === componentName.toLowerCase()
         );
@@ -214,37 +223,55 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
       }
 
       case "get_token": {
-        const tokenPath = args?.path as string;
-        const tokens = getTokens();
+        const tokenPath = args?.path;
+        if (typeof tokenPath !== "string") {
+          return {
+            content: [
+              {
+                type: "text",
+                text: "Missing required argument: path",
+              },
+            ],
+            isError: true,
+          };
+        }
 
-        // Find token by path
-        for (const category of tokens) {
-          const token = category.tokens.find((t) => t.path === tokenPath);
-          if (token) {
-            return {
-              content: [
-                {
-                  type: "text",
-                  text: JSON.stringify(token, null, 2),
-                },
-              ],
-            };
-          }
+        const token = getTokenByPath(tokenPath);
+        if (!token) {
+          return {
+            content: [
+              {
+                type: "text",
+                text: `Token "${tokenPath}" not found. Use list_tokens to see available tokens.`,
+              },
+            ],
+            isError: true,
+          };
         }
 
         return {
           content: [
             {
               type: "text",
-              text: `Token "${tokenPath}" not found. Use list_tokens to see available tokens.`,
+              text: JSON.stringify(token, null, 2),
             },
           ],
-          isError: true,
         };
       }
 
       case "search_examples": {
-        const query = args?.query as string;
+        const query = args?.query;
+        if (typeof query !== "string") {
+          return {
+            content: [
+              {
+                type: "text",
+                text: "Missing required argument: query",
+              },
+            ],
+            isError: true,
+          };
+        }
         const results = searchExamples(query);
 
         return {
@@ -269,7 +296,19 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
       }
 
       case "get_example": {
-        const exampleName = args?.name as string;
+        const exampleName = args?.name;
+        if (typeof exampleName !== "string") {
+          return {
+            content: [
+              {
+                type: "text",
+                text: "Missing required argument: name",
+              },
+            ],
+            isError: true,
+          };
+        }
+
         const example = getExample(exampleName);
 
         if (!example) {
