@@ -5,6 +5,7 @@ import { DocFooter } from "./components/DocFooter";
 import { LanguageSwitcher } from "./components/LanguageSwitcher";
 import { IntroSection } from "./sections/IntroSection";
 import { DocumentationSection } from "./sections/DocumentationSection";
+import { QuickStartSection } from "./sections/QuickStartSection";
 import { LayoutSection } from "./sections/LayoutSection";
 import { ButtonSection } from "./sections/ButtonSection";
 import { InputSection } from "./sections/InputSection";
@@ -162,6 +163,10 @@ export default function App({
     { lang: route.lang, area: "docs", component: route.component },
     baseUrl,
   );
+  const quickStartHref = pathnameForRoute(
+    { lang: route.lang, area: "quickStart", component: route.component },
+    baseUrl,
+  );
 
   const navValue = useMemo(
     () => ({
@@ -234,6 +239,21 @@ export default function App({
                   {t("nav.components")}
                 </a>
                 <a
+                  href={quickStartHref}
+                  className="doc-header-tab"
+                  data-active={area === "quickStart"}
+                  aria-current={area === "quickStart" ? "page" : undefined}
+                  onClick={(e) =>
+                    spaNavClick(e, navigate, {
+                      lang: route.lang,
+                      area: "quickStart",
+                      component: route.component,
+                    })
+                  }
+                >
+                  {t("nav.quickStart")}
+                </a>
+                <a
                   href={docsHref}
                   className="doc-header-tab"
                   data-active={area === "docs"}
@@ -296,7 +316,7 @@ export default function App({
             className={[
               "doc-main",
               area === "home" ? "doc-main--home" : "",
-              area === "docs" ? "doc-main--docs" : "",
+              area === "docs" || area === "quickStart" ? "doc-main--docs" : "",
               area === "components" && component === "tokens"
                 ? "doc-main--tokens"
                 : "",
@@ -305,6 +325,7 @@ export default function App({
               .join(" ")}
           >
             {area === "home" && <IntroSection />}
+            {area === "quickStart" && <QuickStartSection />}
             {area === "docs" && <DocumentationSection />}
             {area === "components" && component === "tokens" && <TokensSection />}
             {area === "components" && component === "theme" && <ThemeSection />}

@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { Checkbox, Switch, VStack, Text } from "kovax-react";
+import { Checkbox, Radio, RadioGroup, Switch, VStack, Text } from "kovax-react";
 
 const meta = {
   title: "Components/Form controls",
@@ -30,5 +30,17 @@ export const CheckboxDisabled: Story = {
     <Checkbox disabled defaultChecked>
       Disabled option
     </Checkbox>
+  ),
+};
+
+export const RadioGroupDefault: Story = {
+  render: () => (
+    <RadioGroup name="sb-plan" defaultValue="pro">
+      <VStack align="stretch" gap={8}>
+        <Radio value="free">Free</Radio>
+        <Radio value="pro">Pro</Radio>
+        <Radio value="team">Team</Radio>
+      </VStack>
+    </RadioGroup>
   ),
 };

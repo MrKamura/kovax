@@ -27,6 +27,7 @@ export default defineConfig({
     server: "src/entries/server.ts",
     "react-hook-form": "src/entries/react-hook-form.ts",
     "tanstack-form": "src/entries/tanstack-form.ts",
+    mcp: "src/mcp/index.ts",
   },
   format: ["esm", "cjs"],
   dts: true,
@@ -41,6 +42,8 @@ export default defineConfig({
     "react-day-picker",
     "react-hook-form",
     "@tanstack/react-form",
+    "@modelcontextprotocol/sdk",
+    "ts-morph",
   ],
   async onSuccess() {
     const patched = addUseClientBanner();

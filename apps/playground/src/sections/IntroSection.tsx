@@ -25,8 +25,8 @@ export function IntroSection() {
     { lang: route.lang, area: "components", component: "tokens" },
     baseUrl,
   );
-  const docsHref = pathnameForRoute(
-    { lang: route.lang, area: "docs", component: "tokens" },
+  const quickStartHref = pathnameForRoute(
+    { lang: route.lang, area: "quickStart", component: "tokens" },
     baseUrl,
   );
 
@@ -55,17 +55,17 @@ export function IntroSection() {
             {t("intro.ctaComponents")}
           </a>
           <a
-            href={docsHref}
+            href={quickStartHref}
             className="intro-cta intro-cta--secondary"
             onClick={(e) =>
               spaNavClick(e, navigate, {
                 lang: route.lang,
-                area: "docs",
+                area: "quickStart",
                 component: "tokens",
               })
             }
           >
-            {t("intro.ctaDocs")}
+            {t("intro.ctaQuickStart")}
           </a>
         </div>
         <SupportDonateLinks variant="hero" />

@@ -29,6 +29,7 @@ export function siteTitleForRoute(route: SiteRoute, t: TFunction): string {
   const brand = t("seo.brandSuffix");
   if (route.area === "home") return t("seo.homeTitle", { brand });
   if (route.area === "docs") return t("seo.docsTitle", { brand });
+  if (route.area === "quickStart") return t("seo.quickStartTitle", { brand });
   const labelKey = COMPONENT_KEYS[route.component];
   const label = t(labelKey);
   return t("seo.componentTitle", { label, brand });
@@ -37,6 +38,7 @@ export function siteTitleForRoute(route: SiteRoute, t: TFunction): string {
 export function siteDescriptionForRoute(route: SiteRoute, t: TFunction): string {
   if (route.area === "home") return t("seo.homeDescription");
   if (route.area === "docs") return t("seo.docsDescription");
+  if (route.area === "quickStart") return t("seo.quickStartDescription");
   const labelKey = COMPONENT_KEYS[route.component];
   const label = t(labelKey);
   return t("seo.componentDescription", { label });

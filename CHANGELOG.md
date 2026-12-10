@@ -1,3 +1,43 @@
+# [0.9.0](https://github.com/MrKamura/kovax/compare/v0.8.0...v0.9.0) (2026-12-10)
+
+
+### Features
+
+#### MCP Server (Model Context Protocol)
+
+* **`kovax-react/mcp`** — new entry point exposing MCP server for AI assistant integration
+* **6 MCP tools** — `list_components`, `get_component`, `list_tokens`, `get_token`, `search_examples`, `get_example`
+* **Component metadata** — Button, Input, Modal, Tooltip, ThemeProvider with full props, types, and descriptions
+* **Design tokens** — 130+ tokens across 12 categories (colors, spacing, typography, shadows, motion, z-indices, breakpoints)
+* **Code examples** — 10 ready-to-use examples (buttons, forms, modals, theming)
+* **AI-friendly** — enables Cursor, Claude, Copilot to generate accurate Kovax code without hallucinations
+
+#### Dependencies
+
+* **`@modelcontextprotocol/sdk`** — official MCP SDK for TypeScript
+* **`ts-morph`** — TypeScript AST parsing (for future dynamic extraction)
+* **`zod`** — runtime type validation
+
+### Documentation
+
+* **`docs/MCP.md`** — complete MCP server documentation with usage examples
+* **`MCP_IMPLEMENTATION.md`** — implementation summary and architecture
+* **README.md** — added MCP server link to documentation table
+
+### Tests
+
+* **`src/mcp/__tests__/mcp.test.ts`** — 6 tests covering components, tokens, and examples
+
+### Release notes (Russian) · Заметки о выпуске
+
+* **`kovax-react/mcp`** — MCP-сервер для интеграции с AI-ассистентами (Cursor, Claude, Copilot).
+* **6 инструментов MCP** — список компонентов, детали компонента, токены, примеры кода.
+* **Метаданные компонентов** — Button, Input, Modal, Tooltip, ThemeProvider с полными пропсами и типами.
+* **130+ токенов дизайна** — цвета, отступы, типографика, тени, анимации, z-индексы, брейкпоинты.
+* **10 примеров кода** — готовые примеры для кнопок, форм, модальных окон, темизации.
+* **AI-friendly** — ассистенты могут точно генерировать код Kovax без галлюцинаций.
+
+
 # [0.8.0](https://github.com/MrKamura/kovax/compare/v0.7.0...v0.8.0) (2026-05-19)
 
 

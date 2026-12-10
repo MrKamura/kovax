@@ -5,6 +5,8 @@
     "homeDescription": "Живые демо React-компонентов (kovax-react), Markdown из репозитория и дизайн-токены — лицензия MIT.",
     "docsTitle": "Документация — {{brand}}",
     "docsDescription": "Документация в Markdown из docs/: импорты, таблицы пропсов и гайды по вёрстке, формам, оверлеям и др.",
+    "quickStartTitle": "Быстрый старт — {{brand}}",
+    "quickStartDescription": "Установка kovax-react в React или Next.js App Router: импорты, ThemeProvider, RSC entry points, ColorModeScript и Tailwind v4.",
     "componentTitle": "{{label}} — {{brand}}",
     "componentDescription": "Живые примеры раздела «{{label}}» на площадке Kovax React."
   },
@@ -13,6 +15,7 @@
     "mainAria": "Основные разделы",
     "home": "Главная",
     "components": "Компоненты",
+    "quickStart": "Быстрый старт",
     "documentation": "Документация"
   },
   "sidebar": {
@@ -80,6 +83,7 @@
     "heroBadge": "kovax-react v{{version}} · живая среда",
     "heroLead": "Компоненты с вкладками Превью / Код и те же тексты из репозитория в Markdown — адаптивная вёрстка и закреплённая шапка.",
     "ctaComponents": "К компонентам",
+    "ctaQuickStart": "Быстрый старт",
     "ctaDocs": "Открыть документацию",
     "cardsAria": "Краткий обзор",
     "cardDemosTitle": "Живые демо",
@@ -95,13 +99,18 @@
     "runTitle": "Запуск",
     "runBody": "Из корня репозитория: <code>npm install</code>, затем <code>npm run dev:playground</code> (прод-сборка: <code>npm run build:playground</code>). Дополнительные флаги Vite: <code>npm run dev -w kovax-playground -- --host</code>."
   },
+  "quickStart": {
+    "title": "Быстрый старт",
+    "lead": "Минимальная настройка для React и Next.js App Router — установка, импорты, <code>ThemeProvider</code>, RSC entry points и опционально Tailwind v4.",
+    "meta": "QUICK_START.md — Getting started; Next.js App Router; Tailwind v4"
+  },
   "documentation": {
     "title": "Документация",
     "lead": "Markdown из каталога <code>docs/</code> репозитория: импорты, таблицы пропсов и примеры. Для **Overlays** сочетайте **Документация → Overlays** и **Компоненты → Overlays**; для **Menu** — **Документация → Menu** и **Компоненты → Menu**; для **Tabs** — **Документация → Tabs** и **Компоненты → Tabs**; для **Accordion / Collapsible** — **Документация → Accordion** и **Компоненты → Accordion**; для **Alert** — **Документация → Alert** и **Компоненты → Alert**; для **Progress** — **Документация → Progress** и **Компоненты → Progress**; для **Skeleton** — **Документация → Skeleton** и **Компоненты → Skeleton**; для **Date picker** — **Документация → Date picker** и **Компоненты → Date picker**; для **Table** — **Документация → Table** и **Компоненты → Table**; для **Pagination** — **Документация → Pagination** и **Компоненты → Pagination**; для **Avatar** — **Документация → Avatar** и **Компоненты → Avatar**; для **Badge** — **Документация → Badge** и **Компоненты → Badge**.",
     "topicBarAria": "Раздел документации",
+    "topicSelectLabel": "Раздел",
     "topics": {
       "foundation": "Основы",
-      "quickStart": "Быстрый старт",
       "releases": "Релизы",
       "layout": "Layout",
       "typography": "Typography",
@@ -125,7 +134,6 @@
     },
     "hints": {
       "foundation": "README, Tokens, Design system",
-      "quickStart": "QUICK_START.md — установка React и Next.js; Getting started; App Router; Tailwind v4",
       "releases": "CHANGELOG.md — все версии с 0.2.0 до текущей",
       "layout": "docs/components/Layout/",
       "typography": "docs/components/Typography/",

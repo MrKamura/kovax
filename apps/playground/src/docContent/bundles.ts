@@ -91,7 +91,7 @@ export const typographyDocumentationMarkdown = [
   typographyList,
 ].join(mdSep);
 
-/** Quick start: React + Next.js minimal setup, then detailed guides */
+/** Quick start page: install guides for React, Next.js, and Tailwind */
 export const quickStartDocumentationMarkdown = [
   quickStart,
   gettingStarted,

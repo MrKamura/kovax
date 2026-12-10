@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { Input, VStack, FormControl, FormLabel } from "kovax-react";
+import { Input, Textarea, VStack, FormControl, FormLabel } from "kovax-react";
 
 const meta = {
   title: "Components/Input",
@@ -44,4 +44,24 @@ export const Invalid: Story = {
     "aria-invalid": true,
     defaultValue: "bad@",
   },
+};
+
+export const TextareaDefault: Story = {
+  render: () => (
+    <FormControl style={{ minWidth: 320 }}>
+      <FormLabel htmlFor="sb-textarea">Message</FormLabel>
+      <Textarea id="sb-textarea" placeholder="Write a short note…" rows={4} />
+    </FormControl>
+  ),
+};
+
+export const TextareaInvalid: Story = {
+  render: () => (
+    <Textarea
+      placeholder="Too short"
+      aria-invalid
+      defaultValue="Hi"
+      style={{ minWidth: 320 }}
+    />
+  ),
 };

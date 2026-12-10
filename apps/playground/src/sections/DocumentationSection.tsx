@@ -8,7 +8,6 @@ import {
   formDocumentationMarkdown,
   inputDocumentationMarkdown,
   introDocumentationMarkdown,
-  quickStartDocumentationMarkdown,
   releasesDocumentationMarkdown,
   layoutDocumentationMarkdown,
   selectDocumentationMarkdown,
@@ -29,7 +28,6 @@ import {
 
 type DocTopicId =
   | "foundation"
-  | "quickStart"
   | "releases"
   | "layout"
   | "typography"
@@ -55,10 +53,6 @@ const TOPICS: { id: DocTopicId; markdown: string }[] = [
   {
     id: "foundation",
     markdown: introDocumentationMarkdown,
-  },
-  {
-    id: "quickStart",
-    markdown: quickStartDocumentationMarkdown,
   },
   {
     id: "releases",
@@ -162,26 +156,47 @@ export function DocumentationSection() {
         <SupportDonateLinks variant="inline" />
       </div>
 
-      <div
-        className="doc-docs-topic-bar"
-        role="tablist"
-        aria-label={t("documentation.topicBarAria")}
-      >
-        {TOPICS.map((x) => (
-          <button
-            key={x.id}
-            type="button"
-            role="tab"
-            id={`${uid}-tab-${x.id}`}
-            aria-selected={topic === x.id}
-            tabIndex={topic === x.id ? 0 : -1}
-            className="doc-docs-topic-tab"
-            data-active={topic === x.id}
-            onClick={() => setTopic(x.id)}
+      <div className="doc-docs-toolbar">
+        <label className="doc-docs-topic-select-wrap" htmlFor={`${uid}-topic-select`}>
+          <span className="doc-docs-topic-select-label">
+            {t("documentation.topicSelectLabel")}
+          </span>
+          <select
+            id={`${uid}-topic-select`}
+            className="doc-docs-topic-select"
+            value={topic}
+            aria-label={t("documentation.topicBarAria")}
+            onChange={(e) => setTopic(e.target.value as DocTopicId)}
           >
-            {t(`documentation.topics.${x.id}`)}
-          </button>
-        ))}
+            {TOPICS.map((x) => (
+              <option key={x.id} value={x.id}>
+                {t(`documentation.topics.${x.id}`)}
+              </option>
+            ))}
+          </select>
+        </label>
+
+        <div
+          className="doc-docs-topic-bar"
+          role="tablist"
+          aria-label={t("documentation.topicBarAria")}
+        >
+          {TOPICS.map((x) => (
+            <button
+              key={x.id}
+              type="button"
+              role="tab"
+              id={`${uid}-tab-${x.id}`}
+              aria-selected={topic === x.id}
+              tabIndex={topic === x.id ? 0 : -1}
+              className="doc-docs-topic-tab"
+              data-active={topic === x.id}
+              onClick={() => setTopic(x.id)}
+            >
+              {t(`documentation.topics.${x.id}`)}
+            </button>
+          ))}
+        </div>
       </div>
       <p className="doc-docs-topic-meta">{t(`documentation.hints.${current.id}`)}</p>
 

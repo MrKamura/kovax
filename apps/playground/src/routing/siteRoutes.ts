@@ -1,6 +1,6 @@
 export type Lang = "en" | "ru";
 
-export type Area = "home" | "components" | "docs";
+export type Area = "home" | "components" | "docs" | "quickStart";
 
 export type ComponentPage =
   | "tokens"
@@ -77,6 +77,7 @@ export function pathnameForRoute(route: SiteRoute, base: string): string {
   const parts: string[] = [];
   if (route.lang === "ru") parts.push("ru");
   if (route.area === "docs") parts.push("docs");
+  else if (route.area === "quickStart") parts.push("quick-start");
   else if (route.area === "components") {
     parts.push("components", COMPONENT_TO_SLUG[route.component]);
   }
@@ -126,6 +127,10 @@ export function parsePathname(pathname: string, base: string): SiteRoute {
     return { lang, area: "docs", component: "tokens" };
   }
 
+  if (pathSegs[0] === "quick-start" && pathSegs.length === 1) {
+    return { lang, area: "quickStart", component: "tokens" };
+  }
+
   if (
     pathSegs[0] === "components" &&
     pathSegs.length === 2 &&
@@ -147,6 +152,7 @@ export function allStaticRoutes(): SiteRoute[] {
   for (const lang of ["en", "ru"] as const) {
     routes.push({ lang, area: "home", component: "tokens" });
     routes.push({ lang, area: "docs", component: "tokens" });
+    routes.push({ lang, area: "quickStart", component: "tokens" });
     for (const component of components) {
       routes.push({ lang, area: "components", component });
     }
@@ -159,6 +165,7 @@ export function htmlOutputPath(route: SiteRoute): string {
   const parts: string[] = [];
   if (route.lang === "ru") parts.push("ru");
   if (route.area === "docs") parts.push("docs");
+  else if (route.area === "quickStart") parts.push("quick-start");
   else if (route.area === "components") {
     parts.push("components", COMPONENT_TO_SLUG[route.component]);
   }

@@ -5,6 +5,8 @@
     "homeDescription": "Live React component demos (kovax-react), bundled Markdown docs from the repo, and design tokens — MIT licensed.",
     "docsTitle": "Documentation — {{brand}}",
     "docsDescription": "Markdown documentation from docs/: imports, props tables, and guides for layout, forms, overlays, and more.",
+    "quickStartTitle": "Quick start — {{brand}}",
+    "quickStartDescription": "Install kovax-react in React or Next.js App Router: imports, ThemeProvider, RSC entry points, ColorModeScript, and Tailwind v4.",
     "componentTitle": "{{label}} — {{brand}}",
     "componentDescription": "Live examples for {{label}} in the Kovax React playground."
   },
@@ -13,6 +15,7 @@
     "mainAria": "Main sections",
     "home": "Home",
     "components": "Components",
+    "quickStart": "Quick start",
     "documentation": "Documentation"
   },
   "sidebar": {
@@ -80,6 +83,7 @@
     "heroBadge": "kovax-react v{{version}} · live workspace",
     "heroLead": "Try components with Preview / Code, or read the same Markdown from the repo — responsive layout and sticky navigation.",
     "ctaComponents": "Browse components",
+    "ctaQuickStart": "Quick start",
     "ctaDocs": "Open documentation",
     "cardsAria": "Quick overview",
     "cardDemosTitle": "Live demos",
@@ -95,13 +99,18 @@
     "runTitle": "Run locally",
     "runBody": "From the repo root: <code>npm install</code>, then <code>npm run dev:playground</code> (production build: <code>npm run build:playground</code>). Extra Vite flags: <code>npm run dev -w kovax-playground -- --host</code>."
   },
+  "quickStart": {
+    "title": "Quick start",
+    "lead": "Minimal setup for React and Next.js App Router — install, imports, <code>ThemeProvider</code>, RSC entry points, and optional Tailwind v4.",
+    "meta": "QUICK_START.md — Getting started; Next.js App Router; Tailwind v4"
+  },
   "documentation": {
     "title": "Documentation",
     "lead": "Markdown from the repo <code>docs/</code> folder: imports, props tables, and examples. For **Overlays**, pair **Documentation → Overlays** with **Components → Overlays**; for **Menu**, pair **Documentation → Menu** with **Components → Menu**; for **Tabs**, pair **Documentation → Tabs** with **Components → Tabs**; for **Accordion / Collapsible**, pair **Documentation → Accordion** with **Components → Accordion**; for **Alert**, pair **Documentation → Alert** with **Components → Alert**; for **Progress**, pair **Documentation → Progress** with **Components → Progress**; for **Skeleton**, pair **Documentation → Skeleton** with **Components → Skeleton**; for **Date picker**, pair **Documentation → Date picker** with **Components → Date picker**; for **Table**, pair **Documentation → Table** with **Components → Table**; for **Pagination**, pair **Documentation → Pagination** with **Components → Pagination**; for **Avatar**, pair **Documentation → Avatar** with **Components → Avatar**; for **Badge**, pair **Documentation → Badge** with **Components → Badge**.",
     "topicBarAria": "Documentation topic",
+    "topicSelectLabel": "Topic",
     "topics": {
       "foundation": "Foundation",
-      "quickStart": "Quick start",
       "releases": "Releases",
       "layout": "Layout",
       "typography": "Typography",
@@ -125,7 +134,6 @@
     },
     "hints": {
       "foundation": "README, Tokens, Design system",
-      "quickStart": "QUICK_START.md — React & Next.js install; Getting started; App Router; Tailwind v4",
       "releases": "CHANGELOG.md — all versions from 0.2.0 to current",
       "layout": "docs/components/Layout/",
       "typography": "docs/components/Typography/",

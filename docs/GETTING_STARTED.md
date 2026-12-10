@@ -1,6 +1,6 @@
 # Getting started
 
-See also: [Quick start](./QUICK_START.md) — condensed React & Next.js setup on the playground.
+See also: [Quick start](./QUICK_START.md) — condensed React & Next.js setup on the playground ([/quick-start/](https://mrkamura.github.io/kovax/quick-start/)).
 
 ## Install
 
