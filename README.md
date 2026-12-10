@@ -42,6 +42,7 @@ The playground and Storybook load components from source via the `kovax-react` w
 | **Feedback / inline status** | **`Alert`** (`tone`, optional dismiss, live region), **`LinearProgress`** / **`CircularProgress`** (determinate & indeterminate) |
 | **Actions** | `Button`, `IconButton`, `ButtonGroup` |
 | **Theming & responsive** | **`ThemeProvider`**, **`useColorMode`**, **`useTheme`**, CSS variables (`--kx-*`), light/dark palettes, **`themeToken`**, **`colorToken`**, **`useMediaQuery`**, **`useBreakpointUp`**, breakpoint helpers — see [Design system](./docs/DESIGN_SYSTEM.md) · [Tokens](./docs/components/Tokens.md) |
+| **MCP (AI)** | CLI **`npx kovax-react mcp`** + import **`kovax-react/mcp`** — component/token/example tools for Cursor, Claude, Copilot — [MCP section](#mcp-server-for-ai-assistants) |
 
 Everything above is exported from the package root:
 
@@ -90,15 +91,79 @@ Smaller bundles when you only need a slice of the library. **gzip ESM** sizes be
 | `kovax-react/tailwind` | **Tailwind CSS v4** `@theme inline` preset — `bg-kx-primary-500`, `p-kx-md`, … (CSS, not JS) | — | [docs/TAILWIND.md](./docs/TAILWIND.md) |
 | `kovax-react/react-hook-form` | **`FormField`** adapter for **react-hook-form** (`FormControl` + ref/value injection) | <a href="https://github.com/MrKamura/kovax/blob/master/.size-limit.json"><img src="https://img.shields.io/badge/size--limit-≤7%20kB-007ec6?style=for-the-badge" alt="size-limit" height="40"></a> | [Form.md](./docs/components/Form.md#react-hook-form) |
 | `kovax-react/tanstack-form` | **`FormField`** adapter for **@tanstack/react-form** | <a href="https://github.com/MrKamura/kovax/blob/master/.size-limit.json"><img src="https://img.shields.io/badge/size--limit-≤7%20kB-007ec6?style=for-the-badge" alt="size-limit" height="40"></a> | [Form.md](./docs/components/Form.md#tanstack-form) |
+| `kovax-react/mcp` | MCP data helpers (`getAllComponents`, `extractTokens`, examples) — run the server via **`npx kovax-react mcp`** | — | [MCP docs](./docs/MCP.md) (shipped in the npm tarball) |
+
+## MCP server for AI assistants
+
+Kovax ships a **[Model Context Protocol](https://modelcontextprotocol.io/)** server so assistants can query real component metadata, design tokens, and examples instead of guessing APIs.
+
+### Run
+
+```bash
+npm install kovax-react
+npx kovax-react mcp
+```
+
+(`bin`: **`kovax-react`** → `dist/cli.js`; dependency **`@modelcontextprotocol/sdk`** is installed with the package.)
+
+### Cursor (`~/.cursor/mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "kovax": {
+      "command": "npx",
+      "args": ["kovax-react", "mcp"]
+    }
+  }
+}
+```
+
+### Claude Desktop
+
+```json
+{
+  "mcpServers": {
+    "kovax": {
+      "command": "npx",
+      "args": ["kovax-react", "mcp"]
+    }
+  }
+}
+```
+
+### Tools
+
+| Tool | Purpose |
+| ---- | ------- |
+| `list_components` | List components (optional `category` filter) |
+| `get_component` | Props, types, examples for one component |
+| `list_tokens` | Design token categories |
+| `get_token` | One token by path (e.g. `colors.primary.500`) |
+| `search_examples` | Search code examples |
+| `get_example` | Example by name |
+
+### Programmatic import
+
+```ts
+import {
+  getAllComponents,
+  extractTokens,
+  searchExamples,
+  getExample,
+} from "kovax-react/mcp";
+```
+
+Full guide (also in the published package): **[docs/MCP.md](./docs/MCP.md)** · on GitHub: [MCP.md](https://github.com/MrKamura/kovax/blob/master/docs/MCP.md).
 
 ## What’s new (v0.9.1)
 
 - **themeToken everywhere in components** — styles use `themeToken("…")` / CSS variables so **ThemeProvider** light/dark (and custom palettes) actually recolor the UI.
 - **Input internals** — mask hook + clear / floating label / character count / error subcomponents; public `Input` / `InputGroup` API unchanged — [Input](./docs/components/Input.md).
 - **Focus ring fix** — `useInteractiveState` no longer drops keyboard focus on `mouseleave`.
-- **MCP** — stronger tool argument checks and O(1) token lookup (`kovax-react/mcp`).
+- **MCP** — stronger tool argument checks and O(1) token lookup (`kovax-react/mcp`); **documented on the npm README** + **`docs/MCP.md`** in the published package.
 
-**Кратко по-русски:** цвета компонентов через **`themeToken`** (dark mode), рефактор **Input**, фикс focus ring, улучшения MCP.
+**Кратко по-русски:** цвета компонентов через **`themeToken`** (dark mode), рефактор **Input**, фикс focus ring, MCP в README/npm-пакете.
 
 ### Highlights from v0.9.0
 

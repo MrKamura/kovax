@@ -130,7 +130,8 @@
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "docs/MCP.md"
   ],
   "bin": {
     "kovax-react": "dist/cli.js"
@@ -319,6 +320,12 @@
     "mit",
     "storybook",
     "storybook-addon",
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "ai-assistant",
+    "cursor",
+    "claude",
     "lightweight",
     "tree-shakeable",
     "tree-shakable",

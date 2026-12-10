@@ -17,6 +17,7 @@
 
 * **Input** — implementation notes for extracted modules; token examples use `themeToken`
 * **README / RELEASES** — current release set to **0.9.1**
+* **MCP on npm** — README MCP section (`npx kovax-react mcp`, Cursor/Claude config, tools table); **`docs/MCP.md`** included in the published tarball (`files`)
 
 ### Release notes (Russian) · Заметки о выпуске
 
