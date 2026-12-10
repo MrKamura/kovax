@@ -16,7 +16,7 @@ import { Input, InputGroup } from "kovax-react";
 | ----------- | ---------- |
 | **`default`** | White surface (**`themeToken("white")`**) and **`shadow.sm`**. |
 | **`outline`** | Transparent background, border only, no shadow (flat on the page). |
-| **`filled`**  | **`colors.secondary[50]`** fill with a softer idle border (**`secondary[200]`**). |
+| **`filled`**  | **`themeToken("secondary.50")`** fill with a softer idle border (**`themeToken("secondary.200")`**). |
 
 Focus and invalid borders behave the same across variants (accent **`500`** on focus, **`error`** when **`isInvalid`**).
 
@@ -181,17 +181,14 @@ Any **`SpacingProps`** field applies to the input (**`w`**, **`h`**, **`m`**, **
 
 ## Implementation notes
 
-- Masking is implemented in the component; there is no **`react-input-mask`** dependency.
-- Border, shadow, and transitions resolve tokens via **`themeToken(...)`** from **`src/components/theme/tokens.ts`**.
+- Masking lives in **`useInputMask`** (`9` / `a` / `A` / `*` patterns); there is no **`react-input-mask`** dependency.
+- UI pieces are split for maintainability (still internal — not separate package exports): **`InputClearButton`**, **`InputFloatingLabel`**, **`InputCharacterCount`**, **`InputErrorMessage`**.
+- Border, shadow, and transitions resolve tokens via **`themeToken(...)`** from **`src/components/theme/tokens.ts`** (theme-aware CSS variables).
 - **`InputGroup`** exposes **`InputGroupContext`** for consumers that need to detect grouping ( **`Input`** reads it internally ).
 - **`maskChar`** is part of the public API; slot rendering still primarily follows literals in **`mask`**.
 - **Keyboard focus:** a **`:focus-visible`** double ring (**`white`** + **`colorScheme`** **`500`**, or **`error`** when invalid) is layered on **`boxShadow`** for standalone **`Input`** and on the **`InputGroup`** shell when the field is grouped (mouse focus keeps the accent border only).
 - **`clearable`** fields expose **`data-testid="kv-input-clear"`** on the reset control for tests.
 - **`floatingLabel`** exposes **`data-testid="kv-input-floating-label"`** ( **`data-floated`** reflects focus/filled state).
-
-## Roadmap ideas
-
-- **Textarea** or **`as`** polymorphism — multiline or **`React.forwardRef`** host switching where typings stay strict.
 
 ## Meta
 

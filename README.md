@@ -1,4 +1,4 @@
-# Kovax UI — kovax-react **0.9.0**
+# Kovax UI — kovax-react **0.9.1**
 
 ![Kovax React — typed UI library with CSS-variable theming](./docs/cover.webp)
 
@@ -9,7 +9,7 @@ React component library focused on layout primitives, typography, forms, data ta
 ![React](https://img.shields.io/badge/React-16%2B-61dafb)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5%2B-3178c6)
 
-**Current release:** **`0.9.0`** · npm [`kovax-react`](https://www.npmjs.com/package/kovax-react) · [CHANGELOG](./CHANGELOG.md)
+**Current release:** **`0.9.1`** · npm [`kovax-react`](https://www.npmjs.com/package/kovax-react) · [CHANGELOG](./CHANGELOG.md)
 
 ## Live documentation & demos
 
@@ -91,14 +91,25 @@ Smaller bundles when you only need a slice of the library. **gzip ESM** sizes be
 | `kovax-react/react-hook-form` | **`FormField`** adapter for **react-hook-form** (`FormControl` + ref/value injection) | <a href="https://github.com/MrKamura/kovax/blob/master/.size-limit.json"><img src="https://img.shields.io/badge/size--limit-≤7%20kB-007ec6?style=for-the-badge" alt="size-limit" height="40"></a> | [Form.md](./docs/components/Form.md#react-hook-form) |
 | `kovax-react/tanstack-form` | **`FormField`** adapter for **@tanstack/react-form** | <a href="https://github.com/MrKamura/kovax/blob/master/.size-limit.json"><img src="https://img.shields.io/badge/size--limit-≤7%20kB-007ec6?style=for-the-badge" alt="size-limit" height="40"></a> | [Form.md](./docs/components/Form.md#tanstack-form) |
 
-## What’s new (v0.8.0)
+## What’s new (v0.9.1)
+
+- **themeToken everywhere in components** — styles use `themeToken("…")` / CSS variables so **ThemeProvider** light/dark (and custom palettes) actually recolor the UI.
+- **Input internals** — mask hook + clear / floating label / character count / error subcomponents; public `Input` / `InputGroup` API unchanged — [Input](./docs/components/Input.md).
+- **Focus ring fix** — `useInteractiveState` no longer drops keyboard focus on `mouseleave`.
+- **MCP** — stronger tool argument checks and O(1) token lookup (`kovax-react/mcp`).
+
+**Кратко по-русски:** цвета компонентов через **`themeToken`** (dark mode), рефактор **Input**, фикс focus ring, улучшения MCP.
+
+### Highlights from v0.9.0
+
+- **`kovax-react/mcp`** — MCP server for AI assistants (component metadata, tokens, examples) — [MCP docs](./docs/MCP.md).
+
+### Highlights from v0.8.0
 
 - **`ColorModeScript`** — FOUC guard for **`data-kovax-theme`** before first paint (`kovax-react/server`, Chakra-style).
 - **`kovax-react/tailwind`** — Tailwind v4 preset maps all **`--kx-*`** tokens to utilities (`bg-kx-primary-500`, `rounded-kx-md`, …); **`@theme inline`** keeps **ThemeProvider** light/dark reactive — [Tailwind guide](./docs/TAILWIND.md).
 - **`kovax-react/react-hook-form`** — **`FormField`** adapter: **`useController`** + **`FormControl`** context + ref/value injection — [Form docs](./docs/components/Form.md).
 - **`kovax-react/tanstack-form`** — same **`FormField`** API for **TanStack Form**.
-
-**Кратко по-русски:** пресет **Tailwind v4**; адаптеры **`FormField`** для **react-hook-form** и **TanStack Form**.
 
 Full history: [CHANGELOG.md](./CHANGELOG.md).
 

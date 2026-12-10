@@ -229,10 +229,10 @@ import { FiDownload } from "react-icons/fi";
 3. Generates themed code:
 
 ```tsx
-import { colors, themeToken } from "kovax-react";
+import { themeToken } from "kovax-react";
 
 <div style={{
-  backgroundColor: colors.primary[500],
+  backgroundColor: themeToken("primary.500"),
   padding: themeToken("spacing.md"),
   borderRadius: themeToken("borderRadius.md"),
 }}>

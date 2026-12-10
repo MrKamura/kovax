@@ -1,6 +1,6 @@
 # Design system
 
-Visual language is driven by **TypeScript tokens** that resolve to CSS custom properties (`var(--kx-…)`) with a static hex / rem fallback. Mount **`ThemeProvider`** once at the app root to enable runtime theming and **dark mode**; without it every `themeToken("…")` call falls back to the default palette, so existing apps keep working unchanged.
+Visual language is driven by **TypeScript tokens** that resolve to CSS custom properties (`var(--kx-…)`) with a static hex / rem fallback. Library components style themselves with **`themeToken("primary.500")`** (not raw `colors.primary[500]`), so they follow palette swaps. Mount **`ThemeProvider`** once at the app root to enable runtime theming and **dark mode**; without it every `themeToken("…")` call falls back to the default palette, so existing apps keep working unchanged.
 
 ## Theme provider & color mode
 

@@ -1,3 +1,31 @@
+# [0.9.1](https://github.com/MrKamura/kovax/compare/v0.9.0...v0.9.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **`useInteractiveState`** — `mouseleave` no longer clears `isFocused`, so keyboard focus rings stay visible after the pointer leaves
+* **Toast / Tooltip** — timers call `.unref()` when available; Jest uses `forceExit` so workers do not hang on lingering timeouts
+
+### Refactors
+
+* **themeToken migration** — component styles use `themeToken("primary.500")` (and dynamic `themeToken(\`${scheme}.500\`)`) instead of static `colors.X[n]`, so UI follows `ThemeProvider` light/dark CSS variables
+* **Input** — split into `useInputMask`, `InputClearButton`, `InputFloatingLabel`, `InputCharacterCount`, `InputErrorMessage` (public API unchanged)
+* **Layout** — removed default exports from `Box` / `Stack` / `HStack` / `VStack` (named exports only; package entry points already used named exports)
+* **MCP** — argument validation, O(1) `getTokenByPath`, removed unused `extractor.ts`; CLI bin/`dependencies` packaging from 0.9.0 retained
+
+### Documentation
+
+* **Input** — implementation notes for extracted modules; token examples use `themeToken`
+* **README / RELEASES** — current release set to **0.9.1**
+
+### Release notes (Russian) · Заметки о выпуске
+
+* Компоненты читают цвета через **`themeToken`** → корректный dark mode с **ThemeProvider**.
+* **Input** разбит на хук маски и мелкие подкомпоненты (API тот же).
+* Фикс focus ring: уход мыши не сбрасывает клавиатурный фокус.
+* MCP: валидация аргументов и быстрый lookup токенов.
+
+
 # [0.9.0](https://github.com/MrKamura/kovax/compare/v0.8.0...v0.9.0) (2026-12-10)
 
 

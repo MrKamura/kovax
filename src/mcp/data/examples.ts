@@ -264,12 +264,12 @@ export function AppProviders({ children }: { children: React.ReactNode }) {
     title: "Using Design Tokens",
     description: "Accessing design tokens in components",
     category: "Theme",
-    code: `import { colors, themeToken } from "kovax-react";
+    code: `import { themeToken } from "kovax-react";
 
 export function TokenExample() {
   return (
     <div style={{
-      backgroundColor: colors.primary[500],
+      backgroundColor: themeToken("primary.500"),
       padding: themeToken("spacing.md"),
       borderRadius: themeToken("borderRadius.md"),
       boxShadow: themeToken("shadow.md"),

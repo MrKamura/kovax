@@ -36,7 +36,7 @@ Component and foundation docs live next to this file. Links are relative to the 
 ### Forms
 
 - [Form primitives](./components/Form.md) — `FormControl`, `FormLabel`, `FormError`, `FormHelperText`, `FormGroup`
-- [Input](./components/Input.md)
+- [Input](./components/Input.md) — mask (`useInputMask`), floating label, clear, character count; styles via `themeToken`
 - [Textarea](./components/Textarea.md)
 - [Checkbox / Radio / Switch](./components/Controls.md)
 - [Select & Combobox](./components/Select.md)
