@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-import { KovaxMCPServer } from "../dist/mcp.js";
-
-// The server is already initialized in the module
-// This file is just the entry point for the bin command
-console.error("Kovax MCP server started");
+/**
+ * @deprecated Use `src/mcp/cli.ts` (built as `dist/cli.js`) instead.
+ * Kept as a thin re-export for local scripts that still point here.
+ */
+import "./cli";

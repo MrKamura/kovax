@@ -28,6 +28,7 @@ export default defineConfig({
     "react-hook-form": "src/entries/react-hook-form.ts",
     "tanstack-form": "src/entries/tanstack-form.ts",
     mcp: "src/mcp/index.ts",
+    cli: "src/mcp/cli.ts",
   },
   format: ["esm", "cjs"],
   dts: true,
@@ -43,12 +44,30 @@ export default defineConfig({
     "react-hook-form",
     "@tanstack/react-form",
     "@modelcontextprotocol/sdk",
+    "@modelcontextprotocol/sdk/*",
     "ts-morph",
+    "zod",
   ],
   async onSuccess() {
     const patched = addUseClientBanner();
     console.log(`use client: patched ${patched} bundle file(s)`);
     writeFileSync("dist/tailwind.css", generateTailwindThemeCss(), "utf8");
     console.log("tailwind: wrote dist/tailwind.css");
+
+    // Ensure CLI is executable when installed via npm bin
+    for (const file of ["cli.js", "cli.cjs"]) {
+      try {
+        const { readFileSync, writeFileSync: write, chmodSync } = await import("node:fs");
+        const path = `dist/${file}`;
+        let content = readFileSync(path, "utf8");
+        if (!content.startsWith("#!")) {
+          content = `#!/usr/bin/env node\n${content}`;
+          write(path, content, "utf8");
+        }
+        chmodSync(path, 0o755);
+      } catch {
+        // ignore missing format
+      }
+    }
   },
 });

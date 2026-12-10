@@ -7,6 +7,9 @@ export const RSC_SAFE_ENTRIES = new Set([
   "typography",
   "badge",
   "progress",
+  // Node CLI / MCP — not React Client Components
+  "mcp",
+  "cli",
 ]);
 
 const USE_CLIENT = '"use client";\n';

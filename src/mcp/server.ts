@@ -23,7 +23,7 @@ function getTokens(): TokenCategory[] {
 const server = new Server(
   {
     name: "kovax-react",
-    version: "0.8.0",
+    version: "0.9.0",
   },
   {
     capabilities: {
@@ -318,14 +318,9 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
   }
 });
 
-// Start server
-async function main() {
+/** Start the MCP server on stdio (used by the `kovax-react mcp` CLI). */
+export async function startKovaxMcpServer(): Promise<void> {
   const transport = new StdioServerTransport();
   await server.connect(transport);
   console.error("Kovax MCP server running on stdio");
 }
-
-main().catch((error) => {
-  console.error("Server error:", error);
-  process.exit(1);
-});

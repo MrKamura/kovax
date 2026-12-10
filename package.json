@@ -132,6 +132,9 @@
   "files": [
     "dist"
   ],
+  "bin": {
+    "kovax-react": "dist/cli.js"
+  },
   "workspaces": [
     "apps/playground"
   ],
@@ -139,7 +142,7 @@
     "build": "tsup",
     "build:sourcemap": "tsup --sourcemap",
     "dev": "tsup --watch",
-    "mcp": "node dist/mcp.js",
+    "mcp": "node dist/cli.js mcp",
     "dev:playground": "npm run dev -w kovax-playground",
     "build:playground": "npm run build -w kovax-playground",
     "dev:storybook": "yarn --cwd apps/storybook dev",
@@ -358,8 +361,11 @@
       "optional": true
     }
   },
-  "devDependencies": {
+  "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
     "@size-limit/file": "^12.1.0",
     "@tanstack/react-form": "^1.12.0",
     "@testing-library/jest-dom": "^6.9.1",
@@ -367,6 +373,7 @@
     "@testing-library/user-event": "^14.6.1",
     "@types/jest": "^30.0.0",
     "@types/jest-axe": "^3.5.9",
+    "@types/node": "^26.6.12",
     "@types/react": "^18.0.0 || ^19.0.0",
     "@types/react-dom": "^18.0.0 || ^19.0.0",
     "@types/testing-library__jest-dom": "^6.0.0",
@@ -381,7 +388,6 @@
     "ts-jest": "^29.4.5",
     "ts-morph": "^28.0.0",
     "tsup": "^8.0.0",
-    "typescript": "^5.3.0",
-    "zod": "^4.6.7"
+    "typescript": "^5.3.0"
   }
 }
