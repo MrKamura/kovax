@@ -1,4 +1,4 @@
-# Kovax UI — kovax-react **0.9.1**
+# Kovax UI — kovax-react **1.0.0**
 
 ![Kovax React — typed UI library with CSS-variable theming](./docs/cover.webp)
 
@@ -9,7 +9,7 @@ React component library focused on layout primitives, typography, forms, data ta
 ![React](https://img.shields.io/badge/React-16%2B-61dafb)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5%2B-3178c6)
 
-**Current release:** **`0.9.1`** · npm [`kovax-react`](https://www.npmjs.com/package/kovax-react) · [CHANGELOG](./CHANGELOG.md)
+**Current release:** **`1.0.0`** · npm [`kovax-react`](https://www.npmjs.com/package/kovax-react) · [CHANGELOG](./CHANGELOG.md)
 
 ## Live documentation & demos
 
@@ -91,7 +91,7 @@ Smaller bundles when you only need a slice of the library. **gzip ESM** sizes be
 | `kovax-react/tailwind` | **Tailwind CSS v4** `@theme inline` preset — `bg-kx-primary-500`, `p-kx-md`, … (CSS, not JS) | — | [docs/TAILWIND.md](./docs/TAILWIND.md) |
 | `kovax-react/react-hook-form` | **`FormField`** adapter for **react-hook-form** (`FormControl` + ref/value injection) | <a href="https://github.com/MrKamura/kovax/blob/master/.size-limit.json"><img src="https://img.shields.io/badge/size--limit-≤7%20kB-007ec6?style=for-the-badge" alt="size-limit" height="40"></a> | [Form.md](./docs/components/Form.md#react-hook-form) |
 | `kovax-react/tanstack-form` | **`FormField`** adapter for **@tanstack/react-form** | <a href="https://github.com/MrKamura/kovax/blob/master/.size-limit.json"><img src="https://img.shields.io/badge/size--limit-≤7%20kB-007ec6?style=for-the-badge" alt="size-limit" height="40"></a> | [Form.md](./docs/components/Form.md#tanstack-form) |
-| `kovax-react/mcp` | MCP data helpers (`getAllComponents`, `extractTokens`, examples) — run the server via **`npx kovax-react mcp`** | — | [MCP docs](./docs/MCP.md) (shipped in the npm tarball) |
+| `kovax-react/mcp` | MCP data helpers (`getAllComponents`, `extractTokens`, examples). Catalog of **31** components. Run the server via **`npx kovax-react mcp`**. Does not import `ts-morph` | — | [MCP docs](./docs/MCP.md) (shipped in the npm tarball) |
 
 ## MCP server for AI assistants
 
@@ -156,14 +156,22 @@ import {
 
 Full guide (also in the published package): **[docs/MCP.md](./docs/MCP.md)** · on GitHub: [MCP.md](https://github.com/MrKamura/kovax/blob/master/docs/MCP.md).
 
-## What’s new (v0.9.1)
+## What’s new (v1.0.0)
+
+First stable release. Install and import the named API below; deep entry points stay the way to take a smaller slice.
+
+- **Public API** — named exports only (`Button`, `ThemeProvider`, `themeToken`, …). Deep imports such as `kovax-react/layout` and `kovax-react/server` are part of the same contract.
+- **MCP catalog** — `list_components` / `get_component` cover **31** components (forms, overlays, navigation, data, `Box` / `Stack`, `Text` / `Heading`, `ThemeProvider`), each name once. `kovax-react/mcp` does not load `ts-morph`.
+- **Not every export is in the MCP catalog** — for example `HStack`, `Grid`, `IconButton`, `DateRangePicker`, `Link`. Progress indicators are `LinearProgress` / `CircularProgress`; the catalog entry is named **Progress**.
+
+**Кратко по-русски:** стабильный **1.0.0**. Именованные экспорты и entry points — публичный контракт. Каталог MCP — 31 компонент, без `ts-morph` в опубликованном входе.
+
+### Highlights from v0.9.1
 
 - **themeToken everywhere in components** — styles use `themeToken("…")` / CSS variables so **ThemeProvider** light/dark (and custom palettes) actually recolor the UI.
 - **Input internals** — mask hook + clear / floating label / character count / error subcomponents; public `Input` / `InputGroup` API unchanged — [Input](./docs/components/Input.md).
 - **Focus ring fix** — `useInteractiveState` no longer drops keyboard focus on `mouseleave`.
 - **MCP** — stronger tool argument checks and O(1) token lookup (`kovax-react/mcp`); **documented on the npm README** + **`docs/MCP.md`** in the published package.
-
-**Кратко по-русски:** цвета компонентов через **`themeToken`** (dark mode), рефактор **Input**, фикс focus ring, MCP в README/npm-пакете.
 
 ### Highlights from v0.9.0
 

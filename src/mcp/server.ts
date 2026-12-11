@@ -20,7 +20,7 @@ function getTokens(): TokenCategory[] {
 }
 
 /** Server version — keep in sync with `package.json`. */
-const SERVER_VERSION = "0.9.1";
+const SERVER_VERSION = "1.0.0";
 
 // Create MCP server
 const server = new Server(

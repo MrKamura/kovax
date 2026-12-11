@@ -80,8 +80,8 @@
   },
   "intro": {
     "title": "Kovax playground",
-    "heroBadge": "kovax-react v{{version}} · live workspace",
-    "heroLead": "Try components with Preview / Code, or read the same Markdown from the repo — responsive layout and sticky navigation.",
+    "heroBadge": "kovax-react v{{version}} · stable",
+    "heroLead": "Stable 1.0 — typed components, themeToken dark mode, and an MCP server for assistants. Try Preview / Code, or read the same Markdown from the repo.",
     "ctaComponents": "Browse components",
     "ctaQuickStart": "Quick start",
     "ctaDocs": "Open documentation",

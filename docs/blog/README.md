@@ -10,6 +10,7 @@
 | `dev-to-v0.7.md` | English, DEV.to | **0.7.0** |
 | `habr-v0.8.md` | Русский, Habr | **0.8.0** |
 | `dev-to-v0.8.md` | English, DEV.to | **0.8.0** |
+| `dev-to-v1.0.md` | English, DEV.to | **1.0.0** (since 0.8) |
 | `habr-since-v0.6.md` | Русский, сводка 0.6→0.8 | roundup |
 | `dev-to-since-v0.6.md` | English, сводка 0.6→0.8 | roundup |
 | `habr-theming.md` | Русский, ThemeProvider / тёмная тема | теминг |

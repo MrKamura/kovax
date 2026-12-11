@@ -58,7 +58,7 @@ Component and foundation docs live next to this file. Links are relative to the 
 ## Guides
 
 - [Tailwind CSS v4](./TAILWIND.md) — `@import "kovax-react/tailwind"`; `bg-kx-primary-500`, theme-reactive utilities
-- [MCP server](./MCP.md) — AI assistants (`npx kovax-react mcp`); also documented in the npm README and shipped in the package tarball
+- [MCP server](./MCP.md) — AI assistants (`npx kovax-react mcp`); catalog of 31 components, shipped in the npm tarball. Not every public export is in the catalog.
 - [Quick start](./QUICK_START.md) — minimal React & Next.js setup (install, imports, ThemeProvider). On the [playground](https://mrkamura.github.io/kovax/quick-start/) as a separate page.
 - [Getting started](./GETTING_STARTED.md)
 - [Release history](./RELEASES.md) — version changelog (mirrors root `CHANGELOG.md`)

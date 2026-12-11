@@ -52,7 +52,7 @@ Add to your Claude config (`claude_desktop_config.json`):
 
 ### `list_components`
 
-List all available Kovax React components with descriptions and categories.
+List components in the MCP catalog (31 entries, not every public export) with descriptions and categories.
 
 **Parameters:**
 - `category` (optional): Filter by category (e.g., `"Forms"`, `"Overlays"`, `"Layout"`)
@@ -252,15 +252,24 @@ import { themeToken } from "kovax-react";
 
 ## 📦 Available Data
 
-### Components (5 core components)
+### Components (31 catalog entries)
 
-| Component | Category | Props | Description |
-|-----------|----------|-------|-------------|
-| **Button** | Actions | 10 | Variants, loading states, icons |
-| **Input** | Forms | 10 | Validation, masks, floating labels |
-| **Modal** | Overlays | 4 | Overlay, focus trap |
-| **Tooltip** | Overlays | 2 | Placement options |
-| **ThemeProvider** | Theme | 4 | Dark mode, CSS variables |
+`list_components` returns each name once. This is a curated catalog, not the full public API.
+
+| Category | Names |
+|----------|-------|
+| **Actions** | Button |
+| **Forms** | Input, Textarea, Select, Checkbox, Radio, Switch, FormControl |
+| **Overlays** | Modal, Dialog, Popover, Tooltip, Toast, Menu |
+| **Navigation** | Tabs, Accordion, Collapsible, Pagination |
+| **Feedback** | Alert |
+| **Data** | Table, DataTable, Avatar, Badge, Progress, Skeleton |
+| **Layout** | Box, Stack |
+| **Typography** | Text, Heading |
+| **Date/Time** | DatePicker |
+| **Theme** | ThemeProvider |
+
+Not in the catalog: most other layout and typography primitives (`HStack`, `Grid`, `Link`, `Code`, …), `IconButton`, `DateRangePicker`. Progress indicators in the library are **`LinearProgress`** and **`CircularProgress`**; the catalog name is **Progress**.
 
 ### Design Tokens (130+ tokens)
 
@@ -337,13 +346,9 @@ src/mcp/
     └── dynamicExtractor.ts  # Repo-local ts-morph helper (not exported)
 ```
 
-## 📊 Bundle Size
+## 📊 Bundle
 
-- **ESM:** 21.29 KB
-- **CJS:** 21.42 KB
-- **Types:** 1.47 KB
-
-The MCP server is a separate entry point and doesn't affect the main bundle size.
+`kovax-react/mcp` is its own entry point. It is not part of `dist/index.js`, so the component bundles measured by size-limit stay separate. The published entry does not import `ts-morph`.
 
 ## 🔒 Dependencies
 
@@ -353,7 +358,7 @@ The MCP server is a separate entry point and doesn't affect the main bundle size
 
 ## 🚧 Future Enhancements
 
-- [ ] Expand component metadata to all 40+ components
+- [ ] Expand the catalog to the rest of the public API (`HStack`, `Grid`, `IconButton`, `DateRangePicker`, `LinearProgress`, `CircularProgress`, …)
 - [ ] Dynamic extraction using ts-morph
 - [ ] MCP resources for documentation
 - [ ] MCP prompts for common tasks

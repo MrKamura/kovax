@@ -1,3 +1,31 @@
+# [1.0.0](https://github.com/MrKamura/kovax/compare/v0.9.1...v1.0.0) (2026-12-12)
+
+
+First stable release. The public contract is the named exports and deep entry points in the README (`kovax-react`, `kovax-react/layout`, `kovax-react/server`, `kovax-react/mcp`, and the rest). Default exports are not part of that contract.
+
+### MCP
+
+* **Component catalog** — 31 unique entries for `list_components` / `get_component`: Button, Input, Textarea, Select, Checkbox, Radio, Switch, FormControl, Modal, Dialog, Popover, Tooltip, Toast, Menu, Tabs, Accordion, Collapsible, Pagination, Alert, Table, DataTable, Avatar, Badge, Progress, Skeleton, DatePicker, Box, Stack, Text, Heading, ThemeProvider
+* **`list_components`** — each name is returned once
+* **`kovax-react/mcp`** — does not export the ts-morph extractor. `ts-morph` stays a devDependency; the published server reads `src/mcp/data/components.ts`
+
+### Documentation
+
+* **README / RELEASES / docs/MCP.md** — current release set to **1.0.0**; MCP guide describes the 31-entry catalog and what it does not cover
+* **Playground** — home hero marks the stable release; the header badge reads the version from `package.json`
+
+### Scope
+
+* The MCP catalog is curated. It does not list every public export (for example `HStack` / `Grid` / `IconButton` / `DateRangePicker` / `Link`, or `LinearProgress` / `CircularProgress` — the catalog name is **Progress**)
+* Installing **kovax-react** also installs **`@modelcontextprotocol/sdk`** and **`zod`**
+
+### Release notes (Russian) · Заметки о выпуске
+
+* Первый стабильный релиз. Публичный контракт — именованные экспорты и отдельные entry points из README.
+* Каталог MCP: **31** компонент, без повторов. `ts-morph` не входит в `kovax-react/mcp`.
+* Каталог не покрывает весь публичный API (нет большинства layout-примитивов, `IconButton`, `DateRangePicker`; прогресс в каталоге называется **Progress**).
+
+
 # [0.9.1](https://github.com/MrKamura/kovax/compare/v0.9.0...v0.9.1) (2026-12-11)
 
 
