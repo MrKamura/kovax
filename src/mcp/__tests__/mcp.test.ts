@@ -1,5 +1,7 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import { describe, it, expect } from "@jest/globals";
-import { getAllComponents } from "../data/components";
+import { componentMetadata, getAllComponents } from "../data/components";
 import { extractTokens } from "../utils/tokenExtractor";
 import { examples, searchExamples, getExample } from "../data/examples";
 
@@ -12,6 +14,22 @@ describe("MCP Data", () => {
     expect(button).toBeDefined();
     expect(button?.category).toBe("Actions");
     expect(button?.props.length).toBeGreaterThan(0);
+  });
+
+  it("should list each component once", () => {
+    const names = componentMetadata.map((component) => component.name);
+    expect(new Set(names).size).toBe(names.length);
+    expect(getAllComponents()).toHaveLength(names.length);
+
+    const forms = getAllComponents("Forms").map((component) => component.name);
+    expect(new Set(forms).size).toBe(forms.length);
+    expect(forms).toContain("Checkbox");
+  });
+
+  it("should not export the ts-morph extractor from the public entry", () => {
+    const source = readFileSync(path.join(process.cwd(), "src/mcp/index.ts"), "utf8");
+    expect(source).not.toContain("dynamicExtractor");
+    expect(source).not.toContain("ts-morph");
   });
 
   it("should extract token metadata", () => {

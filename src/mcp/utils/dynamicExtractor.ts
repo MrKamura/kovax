@@ -1,3 +1,12 @@
+/**
+ * Repo-local component prop extractor.
+ *
+ * Parses this package's TypeScript sources with ts-morph for in-repo tests.
+ * Do not re-export it from `src/mcp/index.ts`. ts-morph is a devDependency,
+ * and `createKovaxProject()` reads `tsconfig.json` from `process.cwd()`, which
+ * is not the Kovax repo when a consumer imports `kovax-react/mcp`. The
+ * published server serves `data/components.ts` instead.
+ */
 import { Project, InterfaceDeclaration, PropertySignature, JSDocableNode, SyntaxKind } from "ts-morph";
 import * as path from "path";
 import { ComponentMeta, ComponentProp } from "../types";

@@ -333,7 +333,8 @@ src/mcp/
 │   ├── components.ts     # Component metadata
 │   └── examples.ts       # Code examples
 └── utils/
-    └── tokenExtractor.ts # Token extraction
+    ├── tokenExtractor.ts    # Token extraction (published)
+    └── dynamicExtractor.ts  # Repo-local ts-morph helper (not exported)
 ```
 
 ## 📊 Bundle Size
@@ -346,9 +347,9 @@ The MCP server is a separate entry point and doesn't affect the main bundle size
 
 ## 🔒 Dependencies
 
-- `@modelcontextprotocol/sdk` — Official MCP SDK
-- `ts-morph` — TypeScript AST parsing (for future dynamic extraction)
-- `zod` — Runtime type validation
+- `@modelcontextprotocol/sdk` — Official MCP SDK (runtime dependency)
+- `zod` — required peer of the MCP SDK (runtime dependency)
+- `ts-morph` — devDependency only. `src/mcp/utils/dynamicExtractor.ts` parses this repo in tests. It is not exported from `kovax-react/mcp`, and the published server reads the static catalog in `data/components.ts`.
 
 ## 🚧 Future Enhancements
 

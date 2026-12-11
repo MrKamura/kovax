@@ -45,7 +45,6 @@ export default defineConfig({
     "@tanstack/react-form",
     "@modelcontextprotocol/sdk",
     "@modelcontextprotocol/sdk/*",
-    "ts-morph",
     "zod",
   ],
   async onSuccess() {

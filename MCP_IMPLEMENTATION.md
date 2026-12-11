@@ -72,7 +72,7 @@ src/mcp/
 - ✅ Добавлен export `kovax-react/mcp`
 - ✅ Обновлён `tsup.config.ts`
 - ✅ Добавлен в `package.json` exports
-- ✅ Зависимости: `@modelcontextprotocol/sdk`, `ts-morph`, `zod`
+- ✅ Зависимости: `@modelcontextprotocol/sdk`, `zod` (`ts-morph` только devDependency, не входит в `kovax-react/mcp`)
 
 ### 5. Документация
 
