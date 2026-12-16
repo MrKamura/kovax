@@ -39,7 +39,9 @@ https://mrkamura.github.io/kovax/
 
 ## Social preview
 
-Upload `docs/cover.webp` in **Settings → General → Social preview** so the OG image matches the README hero.
+GitHub accepts **PNG / JPG / GIF under 1 MB** (not WebP). Use `docs/social-preview.jpg` (or `.png`) in **Settings → General → Social preview**.
+
+Recommended size: **1280×640**. Source art: `docs/cover.webp`.
 
 ## Re-apply via CLI
 

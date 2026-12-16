@@ -1,0 +1,42 @@
+name: Feature request
+description: Propose an API, component, docs, or MCP catalog improvement
+title: "[feat] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the problem you are solving and why it belongs in **kovax-react** (UI / tokens / MCP catalog).
+        For the **browser MCP** (`kovax-mcp`), open issues on [MrKamura/kovax-mcp](https://github.com/MrKamura/kovax-mcp).
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is hard or missing today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: API sketch, component name, or MCP tool behavior
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Components / layout
+        - Forms
+        - Theming / tokens
+        - MCP catalog / CLI
+        - Docs / playground
+        - Build / packaging
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

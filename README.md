@@ -15,6 +15,15 @@ React component library focused on layout primitives, typography, forms, data ta
 
 **Current release:** **`1.0.1`** · npm [`kovax-react`](https://www.npmjs.com/package/kovax-react) · [CHANGELOG](./CHANGELOG.md) · [Release notes](https://github.com/MrKamura/kovax/releases/tag/v1.0.1)
 
+## Kovax family
+
+Same brand, two MCP-facing tools that work well together:
+
+| Product | What it is | Install / run |
+| ------- | ---------- | ------------- |
+| **[kovax-react](https://www.npmjs.com/package/kovax-react)** (this repo) | Typed React UI + design tokens + **UI catalog MCP** | `npm i kovax-react` · `npx -y kovax-react mcp` · Cursor/Claude key **`kovax-react`** · Zed `context_servers` |
+| **[kovax-mcp](https://github.com/MrKamura/kovax-mcp)** | Agent **browser** MCP (embedded Servo, policy defaults) | GitHub Releases binary · Cursor/Zed key **`kovax`** · landing [mrkamura.github.io/kovax-mcp](https://mrkamura.github.io/kovax-mcp) |
+
 ## Live documentation & demos
 
 Browse **interactive examples** and the same **Markdown documentation** as in this repo (props tables, guides):

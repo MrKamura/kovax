@@ -1,0 +1,55 @@
+name: Bug report
+description: Something in kovax-react does not work as documented
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for filing a bug. Please fill in the sections below so we can reproduce it quickly.
+  - type: input
+    id: version
+    attributes:
+      label: kovax-react version
+      placeholder: "1.0.1"
+    validations:
+      required: true
+  - type: input
+    id: react
+    attributes:
+      label: React / React DOM version
+      placeholder: "19.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - Vite / SPA
+        - Next.js App Router
+        - Next.js Pages
+        - Remix
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Expected vs actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: Snippet, CodeSandbox, or StackBlitz link
+      render: tsx
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Screenshots, console errors, MCP tool names if relevant

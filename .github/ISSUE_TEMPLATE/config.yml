@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation & playground
+    url: https://mrkamura.github.io/kovax/
+    about: Live demos and Markdown docs for kovax-react
+  - name: MCP setup guide
+    url: https://github.com/MrKamura/kovax/blob/master/docs/MCP.md
+    about: Cursor / Zed / Claude config for the UI catalog MCP (npx kovax-react mcp)
+  - name: kovax-mcp (browser for agents)
+    url: https://github.com/MrKamura/kovax-mcp
+    about: Sister product — Servo browser MCP. File browser/runtime issues there.
