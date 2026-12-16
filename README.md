@@ -97,6 +97,8 @@ Smaller bundles when you only need a slice of the library. **gzip ESM** sizes be
 
 Kovax ships a **[Model Context Protocol](https://modelcontextprotocol.io/)** server so assistants can query real component metadata, design tokens, and examples instead of guessing APIs.
 
+**No separate download** — MCP is part of the npm package [`kovax-react`](https://www.npmjs.com/package/kovax-react). Full guide: **[docs/MCP.md](./docs/MCP.md)** (also in the published tarball). On the playground: **Documentation → MCP**.
+
 ### Run
 
 ```bash
@@ -104,16 +106,20 @@ npm install kovax-react
 npx kovax-react mcp
 ```
 
+Or without installing first: `npx -y kovax-react mcp`.
+
 (`bin`: **`kovax-react`** → `dist/cli.js`; dependency **`@modelcontextprotocol/sdk`** is installed with the package.)
 
 ### Cursor (`~/.cursor/mcp.json`)
 
+Use the key **`kovax-react`** so the name does not collide with other Kovax tools:
+
 ```json
 {
   "mcpServers": {
-    "kovax": {
+    "kovax-react": {
       "command": "npx",
-      "args": ["kovax-react", "mcp"]
+      "args": ["-y", "kovax-react", "mcp"]
     }
   }
 }
@@ -124,9 +130,9 @@ npx kovax-react mcp
 ```json
 {
   "mcpServers": {
-    "kovax": {
+    "kovax-react": {
       "command": "npx",
-      "args": ["kovax-react", "mcp"]
+      "args": ["-y", "kovax-react", "mcp"]
     }
   }
 }

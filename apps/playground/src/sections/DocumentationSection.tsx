@@ -9,6 +9,7 @@ import {
   inputDocumentationMarkdown,
   introDocumentationMarkdown,
   releasesDocumentationMarkdown,
+  mcpDocumentationMarkdown,
   layoutDocumentationMarkdown,
   selectDocumentationMarkdown,
   overlaysDocumentationMarkdown,
@@ -28,6 +29,7 @@ import {
 
 type DocTopicId =
   | "foundation"
+  | "mcp"
   | "releases"
   | "layout"
   | "typography"
@@ -53,6 +55,10 @@ const TOPICS: { id: DocTopicId; markdown: string }[] = [
   {
     id: "foundation",
     markdown: introDocumentationMarkdown,
+  },
+  {
+    id: "mcp",
+    markdown: mcpDocumentationMarkdown,
   },
   {
     id: "releases",

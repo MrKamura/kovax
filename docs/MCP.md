@@ -4,10 +4,18 @@
 
 ## 🚀 Quick Start
 
+**There is no separate MCP download.** The server ships inside the same npm package as the UI library: [`kovax-react`](https://www.npmjs.com/package/kovax-react). Install the package (or let `npx -y` fetch it), then run the CLI.
+
 ### Installation
 
 ```bash
 npm install kovax-react
+```
+
+Or one-shot without a local install:
+
+```bash
+npx -y kovax-react mcp
 ```
 
 ### Run the server
@@ -16,7 +24,11 @@ npm install kovax-react
 npx kovax-react mcp
 ```
 
+(`bin`: **`kovax-react`** → `dist/cli.js`. Runtime deps **`@modelcontextprotocol/sdk`** and **`zod`** come with the package.)
+
 ### Configure for AI assistants
+
+Use the server key **`kovax-react`** (not a bare `kovax`) so it does not collide with other tools named Kovax.
 
 #### Cursor
 
@@ -25,9 +37,9 @@ Add to your MCP settings (`~/.cursor/mcp.json`):
 ```json
 {
   "mcpServers": {
-    "kovax": {
+    "kovax-react": {
       "command": "npx",
-      "args": ["kovax-react", "mcp"]
+      "args": ["-y", "kovax-react", "mcp"]
     }
   }
 }
@@ -40,9 +52,9 @@ Add to your Claude config (`claude_desktop_config.json`):
 ```json
 {
   "mcpServers": {
-    "kovax": {
+    "kovax-react": {
       "command": "npx",
-      "args": ["kovax-react", "mcp"]
+      "args": ["-y", "kovax-react", "mcp"]
     }
   }
 }

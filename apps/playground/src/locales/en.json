@@ -6,7 +6,7 @@
     "docsTitle": "Documentation — {{brand}}",
     "docsDescription": "Markdown documentation from docs/: imports, props tables, and guides for layout, forms, overlays, and more.",
     "quickStartTitle": "Quick start — {{brand}}",
-    "quickStartDescription": "Install kovax-react in React or Next.js App Router: imports, ThemeProvider, RSC entry points, ColorModeScript, and Tailwind v4.",
+    "quickStartDescription": "Install kovax-react in React or Next.js App Router: imports, ThemeProvider, RSC entry points, ColorModeScript, Tailwind v4, and MCP (npx -y kovax-react mcp).",
     "componentTitle": "{{label}} — {{brand}}",
     "componentDescription": "Live examples for {{label}} in the Kovax React playground."
   },
@@ -81,7 +81,7 @@
   "intro": {
     "title": "Kovax playground",
     "heroBadge": "kovax-react v{{version}} · stable",
-    "heroLead": "Stable 1.0 — typed components, themeToken dark mode, and an MCP server for assistants. Try Preview / Code, or read the same Markdown from the repo.",
+    "heroLead": "Stable 1.0 — typed components, themeToken dark mode, and an MCP server (no separate download: npx -y kovax-react mcp). Try Preview / Code, or open Documentation → MCP.",
     "ctaComponents": "Browse components",
     "ctaQuickStart": "Quick start",
     "ctaDocs": "Open documentation",
@@ -101,16 +101,17 @@
   },
   "quickStart": {
     "title": "Quick start",
-    "lead": "Minimal setup for React and Next.js App Router — install, imports, <code>ThemeProvider</code>, RSC entry points, and optional Tailwind v4.",
-    "meta": "QUICK_START.md — Getting started; Next.js App Router; Tailwind v4"
+    "lead": "Minimal setup for React and Next.js App Router — install, imports, <code>ThemeProvider</code>, RSC entry points, optional Tailwind v4, and the MCP server for assistants (<code>npx -y kovax-react mcp</code>).",
+    "meta": "QUICK_START.md — Getting started; Next.js App Router; Tailwind v4; MCP"
   },
   "documentation": {
     "title": "Documentation",
-    "lead": "Markdown from the repo <code>docs/</code> folder: imports, props tables, and examples. For **Overlays**, pair **Documentation → Overlays** with **Components → Overlays**; for **Menu**, pair **Documentation → Menu** with **Components → Menu**; for **Tabs**, pair **Documentation → Tabs** with **Components → Tabs**; for **Accordion / Collapsible**, pair **Documentation → Accordion** with **Components → Accordion**; for **Alert**, pair **Documentation → Alert** with **Components → Alert**; for **Progress**, pair **Documentation → Progress** with **Components → Progress**; for **Skeleton**, pair **Documentation → Skeleton** with **Components → Skeleton**; for **Date picker**, pair **Documentation → Date picker** with **Components → Date picker**; for **Table**, pair **Documentation → Table** with **Components → Table**; for **Pagination**, pair **Documentation → Pagination** with **Components → Pagination**; for **Avatar**, pair **Documentation → Avatar** with **Components → Avatar**; for **Badge**, pair **Documentation → Badge** with **Components → Badge**.",
+    "lead": "Markdown from the repo <code>docs/</code> folder: imports, props tables, and examples. For **MCP**, open **Documentation → MCP** (no separate download — <code>npx -y kovax-react mcp</code>). For **Overlays**, pair **Documentation → Overlays** with **Components → Overlays**; for **Menu**, pair **Documentation → Menu** with **Components → Menu**; for **Tabs**, pair **Documentation → Tabs** with **Components → Tabs**; for **Accordion / Collapsible**, pair **Documentation → Accordion** with **Components → Accordion**; for **Alert**, pair **Documentation → Alert** with **Components → Alert**; for **Progress**, pair **Documentation → Progress** with **Components → Progress**; for **Skeleton**, pair **Documentation → Skeleton** with **Components → Skeleton**; for **Date picker**, pair **Documentation → Date picker** with **Components → Date picker**; for **Table**, pair **Documentation → Table** with **Components → Table**; for **Pagination**, pair **Documentation → Pagination** with **Components → Pagination**; for **Avatar**, pair **Documentation → Avatar** with **Components → Avatar**; for **Badge**, pair **Documentation → Badge** with **Components → Badge**.",
     "topicBarAria": "Documentation topic",
     "topicSelectLabel": "Topic",
     "topics": {
       "foundation": "Foundation",
+      "mcp": "MCP",
       "releases": "Releases",
       "layout": "Layout",
       "typography": "Typography",
@@ -134,6 +135,7 @@
     },
     "hints": {
       "foundation": "README, Tokens, Design system",
+      "mcp": "MCP.md — no separate download; npx -y kovax-react mcp; Cursor key kovax-react",
       "releases": "CHANGELOG.md — all versions from 0.2.0 to current",
       "layout": "docs/components/Layout/",
       "typography": "docs/components/Typography/",

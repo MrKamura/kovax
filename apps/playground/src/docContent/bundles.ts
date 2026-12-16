@@ -42,6 +42,7 @@ import designSystem from "../../../../docs/DESIGN_SYSTEM.md?raw";
 import gettingStarted from "../../../../docs/GETTING_STARTED.md?raw";
 import nextjsAppRouter from "../../../../docs/NEXTJS_APP_ROUTER.md?raw";
 import tailwindDoc from "../../../../docs/TAILWIND.md?raw";
+import mcpDoc from "../../../../docs/MCP.md?raw";
 import quickStart from "../../../../docs/QUICK_START.md?raw";
 import releasesIntro from "../../../../docs/RELEASES.md?raw";
 import changelog from "../../../../CHANGELOG.md?raw";
@@ -91,13 +92,17 @@ export const typographyDocumentationMarkdown = [
   typographyList,
 ].join(mdSep);
 
-/** Quick start page: install guides for React, Next.js, and Tailwind */
+/** Quick start page: install guides for React, Next.js, Tailwind, and MCP */
 export const quickStartDocumentationMarkdown = [
   quickStart,
   gettingStarted,
   nextjsAppRouter,
   tailwindDoc,
+  mcpDoc,
 ].join(mdSep);
+
+/** Standalone MCP guide (Documentation → MCP) */
+export const mcpDocumentationMarkdown = mcpDoc;
 
 /** All releases — intro + root CHANGELOG.md */
 export const releasesDocumentationMarkdown = [releasesIntro, changelog].join(

@@ -8,6 +8,7 @@ Published versions of **kovax-react** on [npm](https://www.npmjs.com/package/kov
 | ------- | ---------- |
 | **1.0.0** | Stable named API, MCP catalog (31 components, no duplicates), `ts-morph` kept out of the published MCP entry |
 | **0.9.1** | `themeToken` in component styles, Input refactor, `useInteractiveState` focus fix, MCP hardening |
+| **1.0.0** | Stable named API; themeToken dark mode; MCP catalog of 31 components — **no separate download**, run `npx -y kovax-react mcp` (Cursor key `kovax-react`) |
 | **0.9.0** | MCP server (`kovax-react/mcp`), AI tools for components / tokens / examples |
 | **0.8.0** | Tailwind v4 preset, FormField adapters, ColorModeScript, Storybook |
 | **0.7.0** | RSC `kovax-react/server`, `"use client"` bundles, jest-axe, size-limit |

@@ -96,9 +96,9 @@ npm run mcp
 ```json
 {
   "mcpServers": {
-    "kovax": {
+    "kovax-react": {
       "command": "npx",
-      "args": ["kovax-react", "mcp"]
+      "args": ["-y", "kovax-react", "mcp"]
     }
   }
 }

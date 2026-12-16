@@ -202,8 +202,34 @@ Full checklist, CSP notes, and date-picker CSS: [Next.js App Router](./NEXTJS_AP
 
 ---
 
+## MCP for AI assistants
+
+There is **no separate MCP binary** to download. The server is the same package:
+
+```bash
+npx -y kovax-react mcp
+```
+
+Cursor / Claude — server key **`kovax-react`**:
+
+```json
+{
+  "mcpServers": {
+    "kovax-react": {
+      "command": "npx",
+      "args": ["-y", "kovax-react", "mcp"]
+    }
+  }
+}
+```
+
+Tools: components, tokens, examples. Full guide: [MCP.md](./MCP.md).
+
+---
+
 ## Next steps
 
+- [MCP server](./MCP.md) — Cursor / Claude setup (`npx -y kovax-react mcp`)
 - [Tailwind CSS v4](./TAILWIND.md) — `bg-kx-primary-500`, theme-reactive utilities
 - [Design system / tokens](./DESIGN_SYSTEM.md)
 - [Component index](./README.md)

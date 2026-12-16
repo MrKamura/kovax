@@ -79,18 +79,20 @@ Tailwind v4 utilities from **0.8** (`bg-kx-primary-500`, `p-kx-md`) still read t
 
 **0.9** added a [Model Context Protocol](https://modelcontextprotocol.io/) server. **1.0** is the version to point Cursor or Claude at.
 
+There is **no separate MCP download** — it ships inside `kovax-react` on npm:
+
 ```bash
-npx kovax-react mcp
+npx -y kovax-react mcp
 ```
 
-`~/.cursor/mcp.json`:
+`~/.cursor/mcp.json` (use the key **`kovax-react`**):
 
 ```json
 {
   "mcpServers": {
-    "kovax": {
+    "kovax-react": {
       "command": "npx",
-      "args": ["kovax-react", "mcp"]
+      "args": ["-y", "kovax-react", "mcp"]
     }
   }
 }
