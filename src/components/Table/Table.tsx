@@ -77,21 +77,42 @@ function cellChrome(variant: TableVariant): Pick<
   return { borderBottom: `1px solid ${line}` };
 }
 
-export function TableRoot({ style, className, children, ...rest }: TableRootProps) {
+export function TableRoot({ 
+  style, 
+  className, 
+  children, 
+  variant = "simple",
+  size = "md",
+  striped = false,
+  stickyHeader = true,
+  ...rest 
+}: TableRootProps) {
+  const ctx = useMemo(
+    (): TableChromeContextValue => ({
+      variant,
+      size,
+      striped,
+      stickyHeader,
+    }),
+    [variant, size, striped, stickyHeader],
+  );
+
   return (
-    <div
-      {...rest}
-      className={className}
-      style={{
-        maxWidth: "100%",
-        overflowX: "auto",
-        WebkitOverflowScrolling: "touch",
-        borderRadius: themeToken("borderRadius.md"),
-        ...style,
-      }}
-    >
-      {children}
-    </div>
+    <TableChromeContext.Provider value={ctx}>
+      <div
+        {...rest}
+        className={className}
+        style={{
+          maxWidth: "100%",
+          overflowX: "auto",
+          WebkitOverflowScrolling: "touch",
+          borderRadius: themeToken("borderRadius.md"),
+          ...style,
+        }}
+      >
+        {children}
+      </div>
+    </TableChromeContext.Provider>
   );
 }
 

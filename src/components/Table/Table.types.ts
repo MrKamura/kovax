@@ -15,6 +15,12 @@ export type TableSize = "sm" | "md" | "lg";
 export interface TableRootProps extends HTMLAttributes<HTMLDivElement> {
   /** Horizontal scroll when content overflows; keeps rounded chrome outside the scrollport when paired with bordered tables. */
   children?: ReactNode;
+  variant?: TableVariant;
+  size?: TableSize;
+  /** Alternating row background in **tbody**. */
+  striped?: boolean;
+  /** Highlight header row / column labels (default **true**). */
+  stickyHeader?: boolean;
 }
 
 export interface TableProps extends HTMLAttributes<HTMLTableElement> {
