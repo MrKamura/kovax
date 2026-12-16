@@ -5,3 +5,8 @@ apps/storybook/storybook-static
 .vscode
 .DS_Store
 /blog/
+
+# Windows accidental empty file
+nul
+/nul
+
