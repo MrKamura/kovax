@@ -59,6 +59,12 @@ function escapeHtml(text: string): string {
     .replace(/"/g, "&quot;");
 }
 
+function defaultOgImageUrl(siteOrigin: string, baseUrl: string): string {
+  const trimmed = baseUrl.replace(/^\/+|\/+$/g, "");
+  const path = trimmed ? `/${trimmed}/og.png` : "/og.png";
+  return absoluteSiteUrl(path, siteOrigin);
+}
+
 function injectHead(
   template: string,
   opts: {
@@ -66,21 +72,44 @@ function injectHead(
     description: string;
     canonicalUrl: string;
     htmlLang: string;
+    ogImageUrl: string;
   },
 ): string {
   let html = template.replace(/<html lang="[^"]*"/, `<html lang="${opts.htmlLang}"`);
   html = html.replace(/<title>[^<]*<\/title>/, `<title>${escapeHtml(opts.title)}</title>`);
   html = html.replace(/\s*<meta\s+name="description"[^>]*>\s*/gi, "");
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: "kovax-react",
+    applicationCategory: "DeveloperApplication",
+    operatingSystem: "Web",
+    url: opts.canonicalUrl,
+    description: opts.description,
+    image: opts.ogImageUrl,
+    offers: {
+      "@type": "Offer",
+      price: "0",
+      priceCurrency: "USD",
+    },
+  };
+
   const block = `    <meta name="description" content="${escapeHtml(opts.description)}" />
+    <meta name="theme-color" content="#0f172a" />
     <link rel="canonical" href="${escapeHtml(opts.canonicalUrl)}" />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Kovax React" />
     <meta property="og:title" content="${escapeHtml(opts.title)}" />
     <meta property="og:description" content="${escapeHtml(opts.description)}" />
     <meta property="og:url" content="${escapeHtml(opts.canonicalUrl)}" />
+    <meta property="og:image" content="${escapeHtml(opts.ogImageUrl)}" />
+    <meta property="og:image:alt" content="Kovax React — typed UI library" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${escapeHtml(opts.title)}" />
-    <meta name="twitter:description" content="${escapeHtml(opts.description)}" />`;
+    <meta name="twitter:description" content="${escapeHtml(opts.description)}" />
+    <meta name="twitter:image" content="${escapeHtml(opts.ogImageUrl)}" />
+    <script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, "\\u003c")}</script>`;
 
   html = html.replace("</head>", `${block}\n  </head>`);
   return html;
@@ -96,10 +125,13 @@ function escapeXml(s: string): string {
 
 function writeSitemap(baseUrl: string, siteOrigin: string): void {
   const routes = allStaticRoutes();
+  const lastmod = new Date().toISOString().slice(0, 10);
   const urls = routes.map((route) => {
     const pathname = pathnameForRoute(route, baseUrl);
     const loc = absoluteSiteUrl(pathname, siteOrigin);
-    return `  <url><loc>${escapeXml(loc)}</loc></url>`;
+    const priority =
+      route.area === "home" ? "1.0" : route.area === "quickStart" ? "0.9" : "0.7";
+    return `  <url><loc>${escapeXml(loc)}</loc><lastmod>${lastmod}</lastmod><changefreq>weekly</changefreq><priority>${priority}</priority></url>`;
   });
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
@@ -130,6 +162,7 @@ async function main(): Promise<void> {
   const template = readFileSync(templatePath, "utf-8");
   const baseUrl = playgroundBaseFromEnv();
   const siteOrigin = defaultSiteOrigin();
+  const ogImageUrl = defaultOgImageUrl(siteOrigin, baseUrl);
   const routes = allStaticRoutes();
 
   for (const route of routes) {
@@ -154,6 +187,7 @@ async function main(): Promise<void> {
       description,
       canonicalUrl,
       htmlLang: route.lang,
+      ogImageUrl,
     });
 
     html = html.replace(

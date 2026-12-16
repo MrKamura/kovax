@@ -2,13 +2,13 @@
   "seo": {
     "brandSuffix": "Kovax React",
     "homeTitle": "{{brand}} — площадка UI и документация",
-    "homeDescription": "Живые демо React-компонентов (kovax-react), Markdown из репозитория и дизайн-токены — лицензия MIT.",
+    "homeDescription": "Живые демо kovax-react — типизированный UI-kit, дизайн-токены, тёмная тема и MCP-каталог (npx -y kovax-react mcp). MIT.",
     "docsTitle": "Документация — {{brand}}",
-    "docsDescription": "Документация в Markdown из docs/: импорты, таблицы пропсов и гайды по вёрстке, формам, оверлеям и др.",
+    "docsDescription": "Документация в Markdown из docs/: импорты, таблицы пропсов, настройка MCP и гайды по вёрстке, формам, оверлеям.",
     "quickStartTitle": "Быстрый старт — {{brand}}",
     "quickStartDescription": "Установка kovax-react в React или Next.js App Router: импорты, ThemeProvider, RSC entry points, ColorModeScript, Tailwind v4 и MCP (npx -y kovax-react mcp).",
     "componentTitle": "{{label}} — {{brand}}",
-    "componentDescription": "Живые примеры раздела «{{label}}» на площадке Kovax React."
+    "componentDescription": "Живые примеры раздела «{{label}}» на площадке Kovax React — типизированные пропсы, ThemeProvider и токены."
   },
   "brandAria": "Главная — Kovax React",
   "nav": {

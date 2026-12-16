@@ -1,0 +1,94 @@
+# Collects npm downloads + GitHub stars/traffic into a rolling issue comment.
+name: Weekly stats
+
+on:
+  schedule:
+    # Mondays 09:00 UTC
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Collect stats
+        id: stats
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          PKG=kovax-react
+          WEEK=$(curl -fsSL "https://api.npmjs.org/downloads/point/last-week/${PKG}" | jq -r .downloads)
+          MONTH=$(curl -fsSL "https://api.npmjs.org/downloads/point/last-month/${PKG}" | jq -r .downloads)
+          STARS=$(gh api "repos/${REPO}" --jq .stargazers_count)
+          FORKS=$(gh api "repos/${REPO}" --jq .forks_count)
+          OPEN_ISSUES=$(gh api "repos/${REPO}" --jq .open_issues_count)
+          VIEWS=$(gh api "repos/${REPO}/traffic/views" --jq '"\(.count) views / \(.uniques) uniques (14d)"' 2>/dev/null || echo "n/a (needs push access)")
+          CLONES=$(gh api "repos/${REPO}/traffic/clones" --jq '"\(.count) clones / \(.uniques) uniques (14d)"' 2>/dev/null || echo "n/a")
+          REFERRERS=$(gh api "repos/${REPO}/traffic/popular/referrers" --jq '[.[:5][] | "- \(.referrer): \(.count)"] | join("\n")' 2>/dev/null || echo "- n/a")
+          DATE=$(date -u +%Y-%m-%d)
+          {
+            echo "DATE=${DATE}"
+            echo "WEEK=${WEEK}"
+            echo "MONTH=${MONTH}"
+            echo "STARS=${STARS}"
+            echo "FORKS=${FORKS}"
+            echo "OPEN_ISSUES=${OPEN_ISSUES}"
+            echo "VIEWS<<EOF"
+            echo "${VIEWS}"
+            echo "EOF"
+            echo "CLONES<<EOF"
+            echo "${CLONES}"
+            echo "EOF"
+            echo "REFERRERS<<EOF"
+            echo "${REFERRERS}"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Upsert stats issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          DATE: ${{ steps.stats.outputs.DATE }}
+          WEEK: ${{ steps.stats.outputs.WEEK }}
+          MONTH: ${{ steps.stats.outputs.MONTH }}
+          STARS: ${{ steps.stats.outputs.STARS }}
+          FORKS: ${{ steps.stats.outputs.FORKS }}
+          OPEN_ISSUES: ${{ steps.stats.outputs.OPEN_ISSUES }}
+          VIEWS: ${{ steps.stats.outputs.VIEWS }}
+          CLONES: ${{ steps.stats.outputs.CLONES }}
+          REFERRERS: ${{ steps.stats.outputs.REFERRERS }}
+        run: |
+          set -euo pipefail
+          TITLE="📊 Weekly package stats"
+          BODY=$(cat <<EOF
+          ## ${DATE}
+
+          | Metric | Value |
+          | ------ | ----- |
+          | npm downloads (7d) | **${WEEK}** |
+          | npm downloads (30d) | **${MONTH}** |
+          | GitHub stars | **${STARS}** |
+          | Forks | ${FORKS} |
+          | Open issues | ${OPEN_ISSUES} |
+          | Traffic views | ${VIEWS} |
+          | Clones | ${CLONES} |
+
+          ### Top referrers
+          ${REFERRERS}
+
+          _Auto-updated by \`.github/workflows/weekly-stats.yml\`._
+          EOF
+          )
+          ISSUE=$(gh issue list --repo "$REPO" --state open --search "in:title Weekly package stats" --json number,title --jq '.[0].number // empty')
+          if [ -z "$ISSUE" ]; then
+            gh issue create --repo "$REPO" --title "$TITLE" --body "$BODY" --label "documentation" || \
+              gh issue create --repo "$REPO" --title "$TITLE" --body "$BODY"
+          else
+            gh issue comment --repo "$REPO" "$ISSUE" --body "$BODY"
+          fi

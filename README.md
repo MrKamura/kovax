@@ -1,4 +1,4 @@
-# Kovax UI — kovax-react **1.0.2**
+# Kovax UI — kovax-react **1.0.3**
 
 ![Kovax React — typed UI library with CSS-variable theming](./docs/cover.webp)
 
@@ -13,7 +13,7 @@ React component library focused on layout primitives, typography, forms, data ta
 [![GitHub stars](https://img.shields.io/github/stars/MrKamura/kovax?style=social)](https://github.com/MrKamura/kovax)
 [![GitHub release](https://img.shields.io/github/v/release/MrKamura/kovax?display_name=tag)](https://github.com/MrKamura/kovax/releases/latest)
 
-**Current release:** **`1.0.2`** · npm [`kovax-react`](https://www.npmjs.com/package/kovax-react) · [CHANGELOG](./CHANGELOG.md) · [Release notes](https://github.com/MrKamura/kovax/releases/tag/v1.0.2)
+**Current release:** **`1.0.3`** · npm [`kovax-react`](https://www.npmjs.com/package/kovax-react) · [CHANGELOG](./CHANGELOG.md) · [Release notes](https://github.com/MrKamura/kovax/releases/tag/v1.0.3) · [Vite demo](./examples/vite-demo)
 
 <!-- mcp-name: io.github.MrKamura/kovax-react -->
 

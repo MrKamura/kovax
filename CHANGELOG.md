@@ -1,4 +1,24 @@
+# [1.0.3](https://github.com/MrKamura/kovax/compare/v1.0.2...v1.0.3) (2026-12-17)
+
+
+### Packaging / discoverability
+
+* **npm keywords** — trimmed from ~170 spammy tags to ~22 focused terms (react, design-system, mcp, a11y, …)
+* **Dockerfile** — installs published `kovax-react` globally for Glama introspection (no local `dist/` required)
+* **examples/vite-demo** — minimal Vite + React app depending on `kovax-react`
+
+### Documentation
+
+* Playground SEO — `og:image` / Twitter card image, JSON-LD, richer sitemap
+* Weekly stats GitHub Action — npm downloads + repo stars into a tracked issue
+
+### Release notes (Russian) · Заметки о выпуске
+
+* Урезаны npm keywords; Dockerfile для Glama через npm; пример Vite-приложения; SEO playground.
+
+
 # [1.0.2](https://github.com/MrKamura/kovax/compare/v1.0.1...v1.0.2) (2026-12-16)
+
 
 
 ### MCP / packaging

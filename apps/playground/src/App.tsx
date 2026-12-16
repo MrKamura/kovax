@@ -134,6 +134,8 @@ export default function App({
     const desc = siteDescriptionForRoute(route, t);
     const pathname = pathnameForRoute(route, baseUrl);
     const canonical = `${window.location.origin}${pathname}`;
+    const basePath = baseUrl.endsWith("/") ? baseUrl : `${baseUrl}/`;
+    const ogImage = `${window.location.origin}${basePath}og.png`;
     upsertMetaTag(document.head, { name: "description", content: desc });
     upsertMetaTag(document.head, {
       property: "og:title",
@@ -144,6 +146,11 @@ export default function App({
       content: desc,
     });
     upsertMetaTag(document.head, { property: "og:url", content: canonical });
+    upsertMetaTag(document.head, { property: "og:image", content: ogImage });
+    upsertMetaTag(document.head, {
+      name: "twitter:image",
+      content: ogImage,
+    });
     upsertLinkTag(document.head, "canonical", canonical);
   }, [route, baseUrl, t]);
 

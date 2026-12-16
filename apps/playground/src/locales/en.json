@@ -2,13 +2,13 @@
   "seo": {
     "brandSuffix": "Kovax React",
     "homeTitle": "{{brand}} — UI playground & documentation",
-    "homeDescription": "Live React component demos (kovax-react), bundled Markdown docs from the repo, and design tokens — MIT licensed.",
+    "homeDescription": "Live React component demos for kovax-react — typed UI kit, design tokens, dark mode, and MCP catalog (npx -y kovax-react mcp). MIT.",
     "docsTitle": "Documentation — {{brand}}",
-    "docsDescription": "Markdown documentation from docs/: imports, props tables, and guides for layout, forms, overlays, and more.",
+    "docsDescription": "Markdown documentation from docs/: imports, props tables, MCP setup, and guides for layout, forms, overlays, and more.",
     "quickStartTitle": "Quick start — {{brand}}",
     "quickStartDescription": "Install kovax-react in React or Next.js App Router: imports, ThemeProvider, RSC entry points, ColorModeScript, Tailwind v4, and MCP (npx -y kovax-react mcp).",
     "componentTitle": "{{label}} — {{brand}}",
-    "componentDescription": "Live examples for {{label}} in the Kovax React playground."
+    "componentDescription": "Live examples for {{label}} in the Kovax React playground — typed props, ThemeProvider, and design tokens."
   },
   "brandAria": "Home — Kovax React",
   "nav": {
