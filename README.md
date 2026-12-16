@@ -46,7 +46,7 @@ The playground and Storybook load components from source via the `kovax-react` w
 | **Feedback / inline status** | **`Alert`** (`tone`, optional dismiss, live region), **`LinearProgress`** / **`CircularProgress`** (determinate & indeterminate) |
 | **Actions** | `Button`, `IconButton`, `ButtonGroup` |
 | **Theming & responsive** | **`ThemeProvider`**, **`useColorMode`**, **`useTheme`**, CSS variables (`--kx-*`), light/dark palettes, **`themeToken`**, **`colorToken`**, **`useMediaQuery`**, **`useBreakpointUp`**, breakpoint helpers — see [Design system](./docs/DESIGN_SYSTEM.md) · [Tokens](./docs/components/Tokens.md) |
-| **MCP (AI)** | CLI **`npx kovax-react mcp`** + import **`kovax-react/mcp`** — component/token/example tools for Cursor, Claude, Copilot — [MCP section](#mcp-server-for-ai-assistants) |
+| **MCP (AI)** | CLI **`npx kovax-react mcp`** + import **`kovax-react/mcp`** — component/token/example tools for Cursor, Zed, Claude, Copilot — [MCP section](#mcp-server-for-ai-assistants) |
 
 Everything above is exported from the package root:
 
@@ -141,6 +141,24 @@ Use the key **`kovax-react`** so the name does not collide with other Kovax tool
   }
 }
 ```
+
+### Zed (`context_servers` in settings.json)
+
+macOS/Linux: `~/.config/zed/settings.json` · Windows: `%APPDATA%\Zed\settings.json` · or project `.zed/settings.json`:
+
+```json
+{
+  "context_servers": {
+    "kovax-react": {
+      "command": "npx",
+      "args": ["-y", "kovax-react", "mcp"],
+      "env": {}
+    }
+  }
+}
+```
+
+Also: **Settings → AI → MCP Servers → Add Server**. Green indicator = active. Docs: [MCP in Zed](https://zed.dev/docs/ai/mcp).
 
 ### Tools
 

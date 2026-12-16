@@ -1,6 +1,6 @@
 # Kovax MCP Server
 
-**MCP (Model Context Protocol) server** for Kovax React library. Enables AI assistants (Cursor, Claude, Copilot) to query component information, design tokens, and code examples — generating accurate Kovax code without hallucinations.
+**MCP (Model Context Protocol) server** for Kovax React library. Enables AI assistants (Cursor, Zed, Claude, Copilot) to query component information, design tokens, and code examples — generating accurate Kovax code without hallucinations.
 
 ## 🚀 Quick Start
 
@@ -59,6 +59,28 @@ Add to your Claude config (`claude_desktop_config.json`):
   }
 }
 ```
+
+#### Zed
+
+Zed uses **`context_servers`** in settings (not `mcpServers`). Edit via **Settings → AI → MCP Servers**, or open the settings file:
+
+- macOS / Linux: `~/.config/zed/settings.json`
+- Windows: `%APPDATA%\Zed\settings.json`
+- Per project: `.zed/settings.json`
+
+```json
+{
+  "context_servers": {
+    "kovax-react": {
+      "command": "npx",
+      "args": ["-y", "kovax-react", "mcp"],
+      "env": {}
+    }
+  }
+}
+```
+
+Check **Settings → AI → MCP Servers**: a green indicator means the server is active. Official docs: [MCP in Zed](https://zed.dev/docs/ai/mcp).
 
 ## 📚 Available Tools
 

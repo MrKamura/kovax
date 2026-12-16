@@ -223,13 +223,27 @@ Cursor / Claude — server key **`kovax-react`**:
 }
 ```
 
+Zed — same server under **`context_servers`** (`~/.config/zed/settings.json` or `%APPDATA%\Zed\settings.json`):
+
+```json
+{
+  "context_servers": {
+    "kovax-react": {
+      "command": "npx",
+      "args": ["-y", "kovax-react", "mcp"],
+      "env": {}
+    }
+  }
+}
+```
+
 Tools: components, tokens, examples. Full guide: [MCP.md](./MCP.md).
 
 ---
 
 ## Next steps
 
-- [MCP server](./MCP.md) — Cursor / Claude setup (`npx -y kovax-react mcp`)
+- [MCP server](./MCP.md) — Cursor / Zed / Claude setup (`npx -y kovax-react mcp`)
 - [Tailwind CSS v4](./TAILWIND.md) — `bg-kx-primary-500`, theme-reactive utilities
 - [Design system / tokens](./DESIGN_SYSTEM.md)
 - [Component index](./README.md)

@@ -135,7 +135,7 @@
     },
     "hints": {
       "foundation": "README, Tokens, Design system",
-      "mcp": "MCP.md — no separate download; npx -y kovax-react mcp; Cursor key kovax-react",
+      "mcp": "MCP.md — no separate download; npx -y kovax-react mcp; Cursor/Claude key kovax-react; Zed context_servers",
       "releases": "CHANGELOG.md — all versions from 0.2.0 to current",
       "layout": "docs/components/Layout/",
       "typography": "docs/components/Typography/",

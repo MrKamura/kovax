@@ -31,6 +31,20 @@ Cursor / Claude — use server key **`kovax-react`**:
 }
 ```
 
+Zed — `context_servers` in settings.json:
+
+```json
+{
+  "context_servers": {
+    "kovax-react": {
+      "command": "npx",
+      "args": ["-y", "kovax-react", "mcp"],
+      "env": {}
+    }
+  }
+}
+```
+
 Tools: `list_components`, `get_component`, `list_tokens`, `get_token`, `search_examples`, `get_example`.
 
 Guide: [docs/MCP.md](https://github.com/MrKamura/kovax/blob/master/docs/MCP.md) · Playground: [Documentation → MCP](https://mrkamura.github.io/kovax/)
