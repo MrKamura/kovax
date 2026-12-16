@@ -1,3 +1,21 @@
+# [1.0.1](https://github.com/MrKamura/kovax/compare/v1.0.0...v1.0.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **Table** — `Table.Root` now provides `TableChromeContext`, so `Table.Thead` / `Table.Tbody` / … work without wrapping in `<Table>` (`Table.Thead must be used within Table` fixed). Chrome props on Root: `variant`, `size`, `striped`, `stickyHeader`
+
+### Documentation
+
+* **MCP** — clearer install path (no separate download), Cursor/Claude key **`kovax-react`**, Zed **`context_servers`** setup in README and `docs/MCP.md`
+* **GitHub** — About description, homepage (playground), 20 topics; discovery badges in README
+
+### Release notes (Russian) · Заметки о выпуске
+
+* Исправлена ошибка контекста у compound Table (`Table.Root` + `Table.Thead`).
+* Документация MCP: Cursor / Zed / Claude; отдельного скачивания сервера нет.
+
+
 # [1.0.0](https://github.com/MrKamura/kovax/compare/v0.9.1...v1.0.0) (2026-12-12)
 
 
