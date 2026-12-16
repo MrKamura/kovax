@@ -1,3 +1,18 @@
+# [1.0.2](https://github.com/MrKamura/kovax/compare/v1.0.1...v1.0.2) (2026-12-16)
+
+
+### MCP / packaging
+
+* **`mcpName`** — `io.github.MrKamura/kovax-react` for the official MCP Registry
+* **`server.json`**, **`glama.json`**, **Dockerfile** — registry and Glama listing support
+* **README** — Cursor/Zed agent prompt example; Kovax family + directory links
+
+### Release notes (Russian) · Заметки о выпуске
+
+* Регистрация UI MCP в официальном MCP Registry / подготовка Glama.
+* В README — пример промпта для ассистента.
+
+
 # [1.0.1](https://github.com/MrKamura/kovax/compare/v1.0.0...v1.0.1) (2026-12-16)
 
 

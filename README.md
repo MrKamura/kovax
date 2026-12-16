@@ -1,4 +1,4 @@
-# Kovax UI — kovax-react **1.0.1**
+# Kovax UI — kovax-react **1.0.2**
 
 ![Kovax React — typed UI library with CSS-variable theming](./docs/cover.webp)
 
@@ -13,7 +13,9 @@ React component library focused on layout primitives, typography, forms, data ta
 [![GitHub stars](https://img.shields.io/github/stars/MrKamura/kovax?style=social)](https://github.com/MrKamura/kovax)
 [![GitHub release](https://img.shields.io/github/v/release/MrKamura/kovax?display_name=tag)](https://github.com/MrKamura/kovax/releases/latest)
 
-**Current release:** **`1.0.1`** · npm [`kovax-react`](https://www.npmjs.com/package/kovax-react) · [CHANGELOG](./CHANGELOG.md) · [Release notes](https://github.com/MrKamura/kovax/releases/tag/v1.0.1)
+**Current release:** **`1.0.2`** · npm [`kovax-react`](https://www.npmjs.com/package/kovax-react) · [CHANGELOG](./CHANGELOG.md) · [Release notes](https://github.com/MrKamura/kovax/releases/tag/v1.0.2)
+
+<!-- mcp-name: io.github.MrKamura/kovax-react -->
 
 ## Kovax family
 
@@ -168,6 +170,24 @@ macOS/Linux: `~/.config/zed/settings.json` · Windows: `%APPDATA%\Zed\settings.j
 ```
 
 Also: **Settings → AI → MCP Servers → Add Server**. Green indicator = active. Docs: [MCP in Zed](https://zed.dev/docs/ai/mcp).
+
+### Try it in the agent (prompt)
+
+After the server is connected, ask Cursor or Zed something like:
+
+> Using the **kovax-react** MCP tools, build a login form: email + password `Input`s inside `FormControl`, primary `Button`, `VStack` layout, and `themeToken` spacing. Call `search_examples` / `get_component` first so props match the real API — do not invent prop names.
+
+Or shorter:
+
+> With kovax-react MCP: `get_component("Input")` and `get_example("login-form")`, then adapt the example for a signup screen.
+
+Sister product **[kovax-mcp](https://github.com/MrKamura/kovax-mcp)** (browser) can open the playground afterward; keep keys separate: **`kovax-react`** vs **`kovax`**.
+
+### Directories
+
+- Official MCP Registry: [`io.github.MrKamura/kovax-react`](https://registry.modelcontextprotocol.io/) (search the name after publish)
+- Glama: [browse / score](https://glama.ai/mcp/servers/MrKamura/kovax) — try tools in [MCP Inspector](https://glama.ai/mcp/inspector) once listed
+- [![MrKamura/kovax MCP server](https://glama.ai/mcp/servers/MrKamura/kovax/badges/score.svg)](https://glama.ai/mcp/servers/MrKamura/kovax)
 
 ### Tools
 

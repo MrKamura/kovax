@@ -82,6 +82,17 @@ Zed uses **`context_servers`** in settings (not `mcpServers`). Edit via **Settin
 
 Check **Settings → AI → MCP Servers**: a green indicator means the server is active. Official docs: [MCP in Zed](https://zed.dev/docs/ai/mcp).
 
+### Try it (agent prompt)
+
+> Using the **kovax-react** MCP tools, build a login form: email + password `Input`s inside `FormControl`, primary `Button`, `VStack`, and `themeToken` spacing. Call `search_examples` / `get_component` first — do not invent prop names.
+
+Sister product **[kovax-mcp](https://github.com/MrKamura/kovax-mcp)** is the browser MCP (key **`kovax`**). This catalog uses **`kovax-react`**.
+
+### Directories
+
+- Official registry name: `io.github.MrKamura/kovax-react`
+- Glama: https://glama.ai/mcp/servers/MrKamura/kovax
+
 ## 📚 Available Tools
 
 ### `list_components`

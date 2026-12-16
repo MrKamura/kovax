@@ -2,10 +2,11 @@
 
 Published versions of **kovax-react** on [npm](https://www.npmjs.com/package/kovax-react). The canonical changelog lives in [`CHANGELOG.md`](https://github.com/MrKamura/kovax/blob/master/CHANGELOG.md) at the repository root; the sections below are bundled into this playground.
 
-**Current release:** [1.0.1](https://github.com/MrKamura/kovax/compare/v1.0.0...v1.0.1) — Table.Root context fix; MCP docs for Cursor / Zed / Claude.
+**Current release:** [1.0.2](https://github.com/MrKamura/kovax/compare/v1.0.1...v1.0.2) — MCP Registry (`mcpName`), Glama/Dockerfile, agent prompt in README.
 
 | Version | Highlights |
 | ------- | ---------- |
+| **1.0.2** | Official MCP Registry metadata (`mcpName` / `server.json`), Glama claim file, Dockerfile, Cursor/Zed prompt example |
 | **1.0.1** | `Table.Root` provides chrome context; MCP install docs + Zed `context_servers`; GitHub About/topics |
 | **1.0.0** | Stable named API, themeToken dark mode, MCP catalog (31 components); no separate MCP download (`npx -y kovax-react mcp`) |
 | **0.9.1** | `themeToken` in component styles, Input refactor, `useInteractiveState` focus fix, MCP hardening |
