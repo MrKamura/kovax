@@ -1,75 +1,75 @@
-# GitHub repository topics
+# GitHub repository topics & About
 
-Apply these topics on **GitHub → Settings → Topics** (or via `gh repo edit --add-topic`) to surface kovax in topic indexes and search:
+GitHub allows **at most 20 topics**. These are applied on the live repo (About sidebar).
+
+## Applied topics (20)
 
 ```
 react
+typescript
 react-components
-react-library
-react-ui
-react-ui-library
-react-component-library
-ui-kit
-ui-library
-ui-components
 component-library
 design-system
-design-tokens
-typescript
-headless-ui
-unstyled-components
+ui-kit
 dark-mode
-theming
-css-variables
+design-tokens
 accessibility
 a11y
-wai-aria
 nextjs
-app-router
-rsc
-react-server-components
 tailwindcss
-tailwind-v4
+mcp
+mcp-server
+model-context-protocol
 react-hook-form
-tanstack-form
 storybook
+css-variables
 forms
-datatable
-pagination
-date-picker
-overlays
-modal
-dialog
-toast
-popover
-menu
-combobox
-responsive
-breakpoints
-hooks
-react-hooks
-frontend
-opensource
-mit-license
+theming
 ```
 
-## Recommended description (255 char limit)
+## About description
 
-> Typed React UI library — ThemeProvider with CSS-variable theming, dark mode, design tokens, forms (react-hook-form / TanStack Form), data tables, overlays, date pickers, Tailwind v4 preset. RSC-ready, a11y-tested. MIT.
+> Typed React UI library & design system — ThemeProvider, dark mode, design tokens, forms, tables, overlays. MCP server for Cursor/Claude. RSC-ready, a11y-tested. MIT.
 
-## Website URL
+## Website (homepage)
 
 ```
 https://mrkamura.github.io/kovax/
 ```
 
-## CLI helper
+## Social preview
+
+Upload `docs/cover.webp` in **Settings → General → Social preview** so the OG image matches the README hero.
+
+## Re-apply via CLI
 
 ```bash
 gh repo edit MrKamura/kovax \
-  --description "Typed React UI library — ThemeProvider with CSS-variable theming, dark mode, design tokens, forms (react-hook-form / TanStack Form), data tables, overlays, date pickers, Tailwind v4 preset. RSC-ready, a11y-tested. MIT." \
-  --homepage "https://mrkamura.github.io/kovax/" \
-  --add-topic react,react-components,react-library,react-ui,react-ui-library,react-component-library,ui-kit,ui-library,ui-components,component-library,design-system,design-tokens,typescript,headless-ui,dark-mode,theming,css-variables,accessibility,a11y,wai-aria,nextjs,app-router,rsc,react-server-components,tailwindcss,tailwind-v4,react-hook-form,tanstack-form,storybook,forms,datatable,pagination,date-picker,overlays,modal,popover,combobox,responsive,breakpoints,hooks,frontend,opensource
+  --description "Typed React UI library & design system — ThemeProvider, dark mode, design tokens, forms, tables, overlays. MCP server for Cursor/Claude. RSC-ready, a11y-tested. MIT." \
+  --homepage "https://mrkamura.github.io/kovax/"
+
+gh repo edit MrKamura/kovax --add-topic react
+gh repo edit MrKamura/kovax --add-topic typescript
+gh repo edit MrKamura/kovax --add-topic react-components
+gh repo edit MrKamura/kovax --add-topic component-library
+gh repo edit MrKamura/kovax --add-topic design-system
+gh repo edit MrKamura/kovax --add-topic ui-kit
+gh repo edit MrKamura/kovax --add-topic dark-mode
+gh repo edit MrKamura/kovax --add-topic design-tokens
+gh repo edit MrKamura/kovax --add-topic accessibility
+gh repo edit MrKamura/kovax --add-topic a11y
+gh repo edit MrKamura/kovax --add-topic nextjs
+gh repo edit MrKamura/kovax --add-topic tailwindcss
+gh repo edit MrKamura/kovax --add-topic mcp
+gh repo edit MrKamura/kovax --add-topic mcp-server
+gh repo edit MrKamura/kovax --add-topic model-context-protocol
+gh repo edit MrKamura/kovax --add-topic react-hook-form
+gh repo edit MrKamura/kovax --add-topic storybook
+gh repo edit MrKamura/kovax --add-topic css-variables
+gh repo edit MrKamura/kovax --add-topic forms
+gh repo edit MrKamura/kovax --add-topic theming
 ```
 
-GitHub limits a repo to **20 topics** — pick the most searched first (react-components, react-ui-library, component-library, design-system, ui-kit, dark-mode, accessibility, nextjs, tailwindcss, react-hook-form, storybook, …).
+## npm keywords
+
+`package.json` → `keywords` (discoverability on npm). Keep MCP-related terms: `mcp`, `mcp-server`, `model-context-protocol`, `ai-assistant`, `cursor`, `claude`. They take effect on the next `npm publish`.

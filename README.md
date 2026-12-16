@@ -4,12 +4,16 @@
 
 React component library focused on layout primitives, typography, forms, data tables, and typed design tokens.
 
-![npm](https://img.shields.io/npm/v/kovax-react?color=3b82f6&label=version)
-![license](https://img.shields.io/npm/l/kovax-react?color=green)
-![React](https://img.shields.io/badge/React-16%2B-61dafb)
-![TypeScript](https://img.shields.io/badge/TypeScript-5%2B-3178c6)
+[![npm](https://img.shields.io/npm/v/kovax-react?color=3b82f6&label=kovax-react)](https://www.npmjs.com/package/kovax-react)
+[![npm downloads](https://img.shields.io/npm/dm/kovax-react?color=3b82f6)](https://www.npmjs.com/package/kovax-react)
+[![license](https://img.shields.io/npm/l/kovax-react?color=green)](./LICENSE)
+[![React](https://img.shields.io/badge/React-18%20%7C%2019-61dafb)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5%2B-3178c6)](https://www.typescriptlang.org/)
+[![MCP](https://img.shields.io/badge/MCP-npx%20kovax--react%20mcp-111827)](./docs/MCP.md)
+[![GitHub stars](https://img.shields.io/github/stars/MrKamura/kovax?style=social)](https://github.com/MrKamura/kovax)
+[![GitHub release](https://img.shields.io/github/v/release/MrKamura/kovax?display_name=tag)](https://github.com/MrKamura/kovax/releases/latest)
 
-**Current release:** **`1.0.0`** · npm [`kovax-react`](https://www.npmjs.com/package/kovax-react) · [CHANGELOG](./CHANGELOG.md)
+**Current release:** **`1.0.0`** · npm [`kovax-react`](https://www.npmjs.com/package/kovax-react) · [CHANGELOG](./CHANGELOG.md) · [Release notes](https://github.com/MrKamura/kovax/releases/tag/v1.0.0)
 
 ## Live documentation & demos
 

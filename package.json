@@ -321,11 +321,14 @@
     "storybook",
     "storybook-addon",
     "mcp",
+    "mcp-server",
     "model-context-protocol",
     "ai",
     "ai-assistant",
+    "ai-native",
     "cursor",
     "claude",
+    "copilot",
     "lightweight",
     "tree-shakeable",
     "tree-shakable",
@@ -336,6 +339,10 @@
   ],
   "author": "Aleksei Alekseev",
   "license": "MIT",
+  "homepage": "https://mrkamura.github.io/kovax/",
+  "bugs": {
+    "url": "https://github.com/MrKamura/kovax/issues"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/MrKamura/kovax.git"
