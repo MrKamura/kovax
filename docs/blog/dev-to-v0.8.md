@@ -3,16 +3,16 @@ title: "kovax-react 0.8: Tailwind v4 preset, FormField adapters, ColorModeScript
 published: false
 description: "kovax-react 0.8 on npm — kovax-react/tailwind @theme inline utilities, react-hook-form and TanStack Form FormField adapters, Chakra-style ColorModeScript, Storybook with autoDocs and a11y at /storybook."
 tags: react, typescript, tailwindcss, forms, storybook, opensource, design-system
-canonical_url: https://github.com/MrKamura/kovax
+canonical_url: https://github.com/MrKamura/kovax-react-ui
 cover_image:
 ---
 
 **kovax-react 0.8.0** is on npm. This release connects Kovax to the wider ecosystem: **Tailwind CSS v4** utilities backed by **`--kx-*` tokens**, **thin form adapters** for popular libraries, a **FOUC guard** for theme mode, and a **Storybook** catalog beside the existing playground.
 
 - 📦 npm: [`kovax-react@0.8.0`](https://www.npmjs.com/package/kovax-react)
-- 🧑‍💻 Repo: [github.com/MrKamura/kovax](https://github.com/MrKamura/kovax)
-- 🧪 Playground: [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/)
-- 📖 Storybook: [mrkamura.github.io/kovax/storybook](https://mrkamura.github.io/kovax/storybook/)
+- 🧑‍💻 Repo: [github.com/MrKamura/kovax-react-ui](https://github.com/MrKamura/kovax-react-ui)
+- 🧪 Playground: [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/)
+- 📖 Storybook: [mrkamura.github.io/kovax-react-ui/storybook](https://mrkamura.github.io/kovax-react-ui/storybook/)
 
 ---
 
@@ -68,7 +68,7 @@ import { Button, Box } from "kovax-react";
 </Box>
 ```
 
-Guide: [TAILWIND.md](https://github.com/MrKamura/kovax/blob/master/docs/TAILWIND.md).
+Guide: [TAILWIND.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/TAILWIND.md).
 
 ---
 
@@ -131,7 +131,7 @@ export function ProfileForm() {
 
 Peers are optional — install only the adapter you need.
 
-Docs: [Form.md](https://github.com/MrKamura/kovax/blob/master/docs/components/Form.md).
+Docs: [Form.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/components/Form.md).
 
 ---
 
@@ -179,8 +179,8 @@ Plain HTML: **`buildColorModeScriptTag()`** from **`kovax-react/server`**.
 
 | Site | URL |
 | --- | --- |
-| Playground (docs + live demos, EN/RU) | [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/) |
-| Storybook (autoDocs, a11y, visual tests) | [mrkamura.github.io/kovax/storybook](https://mrkamura.github.io/kovax/storybook/) |
+| Playground (docs + live demos, EN/RU) | [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/) |
+| Storybook (autoDocs, a11y, visual tests) | [mrkamura.github.io/kovax-react-ui/storybook](https://mrkamura.github.io/kovax-react-ui/storybook/) |
 
 ```bash
 npm run dev:storybook
@@ -208,6 +208,6 @@ Drafts: [dev-to-v0.6.md](./dev-to-v0.6.md), [dev-to-v0.7.md](./dev-to-v0.7.md).
 
 ## Changelog
 
-[CHANGELOG.md](https://github.com/MrKamura/kovax/blob/master/CHANGELOG.md) · playground **Releases** tab.
+[CHANGELOG.md](https://github.com/MrKamura/kovax-react-ui/blob/master/CHANGELOG.md) · playground **Releases** tab.
 
-Issues and PRs on **[GitHub](https://github.com/MrKamura/kovax)** — thanks for reading.
+Issues and PRs on **[GitHub](https://github.com/MrKamura/kovax-react-ui)** — thanks for reading.

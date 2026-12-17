@@ -2,7 +2,7 @@
 
 Kovax React ships a typed token system — palettes, spacing, radii, typography, motion, layering, and breakpoints — so every component speaks the same visual language. Tokens are plain objects on top of `themeToken("…")`, so they work with inline styles, CSS-in-JS, and emit calc-friendly strings (e.g. `"1.25rem"`, `"cubic-bezier(...)"`).
 
-Looking for a visual gallery? Open **Components → Design tokens** in the [live documentation](https://mrkamura.github.io/kovax/).
+Looking for a visual gallery? Open **Components → Design tokens** in the [live documentation](https://mrkamura.github.io/kovax-react-ui/).
 
 ## 📦 Exports
 

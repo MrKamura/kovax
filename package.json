@@ -189,13 +189,13 @@
   ],
   "author": "Aleksei Alekseev",
   "license": "MIT",
-  "homepage": "https://mrkamura.github.io/kovax/",
+  "homepage": "https://mrkamura.github.io/kovax-react-ui/",
   "bugs": {
-    "url": "https://github.com/MrKamura/kovax/issues"
+    "url": "https://github.com/MrKamura/kovax-react-ui/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/MrKamura/kovax.git"
+    "url": "git+https://github.com/MrKamura/kovax-react-ui.git"
   },
   "funding": [
     {

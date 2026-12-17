@@ -5,8 +5,8 @@
 **Ссылки:**
 
 - 📦 npm: [`kovax-react`](https://www.npmjs.com/package/kovax-react)
-- 🧑‍💻 Репозиторий: [github.com/MrKamura/kovax](https://github.com/MrKamura/kovax)
-- 🧪 Живая документация и playground (EN/RU): [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/)
+- 🧑‍💻 Репозиторий: [github.com/MrKamura/kovax-react-ui](https://github.com/MrKamura/kovax-react-ui)
+- 🧪 Живая документация и playground (EN/RU): [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/)
 
 ---
 
@@ -230,10 +230,10 @@ export function SignIn() {
 - **`useMediaQuery`**, отдающий брейкпоинты из токенов;
 - разделение `Toast` на провайдер + render-агностичный менеджер.
 
-Если у вас есть свои хотелки — велкам в **[issues](https://github.com/MrKamura/kovax/issues)** или комментарии под этим постом.
+Если у вас есть свои хотелки — велкам в **[issues](https://github.com/MrKamura/kovax-react-ui/issues)** или комментарии под этим постом.
 
 ## Поддержать
 
-Библиотека MIT и развивается в свободное время. Если она вам помогла, спасибо за звезду на **[GitHub](https://github.com/MrKamura/kovax)** — это правда мотивирует. Альтернативно есть [Boosty](https://boosty.to/mrkamura) и [CloudTips](https://pay.cloudtips.ru/p/d79814b0).
+Библиотека MIT и развивается в свободное время. Если она вам помогла, спасибо за звезду на **[GitHub](https://github.com/MrKamura/kovax-react-ui)** — это правда мотивирует. Альтернативно есть [Boosty](https://boosty.to/mrkamura) и [CloudTips](https://pay.cloudtips.ru/p/d79814b0).
 
 Спасибо за чтение. Вопросы / критика / репорты — в комментарии.

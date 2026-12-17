@@ -3,15 +3,15 @@ title: "kovax-react 0.6: Avatar, Badge, Menu, Skeleton, Pagination, and breakpoi
 published: false
 description: "kovax-react 0.6 on npm — five new components (Avatar, Badge, Menu, Skeleton, Pagination), Popover menu keyboard support, useMediaQuery/useBreakpointUp from design tokens, deep imports per bundle, EN/RU playground."
 tags: react, typescript, opensource, ui, accessibility
-canonical_url: https://github.com/MrKamura/kovax
+canonical_url: https://github.com/MrKamura/kovax-react-ui
 cover_image:
 ---
 
 **kovax-react 0.6.0** is on npm. If you’re on **0.5** with **ThemeProvider** and CSS-variable theming, this release is a full “product UI” drop: **five new components**, **responsive hooks** tied to **`breakpoint.*` tokens**, and **Popover** upgrades that power accessible **menus** — still **MIT**, still **no new runtime peers**.
 
 - 📦 npm: [`kovax-react@0.6.0`](https://www.npmjs.com/package/kovax-react)
-- 🧑‍💻 Repo: [github.com/MrKamura/kovax](https://github.com/MrKamura/kovax)
-- 🧪 Live docs & playground: [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/)
+- 🧑‍💻 Repo: [github.com/MrKamura/kovax-react-ui](https://github.com/MrKamura/kovax-react-ui)
+- 🧪 Live docs & playground: [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/)
 
 ---
 
@@ -64,7 +64,7 @@ import { Avatar, HStack, themeToken } from "kovax-react";
 - **`shape`**: `circle` | `rounded`.
 - Broken **`src`** → **`fallback`** / initials via **`onError`**.
 
-Docs: [Avatar.md](https://github.com/MrKamura/kovax/blob/master/docs/components/Avatar.md) · Playground **Components → Avatar**.
+Docs: [Avatar.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/components/Avatar.md) · Playground **Components → Avatar**.
 
 ---
 
@@ -86,7 +86,7 @@ import { Badge, HStack } from "kovax-react";
 - **`color`**: semantic palette keys.
 - **`dot`**: leading indicator.
 
-Docs: [Badge.md](https://github.com/MrKamura/kovax/blob/master/docs/components/Badge.md) · Playground **Components → Badge**.
+Docs: [Badge.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/components/Badge.md) · Playground **Components → Badge**.
 
 ---
 
@@ -122,7 +122,7 @@ import { Button, Menu, Text, themeToken } from "kovax-react";
 
 Advanced: build with raw **`Popover.Content contentRole="menu"`** + **`Popover.Trigger ariaHasPopup="menu"`**; **`Menu.Item`** uses **`usePopoverRootContext`** to close on select.
 
-Docs: [Menu.md](https://github.com/MrKamura/kovax/blob/master/docs/components/Menu.md) · [Overlays.md](https://github.com/MrKamura/kovax/blob/master/docs/components/Overlays.md) · Playground **Components → Menu**.
+Docs: [Menu.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/components/Menu.md) · [Overlays.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/components/Overlays.md) · Playground **Components → Menu**.
 
 ---
 
@@ -147,7 +147,7 @@ import { Skeleton, VStack, themeToken } from "kovax-react";
 - **`text`**: height follows **`text.sm`** token.
 - **`ensureSkeletonKeyframes()`** for custom wrappers (auto-injected for animated variants).
 
-Docs: [Skeleton.md](https://github.com/MrKamura/kovax/blob/master/docs/components/Skeleton.md) · Playground **Components → Skeleton**.
+Docs: [Skeleton.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/components/Skeleton.md) · Playground **Components → Skeleton**.
 
 ---
 
@@ -185,7 +185,7 @@ export function SearchResultsPager() {
 import { getPaginationItems } from "kovax-react/pagination";
 ```
 
-Docs: [Pagination.md](https://github.com/MrKamura/kovax/blob/master/docs/components/Pagination.md) · Playground **Components → Pagination**.
+Docs: [Pagination.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/components/Pagination.md) · Playground **Components → Pagination**.
 
 ---
 
@@ -211,7 +211,7 @@ return <Grid columns={threeCols ? 3 : 1} gap={16}>{children}</Grid>;
 
 **`useMediaQuery`** uses **`useSyncExternalStore`**; **`defaultMatches`** controls server / first paint.
 
-Docs: [Tokens.md](https://github.com/MrKamura/kovax/blob/master/docs/components/Tokens.md) · Playground **Components → Design tokens**.
+Docs: [Tokens.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/components/Tokens.md) · Playground **Components → Design tokens**.
 
 ---
 
@@ -233,14 +233,14 @@ Low-level additions used by **Menu** and custom overlays:
 - **Blog drafts** in **`docs/blog/`** (Habr / DEV.to); local-only **`/blog/`** at repo root (gitignored).
 - **README**: cover image, **What’s new (v0.6.0)** section.
 
-Try without installing: [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/).
+Try without installing: [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/).
 
 ---
 
 ## Changelog & what’s next
 
-Full list: [CHANGELOG.md](https://github.com/MrKamura/kovax/blob/master/CHANGELOG.md).
+Full list: [CHANGELOG.md](https://github.com/MrKamura/kovax-react-ui/blob/master/CHANGELOG.md).
 
-Still on the radar: **`Breadcrumb`**, richer **Toast** patterns, more overlay polish. Issues and PRs welcome on **[GitHub](https://github.com/MrKamura/kovax)** — comments here too.
+Still on the radar: **`Breadcrumb`**, richer **Toast** patterns, more overlay polish. Issues and PRs welcome on **[GitHub](https://github.com/MrKamura/kovax-react-ui)** — comments here too.
 
 Thanks for reading.

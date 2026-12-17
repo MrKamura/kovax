@@ -1,10 +1,10 @@
 blank_issues_enabled: false
 contact_links:
   - name: Documentation & playground
-    url: https://mrkamura.github.io/kovax/
+    url: https://mrkamura.github.io/kovax-react-ui/
     about: Live demos and Markdown docs for kovax-react
   - name: MCP setup guide
-    url: https://github.com/MrKamura/kovax/blob/master/docs/MCP.md
+    url: https://github.com/MrKamura/kovax-react-ui/blob/master/docs/MCP.md
     about: Cursor / Zed / Claude config for the UI catalog MCP (npx kovax-react mcp)
   - name: kovax-mcp (browser for agents)
     url: https://github.com/MrKamura/kovax-mcp

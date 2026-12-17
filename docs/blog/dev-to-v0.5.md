@@ -3,15 +3,15 @@ title: "Meet kovax-react: a typed React UI library with CSS-variable theming"
 published: false
 description: "A small but complete React component library with typed design tokens, ThemeProvider + dark mode, and deep imports per component. v0.5 ships ThemeProvider, Avatar, and Badge."
 tags: react, typescript, opensource, ui
-canonical_url: https://github.com/MrKamura/kovax
+canonical_url: https://github.com/MrKamura/kovax-react-ui
 cover_image:
 ---
 
 I just shipped **kovax-react 0.5** — a small, typed React UI library aimed at apps that want **layout primitives + forms + overlays + tables + design tokens** without dragging in a framework. This post is a quick tour: what's inside, what's new, and how to try it in 60 seconds.
 
 - 📦 npm: [`kovax-react`](https://www.npmjs.com/package/kovax-react)
-- 🧑‍💻 Repo: [github.com/MrKamura/kovax](https://github.com/MrKamura/kovax)
-- 🧪 Live docs & playground: [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/)
+- 🧑‍💻 Repo: [github.com/MrKamura/kovax-react-ui](https://github.com/MrKamura/kovax-react-ui)
+- 🧪 Live docs & playground: [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/)
 
 ---
 
@@ -114,7 +114,7 @@ import { Badge, HStack } from "kovax-react";
 
 ## Try it without installing
 
-The [live playground](https://mrkamura.github.io/kovax/) is statically prerendered (so SEO works) and includes **Preview / Code** tabs per example, EN/RU UI, and the same Markdown docs from the repo. Sections to peek at:
+The [live playground](https://mrkamura.github.io/kovax-react-ui/) is statically prerendered (so SEO works) and includes **Preview / Code** tabs per example, EN/RU UI, and the same Markdown docs from the repo. Sections to peek at:
 
 - **Components → ThemeProvider** — color modes, scoped themes, brand palette overrides
 - **Components → Avatar / Badge** — the new bits
@@ -125,6 +125,6 @@ The [live playground](https://mrkamura.github.io/kovax/) is statically prerender
 
 Likely candidates for 0.6: a richer `Skeleton`, `Breadcrumb`, `Pagination`, a `Menu` built on the same Popover primitives, and a small `useMediaQuery` exposing the design tokens' breakpoints.
 
-If you find something missing, file an issue or PR on **[GitHub](https://github.com/MrKamura/kovax)** — or just leave a comment here, I read them all.
+If you find something missing, file an issue or PR on **[GitHub](https://github.com/MrKamura/kovax-react-ui)** — or just leave a comment here, I read them all.
 
 Thanks for reading 🙏 — happy to answer questions in the comments.

@@ -34,7 +34,7 @@ theming
 ## Website (homepage)
 
 ```
-https://mrkamura.github.io/kovax/
+https://mrkamura.github.io/kovax-react-ui/
 ```
 
 ## Social preview
@@ -46,30 +46,30 @@ Recommended size: **1280×640**. Source art: `docs/cover.webp`.
 ## Re-apply via CLI
 
 ```bash
-gh repo edit MrKamura/kovax \
+gh repo edit MrKamura/kovax-react-ui \
   --description "Typed React UI library & design system — ThemeProvider, dark mode, design tokens, forms, tables, overlays. MCP server for Cursor/Claude. RSC-ready, a11y-tested. MIT." \
-  --homepage "https://mrkamura.github.io/kovax/"
+  --homepage "https://mrkamura.github.io/kovax-react-ui/"
 
-gh repo edit MrKamura/kovax --add-topic react
-gh repo edit MrKamura/kovax --add-topic typescript
-gh repo edit MrKamura/kovax --add-topic react-components
-gh repo edit MrKamura/kovax --add-topic component-library
-gh repo edit MrKamura/kovax --add-topic design-system
-gh repo edit MrKamura/kovax --add-topic ui-kit
-gh repo edit MrKamura/kovax --add-topic dark-mode
-gh repo edit MrKamura/kovax --add-topic design-tokens
-gh repo edit MrKamura/kovax --add-topic accessibility
-gh repo edit MrKamura/kovax --add-topic a11y
-gh repo edit MrKamura/kovax --add-topic nextjs
-gh repo edit MrKamura/kovax --add-topic tailwindcss
-gh repo edit MrKamura/kovax --add-topic mcp
-gh repo edit MrKamura/kovax --add-topic mcp-server
-gh repo edit MrKamura/kovax --add-topic model-context-protocol
-gh repo edit MrKamura/kovax --add-topic react-hook-form
-gh repo edit MrKamura/kovax --add-topic storybook
-gh repo edit MrKamura/kovax --add-topic css-variables
-gh repo edit MrKamura/kovax --add-topic forms
-gh repo edit MrKamura/kovax --add-topic theming
+gh repo edit MrKamura/kovax-react-ui --add-topic react
+gh repo edit MrKamura/kovax-react-ui --add-topic typescript
+gh repo edit MrKamura/kovax-react-ui --add-topic react-components
+gh repo edit MrKamura/kovax-react-ui --add-topic component-library
+gh repo edit MrKamura/kovax-react-ui --add-topic design-system
+gh repo edit MrKamura/kovax-react-ui --add-topic ui-kit
+gh repo edit MrKamura/kovax-react-ui --add-topic dark-mode
+gh repo edit MrKamura/kovax-react-ui --add-topic design-tokens
+gh repo edit MrKamura/kovax-react-ui --add-topic accessibility
+gh repo edit MrKamura/kovax-react-ui --add-topic a11y
+gh repo edit MrKamura/kovax-react-ui --add-topic nextjs
+gh repo edit MrKamura/kovax-react-ui --add-topic tailwindcss
+gh repo edit MrKamura/kovax-react-ui --add-topic mcp
+gh repo edit MrKamura/kovax-react-ui --add-topic mcp-server
+gh repo edit MrKamura/kovax-react-ui --add-topic model-context-protocol
+gh repo edit MrKamura/kovax-react-ui --add-topic react-hook-form
+gh repo edit MrKamura/kovax-react-ui --add-topic storybook
+gh repo edit MrKamura/kovax-react-ui --add-topic css-variables
+gh repo edit MrKamura/kovax-react-ui --add-topic forms
+gh repo edit MrKamura/kovax-react-ui --add-topic theming
 ```
 
 ## npm keywords

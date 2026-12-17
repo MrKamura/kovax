@@ -254,9 +254,9 @@ import { ThemeProvider, lightPalette } from "kovax-react";
 
 Реализация лежит в открытой библиотеке компонентов, которую я веду:
 
-- Репозиторий: [github.com/MrKamura/kovax](https://github.com/MrKamura/kovax)
+- Репозиторий: [github.com/MrKamura/kovax-react-ui](https://github.com/MrKamura/kovax-react-ui)
 - npm: [`kovax-react`](https://www.npmjs.com/package/kovax-react)
-- Живая документация со страницей про `ThemeProvider`: [mrkamura.github.io/kovax/components/theme/](https://mrkamura.github.io/kovax/components/theme/)
+- Живая документация со страницей про `ThemeProvider`: [mrkamura.github.io/kovax-react-ui/components/theme/](https://mrkamura.github.io/kovax-react-ui/components/theme/)
 
 Если интересно посмотреть, как это ведёт себя в реальном UI — на странице есть переключатель режима (Light / Dark / System) и пример с «дарк-островом» внутри светлой страницы.
 

@@ -7,4 +7,4 @@ npm install
 npm run dev
 ```
 
-Requires **kovax-react@^1.0.3** (or newer). Full docs: [playground](https://mrkamura.github.io/kovax/) · [QUICK_START](../../docs/QUICK_START.md).
+Requires **kovax-react@^1.0.3** (or newer). Full docs: [playground](https://mrkamura.github.io/kovax-react-ui/) · [QUICK_START](../../docs/QUICK_START.md).

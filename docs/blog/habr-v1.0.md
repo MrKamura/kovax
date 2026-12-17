@@ -5,10 +5,10 @@
 **Ссылки:**
 
 - npm: [`kovax-react@1.0.0`](https://www.npmjs.com/package/kovax-react)
-- Репозиторий: [github.com/MrKamura/kovax](https://github.com/MrKamura/kovax)
-- Playground: [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/)
-- Storybook: [mrkamura.github.io/kovax/storybook](https://mrkamura.github.io/kovax/storybook/)
-- MCP: [docs/MCP.md](https://github.com/MrKamura/kovax/blob/master/docs/MCP.md)
+- Репозиторий: [github.com/MrKamura/kovax-react-ui](https://github.com/MrKamura/kovax-react-ui)
+- Playground: [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/)
+- Storybook: [mrkamura.github.io/kovax-react-ui/storybook](https://mrkamura.github.io/kovax-react-ui/storybook/)
+- MCP: [docs/MCP.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/MCP.md)
 
 Обложку для поста загрузите файлом `docs/cover.webp` из репозитория. Хабы: React, TypeScript, JavaScript, Open source.
 
@@ -62,7 +62,7 @@ import { themeToken } from "kovax-react";
 />
 ```
 
-Утилиты Tailwind v4 из **0.8** (`bg-kx-primary-500`, `p-kx-md`) читают те же переменные. Гайд: [TAILWIND.md](https://github.com/MrKamura/kovax/blob/master/docs/TAILWIND.md).
+Утилиты Tailwind v4 из **0.8** (`bg-kx-primary-500`, `p-kx-md`) читают те же переменные. Гайд: [TAILWIND.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/TAILWIND.md).
 
 ## MCP-сервер для ассистентов
 
@@ -139,12 +139,12 @@ import { Box, Button, Input, ThemeProvider, themeToken } from "kovax-react";
 - Ассистент может спросить каталог, а не выдумывать пропсы.
 - Публичный API — именованные экспорты.
 
-Предыдущая статья: [kovax-react 0.8](https://github.com/MrKamura/kovax/blob/master/docs/blog/habr-v0.8.md).
+Предыдущая статья: [kovax-react 0.8](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/blog/habr-v0.8.md).
 
-История версий: [CHANGELOG.md](https://github.com/MrKamura/kovax/blob/master/CHANGELOG.md).
+История версий: [CHANGELOG.md](https://github.com/MrKamura/kovax-react-ui/blob/master/CHANGELOG.md).
 
-Баги и идеи — [issues](https://github.com/MrKamura/kovax/issues).
+Баги и идеи — [issues](https://github.com/MrKamura/kovax-react-ui/issues).
 
 ## Поддержать
 
-**MIT**. Звезда на [GitHub](https://github.com/MrKamura/kovax) или [Boosty](https://boosty.to/mrkamura) / [CloudTips](https://pay.cloudtips.ru/p/d79814b0).
+**MIT**. Звезда на [GitHub](https://github.com/MrKamura/kovax-react-ui) или [Boosty](https://boosty.to/mrkamura) / [CloudTips](https://pay.cloudtips.ru/p/d79814b0).

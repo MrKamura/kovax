@@ -37,7 +37,7 @@ export const TextSizes: Story = {
       <Text size="lg">Large body text for intros.</Text>
       <Text size="md">Default body copy.</Text>
       <Text size="sm">Secondary or helper text.</Text>
-      <Link href="https://github.com/MrKamura/kovax">Documentation link</Link>
+      <Link href="https://github.com/MrKamura/kovax-react-ui">Documentation link</Link>
     </VStack>
   ),
 };

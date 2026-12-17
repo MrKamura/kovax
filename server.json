@@ -4,7 +4,7 @@
   "title": "kovax-react",
   "description": "UI catalog MCP for kovax-react: components, design tokens, and code examples.",
   "repository": {
-    "url": "https://github.com/MrKamura/kovax",
+    "url": "https://github.com/MrKamura/kovax-react-ui",
     "source": "github"
   },
   "version": "1.0.3",

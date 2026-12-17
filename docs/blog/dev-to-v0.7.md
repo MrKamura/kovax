@@ -3,15 +3,15 @@ title: "kovax-react 0.7: Next.js App Router, kovax-react/server, and jest-axe in
 published: false
 description: "kovax-react 0.7 on npm — explicit use client on client bundles, RSC-safe kovax-react/server entry, jest-axe helper in component tests, size-limit badges, NEXTJS_APP_ROUTER.md guide."
 tags: react, nextjs, typescript, opensource, accessibility, rsc
-canonical_url: https://github.com/MrKamura/kovax
+canonical_url: https://github.com/MrKamura/kovax-react-ui
 cover_image:
 ---
 
 **kovax-react 0.7.0** is on npm. After **0.6** shipped product UI (Avatar, Menu, Pagination, breakpoint hooks), **0.7** focuses on **production ergonomics**: clear **Server vs Client** boundaries for the App Router, **automated a11y checks** in Jest, and **bundle size transparency** per entry point.
 
 - 📦 npm: [`kovax-react@0.7.0`](https://www.npmjs.com/package/kovax-react)
-- 🧑‍💻 Repo: [github.com/MrKamura/kovax](https://github.com/MrKamura/kovax)
-- 🧪 Live docs: [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/)
+- 🧑‍💻 Repo: [github.com/MrKamura/kovax-react-ui](https://github.com/MrKamura/kovax-react-ui)
+- 🧪 Live docs: [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/)
 
 ---
 
@@ -102,7 +102,7 @@ export function SignInForm() {
 }
 ```
 
-Mount **`ThemeProvider`** in a client **`providers.tsx`** wrapper — full walkthrough: [NEXTJS_APP_ROUTER.md](https://github.com/MrKamura/kovax/blob/master/docs/NEXTJS_APP_ROUTER.md).
+Mount **`ThemeProvider`** in a client **`providers.tsx`** wrapper — full walkthrough: [NEXTJS_APP_ROUTER.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/NEXTJS_APP_ROUTER.md).
 
 ---
 
@@ -154,16 +154,16 @@ Small but important for calendar + time pickers in forms.
 - Playground **Foundation** topic links to the guide.
 - Cross-links in README and Getting started.
 
-Try live: [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/) (EN/RU UI).
+Try live: [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/) (EN/RU UI).
 
 ---
 
 ## Changelog & upgrade path
 
-Full list: [CHANGELOG.md](https://github.com/MrKamura/kovax/blob/master/CHANGELOG.md).
+Full list: [CHANGELOG.md](https://github.com/MrKamura/kovax-react-ui/blob/master/CHANGELOG.md).
 
 **0.8** adds Tailwind v4 preset, form library adapters, **`ColorModeScript`**, and Storybook — see [dev-to-v0.8.md](./dev-to-v0.8.md).
 
-Issues and PRs welcome on **[GitHub](https://github.com/MrKamura/kovax)**.
+Issues and PRs welcome on **[GitHub](https://github.com/MrKamura/kovax-react-ui)**.
 
 Thanks for reading.

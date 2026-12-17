@@ -86,7 +86,7 @@ Without a provider, components still render using hex fallbacks from **`themeTok
 | `kovax-react/form` | Form primitives + context |
 | `kovax-react/overlays` | Tooltip, Popover, Modal, … |
 
-See the [component index](./README.md) and [README on GitHub](https://github.com/MrKamura/kovax#entry-points) for all entry points and bundle sizes.
+See the [component index](./README.md) and [README on GitHub](https://github.com/MrKamura/kovax-react-ui#entry-points) for all entry points and bundle sizes.
 
 ---
 

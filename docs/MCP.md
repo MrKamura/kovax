@@ -425,6 +425,6 @@ MIT
 ## 🔗 Links
 
 - [Kovax React on npm](https://www.npmjs.com/package/kovax-react)
-- [GitHub Repository](https://github.com/MrKamura/kovax)
+- [GitHub Repository](https://github.com/MrKamura/kovax-react-ui)
 - [MCP Specification](https://modelcontextprotocol.io)
 - [Documentation](./README.md)

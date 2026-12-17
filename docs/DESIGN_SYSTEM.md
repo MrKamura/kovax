@@ -36,7 +36,7 @@ The provider emits a `<style>` block with CSS variables on `:root` and on `:root
 
 ## Tokens
 
-All base scales live in [`components/Tokens.md`](./components/Tokens.md). For a live, paginated reference open **Components → Design tokens** in the [playground](https://mrkamura.github.io/kovax/).
+All base scales live in [`components/Tokens.md`](./components/Tokens.md). For a live, paginated reference open **Components → Design tokens** in the [playground](https://mrkamura.github.io/kovax-react-ui/).
 
 - **colors** — palettes `primary`, `secondary`, `success`, `warning`, `error` (50 → 900 ladder)
 - **baseColors** — neutral `white` / `black`

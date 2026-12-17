@@ -195,7 +195,7 @@ export function generateTailwindThemeCss(): string {
  * Mount ThemeProvider so \`--kx-*\` variables update at runtime (light/dark).
  * Utilities like \`bg-kx-primary-500\` and \`text-kx-secondary-700\` stay in sync.
  *
- * @see https://github.com/MrKamura/kovax/blob/master/docs/TAILWIND.md
+ * @see https://github.com/MrKamura/kovax-react-ui/blob/master/docs/TAILWIND.md
  */`;
 
   return `${header}\n@theme inline {\n${lines.join("\n")}\n}\n`;

@@ -5,8 +5,8 @@
 **Ссылки:**
 
 - 📦 npm: [`kovax-react@0.7.0`](https://www.npmjs.com/package/kovax-react)
-- 🧑‍💻 Репозиторий: [github.com/MrKamura/kovax](https://github.com/MrKamura/kovax)
-- 🧪 Playground: [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/)
+- 🧑‍💻 Репозиторий: [github.com/MrKamura/kovax-react-ui](https://github.com/MrKamura/kovax-react-ui)
+- 🧪 Playground: [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/)
 
 ---
 
@@ -99,7 +99,7 @@ export function SignInForm() {
 }
 ```
 
-**`ThemeProvider`** по-прежнему монтируется в client **`providers.tsx`** — см. [NEXTJS_APP_ROUTER.md](https://github.com/MrKamura/kovax/blob/master/docs/NEXTJS_APP_ROUTER.md).
+**`ThemeProvider`** по-прежнему монтируется в client **`providers.tsx`** — см. [NEXTJS_APP_ROUTER.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/NEXTJS_APP_ROUTER.md).
 
 ---
 
@@ -152,20 +152,20 @@ Screen reader и keyboard UX ближе к ожиданиям для date/time p
 - В playground раздел **Foundation** ссылается на Next.js-гайд.
 - **README** / **Getting started** — перекрёстные ссылки.
 
-Playground: [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/) (EN/RU).
+Playground: [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/) (EN/RU).
 
 ---
 
 ## Changelog и что дальше
 
-Полный список: [CHANGELOG.md](https://github.com/MrKamura/kovax/blob/master/CHANGELOG.md).
+Полный список: [CHANGELOG.md](https://github.com/MrKamura/kovax-react-ui/blob/master/CHANGELOG.md).
 
 Следующий минор **0.8** — Tailwind v4 preset, адаптеры форм, **`ColorModeScript`**, Storybook. Если вы на **0.7**, имеет смысл прочитать [habr-v0.8.md](./habr-v0.8.md).
 
-Баги и идеи — **[issues](https://github.com/MrKamura/kovax/issues)** и PR.
+Баги и идеи — **[issues](https://github.com/MrKamura/kovax-react-ui/issues)** и PR.
 
 ---
 
 ## Поддержать
 
-Библиотека **MIT**. Звезда на **[GitHub](https://github.com/MrKamura/kovax)** или [Boosty](https://boosty.to/mrkamura) / [CloudTips](https://pay.cloudtips.ru/p/d79814b0) — спасибо.
+Библиотека **MIT**. Звезда на **[GitHub](https://github.com/MrKamura/kovax-react-ui)** или [Boosty](https://boosty.to/mrkamura) / [CloudTips](https://pay.cloudtips.ru/p/d79814b0) — спасибо.

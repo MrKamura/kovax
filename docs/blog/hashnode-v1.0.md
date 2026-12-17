@@ -2,13 +2,13 @@
 
 **kovax-react 1.0.0** is the first stable release. If you last looked at **0.8**, three things changed: component colors follow **ThemeProvider**, there is an **MCP server** so assistants can read the real API, and the public contract is **named exports** plus the deep entry points.
 
-Cover image to upload: `docs/cover.webp` in the repo (`https://raw.githubusercontent.com/MrKamura/kovax/master/docs/cover.webp`).
+Cover image to upload: `docs/cover.webp` in the repo (`https://raw.githubusercontent.com/MrKamura/kovax-react-ui/master/docs/cover.webp`).
 
 - npm: [kovax-react@1.0.0](https://www.npmjs.com/package/kovax-react)
-- Repo: [github.com/MrKamura/kovax](https://github.com/MrKamura/kovax)
-- Playground: [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/)
-- Storybook: [mrkamura.github.io/kovax/storybook](https://mrkamura.github.io/kovax/storybook/)
-- MCP guide: [docs/MCP.md](https://github.com/MrKamura/kovax/blob/master/docs/MCP.md)
+- Repo: [github.com/MrKamura/kovax-react-ui](https://github.com/MrKamura/kovax-react-ui)
+- Playground: [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/)
+- Storybook: [mrkamura.github.io/kovax-react-ui/storybook](https://mrkamura.github.io/kovax-react-ui/storybook/)
+- MCP guide: [docs/MCP.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/MCP.md)
 
 ## Everything since 0.8.0
 
@@ -58,7 +58,7 @@ import { themeToken } from "kovax-react";
 />
 ```
 
-Tailwind v4 utilities from **0.8** (`bg-kx-primary-500`, `p-kx-md`) still read those same variables. Guide: [TAILWIND.md](https://github.com/MrKamura/kovax/blob/master/docs/TAILWIND.md).
+Tailwind v4 utilities from **0.8** (`bg-kx-primary-500`, `p-kx-md`) still read those same variables. Guide: [TAILWIND.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/TAILWIND.md).
 
 ## MCP server
 
@@ -102,4 +102,4 @@ Deep imports stay supported: `kovax-react/layout`, `kovax-react/server`, `kovax-
 
 Named exports are the contract. Do not default-import `Box` or `Stack`.
 
-Previous write-up: [kovax-react 0.8](https://github.com/MrKamura/kovax/blob/master/docs/blog/dev-to-v0.8.md). History: [CHANGELOG.md](https://github.com/MrKamura/kovax/blob/master/CHANGELOG.md).
+Previous write-up: [kovax-react 0.8](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/blog/dev-to-v0.8.md). History: [CHANGELOG.md](https://github.com/MrKamura/kovax-react-ui/blob/master/CHANGELOG.md).

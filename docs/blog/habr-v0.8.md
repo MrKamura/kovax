@@ -1,13 +1,13 @@
 # kovax-react 0.8 — Tailwind v4, FormField, ColorModeScript и Storybook
 
-> **TL;DR:** на npm вышел **kovax-react 0.8.0** — пресет **Tailwind CSS v4** (`kovax-react/tailwind`), адаптеры **`FormField`** для **react-hook-form** и **TanStack Form**, **`ColorModeScript`** против FOUC, **Storybook** с autoDocs и a11y на [mrkamura.github.io/kovax/storybook](https://mrkamura.github.io/kovax/storybook/). MIT, React 18+.
+> **TL;DR:** на npm вышел **kovax-react 0.8.0** — пресет **Tailwind CSS v4** (`kovax-react/tailwind`), адаптеры **`FormField`** для **react-hook-form** и **TanStack Form**, **`ColorModeScript`** против FOUC, **Storybook** с autoDocs и a11y на [mrkamura.github.io/kovax-react-ui/storybook](https://mrkamura.github.io/kovax-react-ui/storybook/). MIT, React 18+.
 
 **Ссылки:**
 
 - 📦 npm: [`kovax-react@0.8.0`](https://www.npmjs.com/package/kovax-react)
-- 🧑‍💻 Репозиторий: [github.com/MrKamura/kovax](https://github.com/MrKamura/kovax)
-- 🧪 Playground: [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/)
-- 📖 Storybook: [mrkamura.github.io/kovax/storybook](https://mrkamura.github.io/kovax/storybook/)
+- 🧑‍💻 Репозиторий: [github.com/MrKamura/kovax-react-ui](https://github.com/MrKamura/kovax-react-ui)
+- 🧪 Playground: [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/)
+- 📖 Storybook: [mrkamura.github.io/kovax-react-ui/storybook](https://mrkamura.github.io/kovax-react-ui/storybook/)
 
 ---
 
@@ -58,7 +58,7 @@ Kovax уже живёт на **`--kx-*`** CSS-переменных через **
 
 Генератор: **`src/tailwind/generateTailwindTheme.ts`** → **`dist/tailwind.css`** при **`npm run build`**.
 
-Подробно: [TAILWIND.md](https://github.com/MrKamura/kovax/blob/master/docs/TAILWIND.md).
+Подробно: [TAILWIND.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/TAILWIND.md).
 
 ---
 
@@ -123,7 +123,7 @@ export function ProfileForm() {
 
 Peers опциональны — ставите только нужный адаптер.
 
-Док: [Form.md](https://github.com/MrKamura/kovax/blob/master/docs/components/Form.md).
+Док: [Form.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/components/Form.md).
 
 ---
 
@@ -173,8 +173,8 @@ export function Providers({ children }: { children: React.ReactNode }) {
 
 | Сайт | URL |
 | --- | --- |
-| Playground (доки + демо, EN/RU) | [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/) |
-| Storybook (autoDocs, a11y) | [mrkamura.github.io/kovax/storybook](https://mrkamura.github.io/kovax/storybook/) |
+| Playground (доки + демо, EN/RU) | [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/) |
+| Storybook (autoDocs, a11y) | [mrkamura.github.io/kovax-react-ui/storybook](https://mrkamura.github.io/kovax-react-ui/storybook/) |
 
 ```bash
 npm run dev:storybook    # localhost:6006
@@ -204,12 +204,12 @@ Stories импортируют исходники библиотеки чере�
 
 ## Changelog
 
-[CHANGELOG.md](https://github.com/MrKamura/kovax/blob/master/CHANGELOG.md) · playground **Releases** · **`docs/RELEASES.md`**.
+[CHANGELOG.md](https://github.com/MrKamura/kovax-react-ui/blob/master/CHANGELOG.md) · playground **Releases** · **`docs/RELEASES.md`**.
 
-Баги и идеи — **[issues](https://github.com/MrKamura/kovax/issues)**.
+Баги и идеи — **[issues](https://github.com/MrKamura/kovax-react-ui/issues)**.
 
 ---
 
 ## Поддержать
 
-**MIT**. Звезда на **[GitHub](https://github.com/MrKamura/kovax)** или [Boosty](https://boosty.to/mrkamura) / [CloudTips](https://pay.cloudtips.ru/p/d79814b0).
+**MIT**. Звезда на **[GitHub](https://github.com/MrKamura/kovax-react-ui)** или [Boosty](https://boosty.to/mrkamura) / [CloudTips](https://pay.cloudtips.ru/p/d79814b0).

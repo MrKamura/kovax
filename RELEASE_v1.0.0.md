@@ -47,7 +47,7 @@ Zed — `context_servers` in settings.json:
 
 Tools: `list_components`, `get_component`, `list_tokens`, `get_token`, `search_examples`, `get_example`.
 
-Guide: [docs/MCP.md](https://github.com/MrKamura/kovax/blob/master/docs/MCP.md) · Playground: [Documentation → MCP](https://mrkamura.github.io/kovax/)
+Guide: [docs/MCP.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/MCP.md) · Playground: [Documentation → MCP](https://mrkamura.github.io/kovax-react-ui/)
 
 ## Highlights
 
@@ -57,6 +57,6 @@ Guide: [docs/MCP.md](https://github.com/MrKamura/kovax/blob/master/docs/MCP.md) 
 
 ## Links
 
-- Changelog: [CHANGELOG.md](https://github.com/MrKamura/kovax/blob/master/CHANGELOG.md)
-- Playground: https://mrkamura.github.io/kovax/
-- Storybook: https://mrkamura.github.io/kovax/storybook/
+- Changelog: [CHANGELOG.md](https://github.com/MrKamura/kovax-react-ui/blob/master/CHANGELOG.md)
+- Playground: https://mrkamura.github.io/kovax-react-ui/
+- Storybook: https://mrkamura.github.io/kovax-react-ui/storybook/

@@ -5,8 +5,8 @@
 **Ссылки:**
 
 - 📦 npm: [`kovax-react@0.6.0`](https://www.npmjs.com/package/kovax-react)
-- 🧑‍💻 Репозиторий: [github.com/MrKamura/kovax](https://github.com/MrKamura/kovax)
-- 🧪 Playground: [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/)
+- 🧑‍💻 Репозиторий: [github.com/MrKamura/kovax-react-ui](https://github.com/MrKamura/kovax-react-ui)
+- 🧪 Playground: [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/)
 
 ---
 
@@ -57,7 +57,7 @@ import { Avatar, HStack, themeToken } from "kovax-react";
 - **`shape`**: `circle` | `rounded`.
 - Битый **`src`** — автоматический **`fallback`** / инициалы.
 
-[Avatar.md](https://github.com/MrKamura/kovax/blob/master/docs/components/Avatar.md) · playground **Components → Avatar**.
+[Avatar.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/components/Avatar.md) · playground **Components → Avatar**.
 
 ---
 
@@ -78,7 +78,7 @@ import { Badge, HStack } from "kovax-react";
 - **`variant`**: `solid` | `outline` | `subtle`.
 - **`dot`**: индикатор слева.
 
-[Badge.md](https://github.com/MrKamura/kovax/blob/master/docs/components/Badge.md) · **Components → Badge**.
+[Badge.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/components/Badge.md) · **Components → Badge**.
 
 ---
 
@@ -113,7 +113,7 @@ import { Button, Menu, Text, themeToken } from "kovax-react";
 - **`sameWidth`**, контролируемый **`open`**, **`disabled`** у пунктов.
 - Низкоуровнево: **`Popover.Content contentRole="menu"`** + **`ariaHasPopup="menu"`**; **`usePopoverRootContext`** для кастомных примитивов.
 
-[Menu.md](https://github.com/MrKamura/kovax/blob/master/docs/components/Menu.md) · [Overlays.md](https://github.com/MrKamura/kovax/blob/master/docs/components/Overlays.md) · **Components → Menu**.
+[Menu.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/components/Menu.md) · [Overlays.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/components/Overlays.md) · **Components → Menu**.
 
 ---
 
@@ -136,7 +136,7 @@ import { Skeleton, VStack, themeToken } from "kovax-react";
 - **`text`**: высота по токену **`text.sm`**.
 - Тайминги из **`duration.*` / `easing.*`** темы.
 
-[Skeleton.md](https://github.com/MrKamura/kovax/blob/master/docs/components/Skeleton.md) · **Components → Skeleton**.
+[Skeleton.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/components/Skeleton.md) · **Components → Skeleton**.
 
 ---
 
@@ -168,7 +168,7 @@ export function ResultsPager() {
 - Анимации по токенам; **`prefers-reduced-motion`** отключает масштаб.
 - **`getPaginationItems`** — та же логика окон для своих кнопок.
 
-[Pagination.md](https://github.com/MrKamura/kovax/blob/master/docs/components/Pagination.md) · **Components → Pagination**.
+[Pagination.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/components/Pagination.md) · **Components → Pagination**.
 
 ---
 
@@ -194,7 +194,7 @@ return <Grid columns={threeCols ? 3 : 1} gap={16}>{children}</Grid>;
 
 **`useMediaQuery`** на **`useSyncExternalStore`**; **`defaultMatches`** задаёт значение на SSR и до гидратации.
 
-[Tokens.md](https://github.com/MrKamura/kovax/blob/master/docs/components/Tokens.md) · **Components → Design tokens**.
+[Tokens.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/components/Tokens.md) · **Components → Design tokens**.
 
 ---
 
@@ -216,18 +216,18 @@ return <Grid columns={threeCols ? 3 : 1} gap={16}>{children}</Grid>;
 - **`docs/blog/`** — черновики для Habr / DEV.to; локальные наброски в **`/blog/`** (в `.gitignore`, не в git).
 - **README:** обложка **`docs/cover.webp`**, блок **What's new (v0.6.0)**.
 
-Без установки: [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/).
+Без установки: [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/).
 
 ---
 
 ## Changelog и что дальше
 
-Полный список в [CHANGELOG.md](https://github.com/MrKamura/kovax/blob/master/CHANGELOG.md).
+Полный список в [CHANGELOG.md](https://github.com/MrKamura/kovax-react-ui/blob/master/CHANGELOG.md).
 
-В планах: **`Breadcrumb`**, развитие **Toast**, доработки оверлеев. Баги и идеи — **[issues](https://github.com/MrKamura/kovax/issues)** и PR.
+В планах: **`Breadcrumb`**, развитие **Toast**, доработки оверлеев. Баги и идеи — **[issues](https://github.com/MrKamura/kovax-react-ui/issues)** и PR.
 
 ---
 
 ## Поддержать
 
-Библиотека **MIT**. Звезда на **[GitHub](https://github.com/MrKamura/kovax)** или [Boosty](https://boosty.to/mrkamura) / [CloudTips](https://pay.cloudtips.ru/p/d79814b0) — спасибо.
+Библиотека **MIT**. Звезда на **[GitHub](https://github.com/MrKamura/kovax-react-ui)** или [Boosty](https://boosty.to/mrkamura) / [CloudTips](https://pay.cloudtips.ru/p/d79814b0) — спасибо.

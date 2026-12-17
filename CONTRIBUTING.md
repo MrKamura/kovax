@@ -6,7 +6,7 @@ Thanks for helping improve **kovax-react** (UI library + MCP catalog) and the wi
 
 | Product | Repo | Role |
 | ------- | ---- | ---- |
-| **kovax-react** | [MrKamura/kovax](https://github.com/MrKamura/kovax) | Typed React UI + design tokens + `npx kovax-react mcp` |
+| **kovax-react** | [MrKamura/kovax-react-ui](https://github.com/MrKamura/kovax-react-ui) | Typed React UI + design tokens + `npx kovax-react mcp` |
 | **kovax-mcp** | [MrKamura/kovax-mcp](https://github.com/MrKamura/kovax-mcp) | Agent browser MCP (Servo) — same brand, different job |
 
 Use server key **`kovax-react`** for the UI catalog and **`kovax`** for the browser runtime so they can run side by side in Cursor / Zed / Claude.

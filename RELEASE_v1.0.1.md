@@ -25,4 +25,4 @@ npm install kovax-react@1.0.1
 npx -y kovax-react mcp
 ```
 
-Full changelog: [CHANGELOG.md](https://github.com/MrKamura/kovax/blob/master/CHANGELOG.md)
+Full changelog: [CHANGELOG.md](https://github.com/MrKamura/kovax-react-ui/blob/master/CHANGELOG.md)

@@ -1,4 +1,4 @@
-# [1.0.3](https://github.com/MrKamura/kovax/compare/v1.0.2...v1.0.3) (2026-12-17)
+# [1.0.3](https://github.com/MrKamura/kovax-react-ui/compare/v1.0.2...v1.0.3) (2026-12-17)
 
 
 ### Packaging / discoverability
@@ -17,7 +17,7 @@
 * Урезаны npm keywords; Dockerfile для Glama через npm; пример Vite-приложения; SEO playground.
 
 
-# [1.0.2](https://github.com/MrKamura/kovax/compare/v1.0.1...v1.0.2) (2026-12-16)
+# [1.0.2](https://github.com/MrKamura/kovax-react-ui/compare/v1.0.1...v1.0.2) (2026-12-16)
 
 
 
@@ -33,7 +33,7 @@
 * В README — пример промпта для ассистента.
 
 
-# [1.0.1](https://github.com/MrKamura/kovax/compare/v1.0.0...v1.0.1) (2026-12-16)
+# [1.0.1](https://github.com/MrKamura/kovax-react-ui/compare/v1.0.0...v1.0.1) (2026-12-16)
 
 
 ### Bug Fixes
@@ -51,7 +51,7 @@
 * Документация MCP: Cursor / Zed / Claude; отдельного скачивания сервера нет.
 
 
-# [1.0.0](https://github.com/MrKamura/kovax/compare/v0.9.1...v1.0.0) (2026-12-12)
+# [1.0.0](https://github.com/MrKamura/kovax-react-ui/compare/v0.9.1...v1.0.0) (2026-12-12)
 
 
 First stable release. The public contract is the named exports and deep entry points in the README (`kovax-react`, `kovax-react/layout`, `kovax-react/server`, `kovax-react/mcp`, and the rest). Default exports are not part of that contract.
@@ -79,7 +79,7 @@ First stable release. The public contract is the named exports and deep entry po
 * Каталог не покрывает весь публичный API (нет большинства layout-примитивов, `IconButton`, `DateRangePicker`; прогресс в каталоге называется **Progress**).
 
 
-# [0.9.1](https://github.com/MrKamura/kovax/compare/v0.9.0...v0.9.1) (2026-12-11)
+# [0.9.1](https://github.com/MrKamura/kovax-react-ui/compare/v0.9.0...v0.9.1) (2026-12-11)
 
 
 ### Bug Fixes
@@ -108,7 +108,7 @@ First stable release. The public contract is the named exports and deep entry po
 * MCP: валидация аргументов и быстрый lookup токенов.
 
 
-# [0.9.0](https://github.com/MrKamura/kovax/compare/v0.8.0...v0.9.0) (2026-12-10)
+# [0.9.0](https://github.com/MrKamura/kovax-react-ui/compare/v0.8.0...v0.9.0) (2026-12-10)
 
 
 ### Features
@@ -148,7 +148,7 @@ First stable release. The public contract is the named exports and deep entry po
 * **AI-friendly** — ассистенты могут точно генерировать код Kovax без галлюцинаций.
 
 
-# [0.8.0](https://github.com/MrKamura/kovax/compare/v0.7.0...v0.8.0) (2026-05-19)
+# [0.8.0](https://github.com/MrKamura/kovax-react-ui/compare/v0.7.0...v0.8.0) (2026-05-19)
 
 
 ### Features
@@ -184,7 +184,7 @@ First stable release. The public contract is the named exports and deep entry po
 * Док **Form.md**, **TAILWIND.md** и playground обновлены.
 
 
-# [0.7.0](https://github.com/MrKamura/kovax/compare/v0.6.0...v0.7.0) (2026-05-19)
+# [0.7.0](https://github.com/MrKamura/kovax-react-ui/compare/v0.6.0...v0.7.0) (2026-05-19)
 
 
 ### Features
@@ -221,7 +221,7 @@ First stable release. The public contract is the named exports and deep entry po
 * **DatePicker** — **`aria-label`** на панели и полях времени.
 
 
-# [0.6.0](https://github.com/MrKamura/kovax/compare/v0.5.0...v0.6.0) (2026-05-18)
+# [0.6.0](https://github.com/MrKamura/kovax-react-ui/compare/v0.5.0...v0.6.0) (2026-05-18)
 
 
 ### Features
@@ -264,7 +264,7 @@ First stable release. The public contract is the named exports and deep entry po
 * Обновлены **Markdown-доки**, **playground** (живые примеры, EN/RU), **CHANGELOG**.
 
 
-# [0.5.0](https://github.com/MrKamura/kovax/compare/v0.4.0...v0.5.0) (2026-05-14)
+# [0.5.0](https://github.com/MrKamura/kovax-react-ui/compare/v0.4.0...v0.5.0) (2026-05-14)
 
 
 ### Features
@@ -279,25 +279,25 @@ First stable release. The public contract is the named exports and deep entry po
 
 
 
-# [0.4.0](https://github.com/MrKamura/kovax/compare/v0.3.0...v0.4.0) (2026-05-12)
+# [0.4.0](https://github.com/MrKamura/kovax-react-ui/compare/v0.3.0...v0.4.0) (2026-05-12)
 
 
 ### Features
 
-* tables, overlays, tabs, accordion, alert, progress, pickers, Textarea ([09a0db1](https://github.com/MrKamura/kovax/commit/09a0db16bfbe4ff829d21c90ffc088a2a9022cb3))
+* tables, overlays, tabs, accordion, alert, progress, pickers, Textarea ([09a0db1](https://github.com/MrKamura/kovax-react-ui/commit/09a0db16bfbe4ff829d21c90ffc088a2a9022cb3))
 
 
 
-# [0.3.0](https://github.com/MrKamura/kovax/compare/v0.2.0...v0.3.0) (2026-05-12)
+# [0.3.0](https://github.com/MrKamura/kovax-react-ui/compare/v0.2.0...v0.3.0) (2026-05-12)
 
 
 
-# [0.2.0](https://github.com/MrKamura/kovax/compare/02bccd9a3c7f3183c294f815f2277cbe5d437d6b...v0.2.0) (2026-05-12)
+# [0.2.0](https://github.com/MrKamura/kovax-react-ui/compare/02bccd9a3c7f3183c294f815f2277cbe5d437d6b...v0.2.0) (2026-05-12)
 
 
 ### Features
 
-* added HStack and VStack components for layouts ([02bccd9](https://github.com/MrKamura/kovax/commit/02bccd9a3c7f3183c294f815f2277cbe5d437d6b))
+* added HStack and VStack components for layouts ([02bccd9](https://github.com/MrKamura/kovax-react-ui/commit/02bccd9a3c7f3183c294f815f2277cbe5d437d6b))
 
 
 

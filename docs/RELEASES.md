@@ -1,8 +1,8 @@
 # Release history
 
-Published versions of **kovax-react** on [npm](https://www.npmjs.com/package/kovax-react). The canonical changelog lives in [`CHANGELOG.md`](https://github.com/MrKamura/kovax/blob/master/CHANGELOG.md) at the repository root; the sections below are bundled into this playground.
+Published versions of **kovax-react** on [npm](https://www.npmjs.com/package/kovax-react). The canonical changelog lives in [`CHANGELOG.md`](https://github.com/MrKamura/kovax-react-ui/blob/master/CHANGELOG.md) at the repository root; the sections below are bundled into this playground.
 
-**Current release:** [1.0.3](https://github.com/MrKamura/kovax/compare/v1.0.2...v1.0.3) — focused npm keywords, Glama Docker via npm, Vite demo, playground SEO.
+**Current release:** [1.0.3](https://github.com/MrKamura/kovax-react-ui/compare/v1.0.2...v1.0.3) — focused npm keywords, Glama Docker via npm, Vite demo, playground SEO.
 
 | Version | Highlights |
 | ------- | ---------- |
@@ -15,4 +15,4 @@ Published versions of **kovax-react** on [npm](https://www.npmjs.com/package/kov
 | **0.8.0** | Tailwind v4 preset, FormField adapters, ColorModeScript, Storybook |
 | **0.7.0** | RSC `kovax-react/server`, `"use client"` bundles, jest-axe, size-limit |
 
-Compare tags on GitHub: [releases](https://github.com/MrKamura/kovax/releases).
+Compare tags on GitHub: [releases](https://github.com/MrKamura/kovax-react-ui/releases).

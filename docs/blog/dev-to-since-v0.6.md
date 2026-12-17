@@ -3,15 +3,15 @@ title: "kovax-react 0.6 through 0.8: Avatar to Storybook — release roundup"
 published: false
 description: "Single roundup of kovax-react minor releases 0.6 (Avatar, Menu, Pagination), 0.7 (Next.js RSC, jest-axe), and 0.8 (Tailwind v4, FormField, ColorModeScript, Storybook)."
 tags: react, typescript, opensource, design-system, tailwindcss, storybook
-canonical_url: https://github.com/MrKamura/kovax
+canonical_url: https://github.com/MrKamura/kovax-react-ui
 cover_image:
 ---
 
 If you skipped the last three minors of **kovax-react**, here is one timeline from **0.6** (product UI) through **0.7** (Next.js / a11y) to **0.8** (Tailwind, forms, Storybook).
 
 - 📦 Latest: [`kovax-react@0.8.0`](https://www.npmjs.com/package/kovax-react)
-- 🧪 Playground: [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/)
-- 📖 Storybook: [mrkamura.github.io/kovax/storybook](https://mrkamura.github.io/kovax/storybook/)
+- 🧪 Playground: [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/)
+- 📖 Storybook: [mrkamura.github.io/kovax-react-ui/storybook](https://mrkamura.github.io/kovax-react-ui/storybook/)
 
 Per-version deep dives: [dev-to-v0.6.md](./dev-to-v0.6.md) · [dev-to-v0.7.md](./dev-to-v0.7.md) · [dev-to-v0.8.md](./dev-to-v0.8.md).
 
@@ -87,8 +87,8 @@ npm install kovax-react@0.8.0
 
 ## Docs & changelog
 
-- [CHANGELOG.md](https://github.com/MrKamura/kovax/blob/master/CHANGELOG.md)
-- [TAILWIND.md](https://github.com/MrKamura/kovax/blob/master/docs/TAILWIND.md)
-- [NEXTJS_APP_ROUTER.md](https://github.com/MrKamura/kovax/blob/master/docs/NEXTJS_APP_ROUTER.md)
+- [CHANGELOG.md](https://github.com/MrKamura/kovax-react-ui/blob/master/CHANGELOG.md)
+- [TAILWIND.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/TAILWIND.md)
+- [NEXTJS_APP_ROUTER.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/NEXTJS_APP_ROUTER.md)
 
-Issues welcome on **[GitHub](https://github.com/MrKamura/kovax)**.
+Issues welcome on **[GitHub](https://github.com/MrKamura/kovax-react-ui)**.

@@ -5,8 +5,8 @@
 **Ссылки:**
 
 - 📦 npm: [`kovax-react@0.8.0`](https://www.npmjs.com/package/kovax-react)
-- 🧪 Playground: [mrkamura.github.io/kovax](https://mrkamura.github.io/kovax/)
-- 📖 Storybook: [mrkamura.github.io/kovax/storybook](https://mrkamura.github.io/kovax/storybook/)
+- 🧪 Playground: [mrkamura.github.io/kovax-react-ui](https://mrkamura.github.io/kovax-react-ui/)
+- 📖 Storybook: [mrkamura.github.io/kovax-react-ui/storybook](https://mrkamura.github.io/kovax-react-ui/storybook/)
 
 ---
 
@@ -78,10 +78,10 @@ npm install kovax-react@0.8.0
 
 ## Документация
 
-- [CHANGELOG.md](https://github.com/MrKamura/kovax/blob/master/CHANGELOG.md)
-- [TAILWIND.md](https://github.com/MrKamura/kovax/blob/master/docs/TAILWIND.md)
-- [NEXTJS_APP_ROUTER.md](https://github.com/MrKamura/kovax/blob/master/docs/NEXTJS_APP_ROUTER.md)
-- [Form.md](https://github.com/MrKamura/kovax/blob/master/docs/components/Form.md)
+- [CHANGELOG.md](https://github.com/MrKamura/kovax-react-ui/blob/master/CHANGELOG.md)
+- [TAILWIND.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/TAILWIND.md)
+- [NEXTJS_APP_ROUTER.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/NEXTJS_APP_ROUTER.md)
+- [Form.md](https://github.com/MrKamura/kovax-react-ui/blob/master/docs/components/Form.md)
 
 Playground **Releases** — тот же CHANGELOG в UI (EN/RU chrome).
 
@@ -89,4 +89,4 @@ Playground **Releases** — тот же CHANGELOG в UI (EN/RU chrome).
 
 ## Поддержать
 
-**MIT** · [GitHub](https://github.com/MrKamura/kovax) · [Boosty](https://boosty.to/mrkamura)
+**MIT** · [GitHub](https://github.com/MrKamura/kovax-react-ui) · [Boosty](https://boosty.to/mrkamura)
